@@ -1,0 +1,626 @@
+{
+  "id": "kapitel-04-beziehung",
+  "number": 4,
+  "title": "Alltag, Gefühle & Beziehung",
+  "level": "A1",
+  "description": "Zuneigung und Kosenamen, über Stimmungen und Charakter sprechen sowie zuhören, absprechen und liebevoll versöhnen.",
+  "parts": [
+    {
+      "id": "lektion-4-alltag-beziehung",
+      "partNumber": 1,
+      "title": "Nähe & Alltag zu zweit",
+      "subtitle": "Nähe & gemeinsame Gespräche",
+      "description": "Liebevolle Ausdrücke für den Alltag zu zweit, spontanes Nachfragen per Nachricht und beruhigende Redewendungen.",
+      "vocab": [
+        {
+          "id": "l4-te-dua",
+          "sq": "Të dua",
+          "de": "Ich liebe dich",
+          "pronunciation": "tö DU-a",
+          "kosovo": "Të du / T’du",
+          "kosovoNote": "Im Kosovo-Alltag wird das „a“ am Ende von „dua“ meistens kurz als „Të du“ gesprochen.",
+          "audioId": "lektion-4/te-dua"
+        },
+        {
+          "id": "l4-zemer-shpirt",
+          "sq": "Zemër / Shpirt",
+          "de": "Herz / Seele (liebevolle Kosenamen wie „Schatz“)",
+          "pronunciation": "SE-mör / schpirt",
+          "note": "Sehr häufig in Paargesprächen und in der Familie („zemra ime“ = mein Herz).",
+          "audioId": "lektion-4/zemer-shpirt"
+        },
+        {
+          "id": "l4-me-mungon",
+          "sq": "Më mungon",
+          "de": "Ich vermisse dich (wörtl.: Du fehlst mir)",
+          "pronunciation": "mö mun-GON",
+          "audioId": "lektion-4/me-mungon"
+        },
+        {
+          "id": "l4-si-kalove",
+          "sq": "Si kalove sot?",
+          "de": "Wie war dein Tag? (Wie hast du den Tag verbracht?)",
+          "pronunciation": "si ka-LO-we sot",
+          "kosovo": "Qysh kalove sot?",
+          "audioId": "lektion-4/si-kalove"
+        },
+        {
+          "id": "l4-cfare-po-ben",
+          "sq": "Çfarë po bën?",
+          "de": "Was machst du gerade?",
+          "pronunciation": "tscha-RÖ po bön",
+          "kosovo": "Çka po bën? / Çka je tu bo?",
+          "kosovoNote": "Eine der wichtigsten Alltagsfragen überhaupt: „Çka je tu bo?“ (Was bist du gerade am Machen?).",
+          "audioId": "lektion-4/cfare-po-ben"
+        },
+        {
+          "id": "l4-ku-je",
+          "sq": "Ku je?",
+          "de": "Wo bist du?",
+          "pronunciation": "ku je",
+          "audioId": "lektion-4/ku-je"
+        },
+        {
+          "id": "l4-jam-lodhur",
+          "sq": "Jam pak e lodhur / i lodhur",
+          "de": "Ich bin ein bisschen müde (w / m)",
+          "pronunciation": "jam pak e LO-dhur / i LO-dhur",
+          "note": "Bei Adjektiven ändert sich der kleine Begleiter: „e lodhur“ für Frauen, „i lodhur“ für Männer.",
+          "audioId": "lektion-4/jam-lodhur"
+        },
+        {
+          "id": "l4-a-dalim",
+          "sq": "A dalim bashkë?",
+          "de": "Gehen wir zusammen raus / etwas unternehmen?",
+          "pronunciation": "a DA-lim baschk",
+          "audioId": "lektion-4/a-dalim"
+        },
+        {
+          "id": "l4-nuk-ka-problem",
+          "sq": "Nuk ka problem",
+          "de": "Kein Problem",
+          "pronunciation": "nuk ka pro-BLEM",
+          "kosovo": "S’ka gajle / S’ka problem",
+          "kosovoNote": "„S’ka gajle“ (Mach dir keine Sorgen / kein Ding) ist extrem sympathisch und alltäglich.",
+          "audioId": "lektion-4/nuk-ka-problem"
+        },
+        {
+          "id": "l4-mos-u-shqeteso",
+          "sq": "Mos u shqetëso!",
+          "de": "Mach dir keine Sorgen!",
+          "pronunciation": "mos u schtsche-tö-SO",
+          "kosovo": "Mos u bëj merak!",
+          "kosovoNote": "„Mos u bëj merak!“ (oder kurz „Mos u bo merak!“) hört man in Familien fast immer.",
+          "audioId": "lektion-4/mos-u-shqeteso"
+        },
+        {
+          "id": "l4-je-shume-e-mire",
+          "sq": "Je shumë e mirë / i mirë",
+          "de": "Du bist sehr lieb / gut (w / m)",
+          "pronunciation": "je schum e mir / i mir",
+          "audioId": "lektion-4/je-shume-e-mire"
+        },
+        {
+          "id": "l4-shihemi-me-vone",
+          "sq": "Shihemi më vonë!",
+          "de": "Wir sehen uns später!",
+          "pronunciation": "SCHI-he-mi mö won",
+          "kosovo": "Shihemi ma vonë!",
+          "audioId": "lektion-4/shihemi-me-vone"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Partner A",
+          "sq": "Tung zemër! Çfarë po bën?",
+          "de": "Hey Schatz! Was machst du gerade?",
+          "kosovo": "Tung zemër! Çka je tu bo?",
+          "audioId": "lektion-4/dialog-1"
+        },
+        {
+          "speaker": "Partner B",
+          "sq": "Jam në shtëpi, jam pak e lodhur. Ti si kalove sot?",
+          "de": "Ich bin zu Hause, bin ein bisschen müde. Wie war dein Tag heute?",
+          "kosovo": "Jam te shpia, jam pak e lodhur. Ti qysh kalove sot?",
+          "audioId": "lektion-4/dialog-2"
+        },
+        {
+          "speaker": "Partner A",
+          "sq": "Mirë, por më mungon shumë!",
+          "de": "Gut, aber du fehlst mir sehr!",
+          "audioId": "lektion-4/dialog-3"
+        },
+        {
+          "speaker": "Partner B",
+          "sq": "Edhe ti mua! A dalim bashkë për një kafe?",
+          "de": "Du mir auch! Gehen wir zusammen auf einen Kaffee raus?",
+          "kosovo": "Edhe ti mu! A dalim bashkë për ni kafe?",
+          "audioId": "lektion-4/dialog-4"
+        },
+        {
+          "speaker": "Partner A",
+          "sq": "Patjetër! Shihemi më vonë, të dua!",
+          "de": "Unbedingt! Bis später, ich liebe dich!",
+          "kosovo": "Patjetër! Shihemi ma vonë, t’du!",
+          "audioId": "lektion-4/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„e“ für Frauen, „i“ für Männer",
+        "body": "Bei vielen albanischen Eigenschaftswörtern steht ein kleiner Artikel davor: „e“ für weiblich („Jam e lodhur“ – ich bin müde, wenn eine Frau spricht) und „i“ für männlich („Jam i lodhur“). Mit „Zemër“ (Herz) oder „Shpirt“ (Seele) spricht man übrigens nicht nur den Partner an – Eltern nennen auch ihre Kinder und engen Verwandten oft liebevoll „zemra ime“!"
+      },
+      "exercises": [
+        {
+          "id": "l4-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet der kosovarische Alltagssatz „Çka je tu bo?“ auf Deutsch?",
+          "options": [
+            "Wo kommst du her?",
+            "Was machst du gerade?",
+            "Wie spät ist es?",
+            "Ich vermisse dich"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Çka je tu bo?“ (Standard: „Çfarë po bën?“) bedeutet „Was machst du gerade?“."
+        },
+        {
+          "id": "l4-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie sagst du beruhigend „Mach dir keine Sorgen!“?",
+          "options": [
+            "Shihemi më vonë!",
+            "A dalim bashkë?",
+            "Mos u shqetëso!",
+            "Më mungon"
+          ],
+          "correctIndex": 2,
+          "explanation": "„Mos u shqetëso!“ (Kosovo-Alltag: „Mos u bëj merak!“) heißt „Mach dir keine Sorgen!“."
+        },
+        {
+          "id": "l4-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich vermisse dich.“",
+          "targetSq": "Më mungon",
+          "tokens": ["mungon", "Më"],
+          "explanation": "„Më mungon“ heißt wörtlich „Du fehlst mir“."
+        },
+        {
+          "id": "l4-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wir sehen uns später!“",
+          "targetSq": "Shihemi më vonë!",
+          "tokens": ["vonë!", "Shihemi", "më"],
+          "explanation": "„Shihemi“ = wir sehen uns, „më vonë“ = später."
+        },
+        {
+          "id": "l4-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Ich liebe dich“:",
+          "sentenceBefore": "Të",
+          "sentenceAfter": "shumë!",
+          "acceptedAnswers": ["dua", "du"],
+          "explanation": "Standard: „Të dua“, im Kosovo-Alltag oft kurz „Të du“."
+        },
+        {
+          "id": "l4-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das albanische Wort für „zusammen“:",
+          "sentenceBefore": "A dalim",
+          "sentenceAfter": "?",
+          "acceptedAnswers": ["bashkë"],
+          "explanation": "„bashkë“ bedeutet „zusammen / gemeinsam“."
+        }
+      ]
+    },
+    {
+      "id": "lektion-4-teil-2",
+      "partNumber": 2,
+      "title": "Gefühle, Stimmung & Charakter",
+      "subtitle": "Sagen, wie es einem geht",
+      "description": "Ehrliche Gefühle ausdrücken – von Glück, Stolz und Ruhe bis zu Stress, Nervosität oder Angst.",
+      "vocab": [
+        {
+          "id": "k4p2-lumtur",
+          "sq": "I lumtur / E lumtur",
+          "de": "Glücklich (m / w)",
+          "pronunciation": "i LUM-tur / e LUM-tur",
+          "kosovo": "I gëzuar / E gëzuar / Me fat",
+          "audioId": "kapitel-4-2/lumtur"
+        },
+        {
+          "id": "k4p2-merzitur",
+          "sq": "I mërzitur / E mërzitur",
+          "de": "Traurig / verstimmt / gelangweilt (m / w)",
+          "pronunciation": "i mör-SI-tur / e mör-SI-tur",
+          "note": "„Mos u mërzit!“ heißt sehr tröstend „Sei nicht traurig / ärgere dich nicht!“.",
+          "audioId": "kapitel-4-2/merzitur"
+        },
+        {
+          "id": "k4p2-stresuar",
+          "sq": "Jam i stresuar / e stresuar",
+          "de": "Ich bin gestresst (m / w)",
+          "pronunciation": "jam i stre-SU-ar / e stre-SU-ar",
+          "audioId": "kapitel-4-2/stresuar"
+        },
+        {
+          "id": "k4p2-kam-frike",
+          "sq": "Kam frikë / Mos ki frikë!",
+          "de": "Ich habe Angst / Hab keine Angst!",
+          "pronunciation": "kam frik / mos ki frik",
+          "kosovo": "Tutna / Mos u tut!",
+          "kosovoNote": "Im Kosovo hörst du bei Kindern und im Alltag sehr oft „Mos u tut!“ (Hab keine Angst!).",
+          "audioId": "kapitel-4-2/kam-frike"
+        },
+        {
+          "id": "k4p2-krenar",
+          "sq": "Jam krenar / krenare për ty",
+          "de": "Ich bin stolz auf dich (m / w)",
+          "pronunciation": "jam kre-NAR / kre-NA-re pör tü",
+          "audioId": "kapitel-4-2/krenar"
+        },
+        {
+          "id": "k4p2-qete",
+          "sq": "I qetë / E qetë",
+          "de": "Ruhig / entspannt (m / w)",
+          "pronunciation": "i TSCHET / e TSCHET",
+          "audioId": "kapitel-4-2/qete"
+        },
+        {
+          "id": "k4p2-sinqerte",
+          "sq": "I sinqertë / E sinqertë",
+          "de": "Ehrlich / aufrichtig",
+          "pronunciation": "i sin-TSCHERT / e sin-TSCHERT",
+          "audioId": "kapitel-4-2/sinqerte"
+        },
+        {
+          "id": "k4p2-durueshem",
+          "sq": "I durueshëm / E durueshme",
+          "de": "Geduldig (m / w)",
+          "pronunciation": "i du-RU-e-schöm / e du-RU-esch-me",
+          "audioId": "kapitel-4-2/durueshem"
+        },
+        {
+          "id": "k4p2-dashur",
+          "sq": "I dashur / E dashur",
+          "de": "Lieb / teuer (auch Anrede „Liebe/r“)",
+          "pronunciation": "i DA-schur / e DA-schur",
+          "audioId": "kapitel-4-2/dashur"
+        },
+        {
+          "id": "k4p2-rendesishme",
+          "sq": "Është shumë e rëndësishme",
+          "de": "Das ist sehr wichtig",
+          "pronunciation": "öscht schum e rön-dö-SISCH-me",
+          "kosovo": "Asht shumë me rëndësi",
+          "audioId": "kapitel-4-2/rendesishme"
+        },
+        {
+          "id": "k4p2-kam-nevoje",
+          "sq": "Kam nevojë për ty",
+          "de": "Ich brauche dich",
+          "pronunciation": "kam ne-WOJ pör tü",
+          "audioId": "kapitel-4-2/kam-nevoje"
+        },
+        {
+          "id": "k4p2-me-vjen-mire-per-ty",
+          "sq": "Më vjen shumë mirë për ty!",
+          "de": "Ich freue mich sehr für dich!",
+          "pronunciation": "mö wjen schum mir pör tü",
+          "audioId": "kapitel-4-2/me-vjen-mire-per-ty"
+        },
+        {
+          "id": "k4p2-i-semure",
+          "sq": "Jam i mërzitur / I zënë me punë",
+          "de": "Ich bin beschäftigt / habe viel um die Ohren",
+          "pronunciation": "i SÖN me pun",
+          "kosovo": "Jam i nxënë me punë",
+          "audioId": "kapitel-4-2/i-semure"
+        },
+        {
+          "id": "k4p2-nje-buzeqeshje",
+          "sq": "Buzëqeshja jote",
+          "de": "Dein Lächeln",
+          "pronunciation": "bu-sö-TSCHESCH-ja JO-te",
+          "audioId": "kapitel-4-2/nje-buzeqeshje"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Partner A",
+          "sq": "Si ndihesh sot? Duket sikur je pak e mërzitur.",
+          "de": "Wie fühlst du dich heute? Du siehst ein bisschen traurig aus.",
+          "kosovo": "Qysh po ndihesh sot? Po dukesh pak e mërzitur.",
+          "audioId": "kapitel-4-2/dialog-1"
+        },
+        {
+          "speaker": "Partner B",
+          "sq": "Jam pak e stresuar nga puna, por tani jam e qetë me ty.",
+          "de": "Ich bin ein bisschen gestresst von der Arbeit, aber jetzt bei dir bin ich entspannt.",
+          "audioId": "kapitel-4-2/dialog-2"
+        },
+        {
+          "speaker": "Partner A",
+          "sq": "Mos u mërzit, zemër! Jam shumë krenar për ty.",
+          "de": "Ärgere dich nicht, Schatz! Ich bin sehr stolz auf dich.",
+          "audioId": "kapitel-4-2/dialog-3"
+        },
+        {
+          "speaker": "Partner B",
+          "sq": "Faleminderit që je kaq i durueshëm me mua!",
+          "de": "Danke, dass du so geduldig mit mir bist!",
+          "audioId": "kapitel-4-2/dialog-4"
+        },
+        {
+          "speaker": "Partner A",
+          "sq": "Ti je gjëja më e rëndësishme për mua.",
+          "de": "Du bist das Wichtigste für mich.",
+          "audioId": "kapitel-4-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Mos u mërzit!“ – Trost in einem Satz",
+        "body": "„Mërzitem“ ist eines der vielseitigsten Gefühlsverben: Es kann „traurig sein“, „sich langweilen“ oder „sich über etwas ärgern“ bedeuten. Wenn jemand seufzt, ist ein warmes „Mos u mërzit!“ (Kopf hoch / Mach dir nichts draus!) fast immer genau richtig."
+      },
+      "exercises": [
+        {
+          "id": "k4p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Mos u mërzit!“?",
+          "options": [
+            "Hab keine Angst!",
+            "Sei nicht traurig / ärgere dich nicht!",
+            "Ich bin gestresst",
+            "Das ist sehr wichtig"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Mos u mërzit!“ sagt man tröstend, wenn jemand traurig oder verärgert ist."
+        },
+        {
+          "id": "k4p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie hörst du im Kosovo oft „Hab keine Angst!“?",
+          "options": ["Mos u tut!", "Mos harro!", "Jam krenar!", "Jam e qetë"],
+          "correctIndex": 0,
+          "explanation": "„Mos u tut!“ (Standard: „Mos ki frikë!“) ist im Kosovo super geläufig."
+        },
+        {
+          "id": "k4p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich bin stolz auf dich.“ (männliche Form)",
+          "targetSq": "Jam krenar për ty.",
+          "tokens": ["për", "Jam", "ty.", "krenar"],
+          "explanation": "Für Frauen sagt man „Jam krenare për ty.“."
+        },
+        {
+          "id": "k4p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich brauche dich.“",
+          "targetSq": "Kam nevojë për ty",
+          "tokens": ["ty", "Kam", "për", "nevojë"],
+          "explanation": "„Kam nevojë për ...“ bedeutet „Ich brauche ...“."
+        },
+        {
+          "id": "k4p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „glücklich“:",
+          "sentenceBefore": "Jam shumë e",
+          "sentenceAfter": "sot!",
+          "acceptedAnswers": ["lumtur"],
+          "explanation": "„i/e lumtur“ heißt glücklich."
+        },
+        {
+          "id": "k4p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Angst“:",
+          "sentenceBefore": "Mos ki",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["frikë"],
+          "explanation": "„Mos ki frikë!“ = Hab keine Angst!"
+        }
+      ]
+    },
+    {
+      "id": "lektion-4-teil-3",
+      "partNumber": 3,
+      "title": "Pläne, Zuhören & Versöhnen",
+      "subtitle": "Gemeinsam entscheiden",
+      "description": "Meinungen austauschen, zustimmen, aufmerksam zuhören und kleine Missverständnisse herzlich ausräumen.",
+      "vocab": [
+        {
+          "id": "k4p3-cfare-mendon",
+          "sq": "Çfarë mendon ti?",
+          "de": "Was denkst / meinst du?",
+          "pronunciation": "tscha-RÖ men-DON ti",
+          "kosovo": "Çka po mendon ti?",
+          "audioId": "kapitel-4-3/cfare-mendon"
+        },
+        {
+          "id": "k4p3-ke-te-drejte",
+          "sq": "Ke të drejtë!",
+          "de": "Du hast recht!",
+          "pronunciation": "ke tö drejt",
+          "audioId": "kapitel-4-3/ke-te-drejte"
+        },
+        {
+          "id": "k4p3-jam-dakord",
+          "sq": "Jam dakord / Pajtohem",
+          "de": "Ich bin einverstanden / Ich stimme zu",
+          "pronunciation": "jam da-KORD / paj-TO-hem",
+          "audioId": "kapitel-4-3/jam-dakord"
+        },
+        {
+          "id": "k4p3-me-trego",
+          "sq": "Më trego!",
+          "de": "Erzähl mir (davon)! / Zeig es mir!",
+          "pronunciation": "mö tre-GO",
+          "kosovo": "Kallxom! / Trego!",
+          "kosovoNote": "„Kallxom!“ (Erzähl/Sag es mir!) hörst du im Kosovo fast jeden Tag in Gesprächen.",
+          "audioId": "kapitel-4-3/me-trego"
+        },
+        {
+          "id": "k4p3-te-degjoj",
+          "sq": "Po të dëgjoj",
+          "de": "Ich höre dir zu",
+          "pronunciation": "po tö dö-DJOJ",
+          "kosovo": "Jam tu t’dëgju",
+          "audioId": "kapitel-4-3/te-degjoj"
+        },
+        {
+          "id": "k4p3-jo-me-te-keq",
+          "sq": "Nuk e kisha me të keq",
+          "de": "Ich habe es nicht böse gemeint",
+          "pronunciation": "nuk e KI-scha me tö ketsch",
+          "kosovo": "S’e pata me t’keq",
+          "audioId": "kapitel-4-3/jo-me-te-keq"
+        },
+        {
+          "id": "k4p3-me-fal-te-lutem",
+          "sq": "Më fal, të lutem!",
+          "de": "Verzeih mir, bitte!",
+          "pronunciation": "mö fal tö LU-tem",
+          "audioId": "kapitel-4-3/me-fal-te-lutem"
+        },
+        {
+          "id": "k4p3-te-besoj",
+          "sq": "Të besoj",
+          "de": "Ich glaube dir / Ich vertraue dir",
+          "pronunciation": "tö be-SOJ",
+          "audioId": "kapitel-4-3/te-besoj"
+        },
+        {
+          "id": "k4p3-gjejme-zgjidhje",
+          "sq": "Do të gjejmë një zgjidhje",
+          "de": "Wir werden eine Lösung finden",
+          "pronunciation": "do tö djej-mö njö SDJIDH-je",
+          "kosovo": "Kemi me gjetë një zgjidhje",
+          "audioId": "kapitel-4-3/gjejme-zgjidhje"
+        },
+        {
+          "id": "k4p3-bashke-jemi-me-te-forte",
+          "sq": "Bashkë jemi më të fortë",
+          "de": "Zusammen sind wir stärker",
+          "pronunciation": "baschk JE-mi mö tö fort",
+          "audioId": "kapitel-4-3/bashke-jemi-me-te-forte"
+        },
+        {
+          "id": "k4p3-me-perqafo",
+          "sq": "Më përqafo!",
+          "de": "Umarme mich!",
+          "pronunciation": "mö pör-tscha-FO",
+          "audioId": "kapitel-4-3/me-perqafo"
+        },
+        {
+          "id": "k4p3-te-puth",
+          "sq": "Të puth!",
+          "de": "Ich küsse dich! (auch als liebevoller Abschied am Telefon)",
+          "pronunciation": "tö puth",
+          "audioId": "kapitel-4-3/te-puth"
+        },
+        {
+          "id": "k4p3-e-meriton",
+          "sq": "E meriton!",
+          "de": "Du verdienst es!",
+          "pronunciation": "e me-ri-TON",
+          "audioId": "kapitel-4-3/e-meriton"
+        },
+        {
+          "id": "k4p3-gjithmone-me-ty",
+          "sq": "Jam gjithmonë me ty",
+          "de": "Ich bin immer bei dir / für dich da",
+          "pronunciation": "jam djith-MON me tü",
+          "audioId": "kapitel-4-3/gjithmone-me-ty"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Partner A",
+          "sq": "Më fal për më herët, nuk e kisha me të keq.",
+          "de": "Entschuldige wegen vorhin, ich habe es nicht böse gemeint.",
+          "kosovo": "Më fal për ma herët, s’e pata me t’keq.",
+          "audioId": "kapitel-4-3/dialog-1"
+        },
+        {
+          "speaker": "Partner B",
+          "sq": "E di, të besoj. Çfarë mendon, a flasim qetë?",
+          "de": "Ich weiß, ich glaube dir. Was meinst du, reden wir in Ruhe?",
+          "kosovo": "E di, të besoj. Çka po mendon, a flasim qetë?",
+          "audioId": "kapitel-4-3/dialog-2"
+        },
+        {
+          "speaker": "Partner A",
+          "sq": "Jam dakord! Më trego si ndihesh, po të dëgjoj.",
+          "de": "Einverstanden! Erzähl mir, wie du dich fühlst, ich höre dir zu.",
+          "audioId": "kapitel-4-3/dialog-3"
+        },
+        {
+          "speaker": "Partner B",
+          "sq": "Faleminderit. Do të gjejmë një zgjidhje bashkë.",
+          "de": "Danke. Wir finden zusammen eine Lösung.",
+          "audioId": "kapitel-4-3/dialog-4"
+        },
+        {
+          "speaker": "Partner A",
+          "sq": "Ke të drejtë! Eja, më përqafo, të dua!",
+          "de": "Du hast recht! Komm, umarme mich, ich liebe dich!",
+          "audioId": "kapitel-4-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Të puth!“ am Ende eines Anrufs",
+        "body": "Wundere dich nicht, wenn Familienmitglieder (Mütter, Schwestern, Tanten) oder Partner ein Telefonat mit „Të puth!“ (wörtlich: Ich küsse dich!) beenden. Im Albanischen ist das ein ganz normaler, liebevoller Abschiedsgruß – ungefähr wie „Drück dich!“ oder „Küsschen!“ im Deutschen."
+      },
+      "exercises": [
+        {
+          "id": "k4p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Ke të drejtë!“?",
+          "options": ["Du hast recht!", "Ich höre dir zu", "Es tut mir leid", "Umarme mich!"],
+          "correctIndex": 0,
+          "explanation": "„Ke të drejtë!“ bedeutet „Du hast recht!“."
+        },
+        {
+          "id": "k4p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie fragt man jemanden im Kosovo umgangssprachlich „Erzähl es mir!“?",
+          "options": ["Kallxom!", "Të puth!", "Jam dakord", "S’e pata"],
+          "correctIndex": 0,
+          "explanation": "„Kallxom!“ (Standard: „Më trego!“) bedeutet „Erzähl / sag es mir!“."
+        },
+        {
+          "id": "k4p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Was denkst du?“",
+          "targetSq": "Çfarë mendon ti?",
+          "tokens": ["ti?", "Çfarë", "mendon"],
+          "explanation": "„mendon“ kommt von „mendoj“ (denken)."
+        },
+        {
+          "id": "k4p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich bin immer bei dir.“",
+          "targetSq": "Jam gjithmonë me ty",
+          "tokens": ["me", "Jam", "ty", "gjithmonë"],
+          "explanation": "„gjithmonë“ heißt „immer“."
+        },
+        {
+          "id": "k4p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Ich glaube dir“:",
+          "sentenceBefore": "Të",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["besoj"],
+          "explanation": "„Të besoj“ = Ich glaube / vertraue dir."
+        },
+        {
+          "id": "k4p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das fehlende Wort für „einverstanden“:",
+          "sentenceBefore": "Jam",
+          "sentenceAfter": "me ty.",
+          "acceptedAnswers": ["dakord"],
+          "explanation": "„Jam dakord“ = Ich bin einverstanden."
+        }
+      ]
+    }
+  ]
+}

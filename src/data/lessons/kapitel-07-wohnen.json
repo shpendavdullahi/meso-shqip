@@ -1,0 +1,612 @@
+{
+  "id": "kapitel-07-wohnen",
+  "number": 7,
+  "title": "Wohnen, Haushalt & Alltag vor Ort",
+  "level": "A1–A2",
+  "description": "Über Herkunft, Wohnung, Zimmer und Möbel sprechen sowie den täglichen Ablauf im gemeinsamen Haushalt meistern.",
+  "parts": [
+    {
+      "id": "lektion-7-gespraeche-leben",
+      "partNumber": 1,
+      "title": "Gespräche & Ankommen vor Ort",
+      "subtitle": "Über Herkunft, Alltag & Zukunft sprechen",
+      "description": "Erste echte Gespräche über Herkunft, Beruf, Wetter, Familie und das gemeinsame Leben vor Ort.",
+      "vocab": [
+        {
+          "id": "l7-nga-jeni",
+          "sq": "Nga jeni?",
+          "de": "Woher kommen Sie / kommt ihr?",
+          "pronunciation": "nga JE-ni",
+          "kosovo": "Prej kahit jeni? / Nga jeni?",
+          "kosovoNote": "Im Kosovo hört man umgangssprachlich sehr häufig „Prej kahit je?“ (Woher bist du?).",
+          "audioId": "lektion-7/nga-jeni"
+        },
+        {
+          "id": "l7-vij-nga-gjermania",
+          "sq": "Unë vij nga Gjermania",
+          "de": "Ich komme aus Deutschland",
+          "pronunciation": "un wij nga djer-ma-NI-a",
+          "kosovo": "Unë jam prej Gjermanisë",
+          "kosovoNote": "Die Konstruktion mit „prej“ (aus/von) ist im Kosovo sehr beliebt: „Jam prej Gjermanisë“ / „Prej Zvicrës“.",
+          "audioId": "lektion-7/vij-nga-gjermania"
+        },
+        {
+          "id": "l7-cfare-pune-beni",
+          "sq": "Çfarë pune bëni?",
+          "de": "Was arbeiten Sie beruflich?",
+          "pronunciation": "tscha-RÖ PU-ne BÖ-ni",
+          "kosovo": "Çka punoni?",
+          "audioId": "lektion-7/cfare-pune-beni"
+        },
+        {
+          "id": "l7-kohe-e-bukur",
+          "sq": "Sot bën kohë e bukur",
+          "de": "Heute ist schönes Wetter",
+          "pronunciation": "sot bön ko e BU-kur",
+          "kosovo": "Sot asht mot i mirë",
+          "kosovoNote": "Für Wetter sagt man im Kosovo oft einfach „mot“ (z. B. „mot i mirë“ / „mot i ftohtë“).",
+          "audioId": "lektion-7/kohe-e-bukur"
+        },
+        {
+          "id": "l7-dua-te-flas",
+          "sq": "Dua të flas shqip me familjen",
+          "de": "Ich möchte mit der Familie Albanisch sprechen",
+          "pronunciation": "DU-a tö flas schtschip me fa-MI-ljen",
+          "kosovo": "Du me fol shqip me familjen",
+          "kosovoNote": "Typisches Beispiel für den Kosovo-Infinitiv mit „me“: „Du me fol“ statt „Dua të flas“.",
+          "audioId": "lektion-7/dua-te-flas"
+        },
+        {
+          "id": "l7-shtepia-jone",
+          "sq": "Shtëpia jonë",
+          "de": "Unser Zuhause / unser Haus",
+          "pronunciation": "schtö-PI-a JON",
+          "kosovo": "Shpia jonë",
+          "kosovoNote": "„Shtëpia“ wird in der gesprochenen Alltagssprache fast immer zu „Shpia“ verkürzt.",
+          "audioId": "lektion-7/shtepia-jone"
+        },
+        {
+          "id": "l7-me-pelqen-ketu",
+          "sq": "Më pëlqen shumë këtu",
+          "de": "Es gefällt mir hier sehr gut",
+          "pronunciation": "mö pöl-TSCHEN schum kö-TU",
+          "audioId": "lektion-7/me-pelqen-ketu"
+        },
+        {
+          "id": "l7-nuk-e-di",
+          "sq": "Nuk e di",
+          "de": "Ich weiß es nicht",
+          "pronunciation": "nuk e di",
+          "kosovo": "S’e di",
+          "audioId": "lektion-7/nuk-e-di"
+        },
+        {
+          "id": "l7-sigurisht",
+          "sq": "Sigurisht! / Patjetër!",
+          "de": "Natürlich! / Auf jeden Fall!",
+          "pronunciation": "si-gu-RISCHT / pa-TJE-tör",
+          "audioId": "lektion-7/sigurisht"
+        },
+        {
+          "id": "l7-se-shpejti",
+          "sq": "Shpresoj të shihemi së shpejti",
+          "de": "Ich hoffe, wir sehen uns bald wieder",
+          "pronunciation": "schpre-SOJ tö SCHI-he-mi sö SCHPEJ-ti",
+          "audioId": "lektion-7/se-shpejti"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Nachbarin",
+          "sq": "Mirëdita! Nga jeni ju?",
+          "de": "Guten Tag! Woher kommen Sie?",
+          "kosovo": "Mirëdita! Prej kahit jeni ju?",
+          "audioId": "lektion-7/dialog-1"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Unë vij nga Gjermania. Më pëlqen shumë këtu!",
+          "de": "Ich komme aus Deutschland. Es gefällt mir hier sehr gut!",
+          "kosovo": "Unë jam prej Gjermanisë. Më pëlqen shumë këtu!",
+          "audioId": "lektion-7/dialog-2"
+        },
+        {
+          "speaker": "Nachbarin",
+          "sq": "Sa bukur! A po mësoni shqip?",
+          "de": "Wie schön! Lernen Sie gerade Albanisch?",
+          "audioId": "lektion-7/dialog-3"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Po, dua të flas shqip me familjen dhe fqinjët!",
+          "de": "Ja, ich möchte mit der Familie und den Nachbarn Albanisch sprechen!",
+          "kosovo": "Po, du me fol shqip me familjen edhe me kojshitë!",
+          "audioId": "lektion-7/dialog-4"
+        },
+        {
+          "speaker": "Nachbarin",
+          "sq": "Patjetër! Shpresoj të shihemi së shpejti!",
+          "de": "Auf jeden Fall! Ich hoffe, wir sehen uns bald!",
+          "audioId": "lektion-7/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Nachbarschaft & Zugehörigkeit („Kojshitë“)",
+        "body": "Im Kosovo und in Albanien spielt gute Nachbarschaft eine riesige Rolle – Nachbarn grüßt man herzlich, trinkt spontan einen Kaffee zusammen und hilft sich selbstverständlich aus. Im Standard-Albanisch heißt Nachbarn „fqinjët“, im Kosovo-Alltag hörst du oft das liebevolle Wort „kojshitë“."
+      },
+      "exercises": [
+        {
+          "id": "l7-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Welcher Satz drückt das gleiche aus wie „Dua të flas shqip“ – nur im Kosovo-Alltag?",
+          "options": ["S’e di shqip", "Du me fol shqip", "Nga jeni", "Sot asht mot i mirë"],
+          "correctIndex": 1,
+          "explanation": "Im Gegischen/Kosovarischen ersetzt „me + Partizip“ („du me fol“) die Standard-Konstruktion „të + Konjunktiv“ („dua të flas“)."
+        },
+        {
+          "id": "l7-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Më pëlqen shumë këtu“?",
+          "options": [
+            "Es gefällt mir hier sehr gut",
+            "Ich wohne nicht hier",
+            "Wann fährst du ab?",
+            "Ich weiß es nicht"
+          ],
+          "correctIndex": 0,
+          "explanation": "„këtu“ bedeutet „hier“, „më pëlqen shumë“ heißt „es gefällt mir sehr“."
+        },
+        {
+          "id": "l7-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich komme aus Deutschland.“",
+          "targetSq": "Unë vij nga Gjermania",
+          "tokens": ["Gjermania", "vij", "Unë", "nga"],
+          "explanation": "„vij nga“ bedeutet „ich komme aus“."
+        },
+        {
+          "id": "l7-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich weiß es nicht.“",
+          "targetSq": "Nuk e di",
+          "tokens": ["di", "e", "Nuk"],
+          "explanation": "Kurz und unverzichtbar im Alltag: „Nuk e di“ (Alltag kurz: „S’e di“)."
+        },
+        {
+          "id": "l7-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „unser Haus / Zuhause“ (Standard-Albanisch):",
+          "sentenceBefore": "Kjo është",
+          "sentenceAfter": "jonë.",
+          "acceptedAnswers": ["shtëpia", "shpia"],
+          "explanation": "Standard: „shtëpia jonë“; im Kosovo-Alltag oft „shpia jonë“."
+        },
+        {
+          "id": "l7-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Auf jeden Fall! / Sicher!“",
+          "sentenceBefore": "Po,",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["patjetër", "sigurisht"],
+          "explanation": "Beide Wörter („patjetër“ und „sigurisht“) bedeuten „auf jeden Fall / sicher!“."
+        }
+      ]
+    },
+    {
+      "id": "lektion-7-teil-2",
+      "partNumber": 2,
+      "title": "Wohnung, Zimmer & Zuhause",
+      "subtitle": "Räume & Einrichtung",
+      "description": "Zimmer, Möbel, Schlüssel, WLAN-Passwort und alles, was man über Wohnung, Miete und Nachbarn wissen muss.",
+      "vocab": [
+        {
+          "id": "k7p2-banesa",
+          "sq": "Banesa / Apartamenti",
+          "de": "Die Wohnung / Das Apartment",
+          "pronunciation": "ba-NE-sa / a-par-ta-MEN-ti",
+          "kosovo": "Banesa",
+          "kosovoNote": "Im Kosovo ist „banesa“ das übliche Alltagswort für Wohnung.",
+          "audioId": "kapitel-7-2/banesa"
+        },
+        {
+          "id": "k7p2-dhoma-ndenjes",
+          "sq": "Dhoma e ndenjes / Salloni",
+          "de": "Das Wohnzimmer",
+          "pronunciation": "DHO-ma e NDEN-jes / sa-LO-ni",
+          "kosovo": "Dhoma e ditës / Salloni",
+          "audioId": "kapitel-7-2/dhoma-ndenjes"
+        },
+        {
+          "id": "k7p2-dhoma-gjumit",
+          "sq": "Dhoma e gjumit",
+          "de": "Das Schlafzimmer",
+          "pronunciation": "DHO-ma e DJU-mit",
+          "audioId": "kapitel-7-2/dhoma-gjumit"
+        },
+        {
+          "id": "k7p2-kuzhina-banjo",
+          "sq": "Kuzhina dhe banjoja",
+          "de": "Die Küche und das Badezimmer",
+          "pronunciation": "ku-SCHI-na dhe ban-JO-ja",
+          "audioId": "kapitel-7-2/kuzhina-banjo"
+        },
+        {
+          "id": "k7p2-ballkoni-oborri",
+          "sq": "Ballkoni / Oborri",
+          "de": "Der Balkon / Der Hof (Garten)",
+          "pronunciation": "bal-KO-ni / o-BO-rri",
+          "audioId": "kapitel-7-2/ballkoni-oborri"
+        },
+        {
+          "id": "k7p2-dera-dritarja",
+          "sq": "Dera dhe dritarja",
+          "de": "Die Tür und das Fenster",
+          "pronunciation": "DE-ra dhe dri-TA-rja",
+          "audioId": "kapitel-7-2/dera-dritarja"
+        },
+        {
+          "id": "k7p2-shtrati-tavolina",
+          "sq": "Shtrati, divani, tavolina, karrigia",
+          "de": "Das Bett, das Sofa, der Tisch, der Stuhl",
+          "pronunciation": "SCHTRA-ti, di-WA-ni, ta-wo-LI-na, ka-RRI-gja",
+          "kosovo": "Krevati / Shtrati, kauçi, tavolina, karrika",
+          "audioId": "kapitel-7-2/shtrati-tavolina"
+        },
+        {
+          "id": "k7p2-celesi",
+          "sq": "Çelësi",
+          "de": "Der Schlüssel",
+          "pronunciation": "TSCHE-lö-si",
+          "audioId": "kapitel-7-2/celesi"
+        },
+        {
+          "id": "k7p2-drita-ngrohja",
+          "sq": "Drita / Rryma / Ngrohja",
+          "de": "Das Licht / Der Strom / Die Heizung",
+          "pronunciation": "DRI-ta / RRÜ-ma / NGROH-ja",
+          "kosovo": "Drita / Rryma / Nxemja",
+          "kosovoNote": "Für Heizung sagt man im Kosovo im Alltag fast immer „nxemja“.",
+          "audioId": "kapitel-7-2/drita-ngrohja"
+        },
+        {
+          "id": "k7p2-interneti-fjalekalimi",
+          "sq": "Interneti / Fjalëkalimi",
+          "de": "Das Internet / Das Passwort (WLAN)",
+          "pronunciation": "in-ter-NE-ti / fja-lö-ka-LI-mi",
+          "audioId": "kapitel-7-2/interneti-fjalekalimi"
+        },
+        {
+          "id": "k7p2-qiraja",
+          "sq": "Qiraja (me qira)",
+          "de": "Die Miete (zur Miete)",
+          "pronunciation": "tschi-RA-ja",
+          "audioId": "kapitel-7-2/qiraja"
+        },
+        {
+          "id": "k7p2-fqinji",
+          "sq": "Fqinji / Fqinja",
+          "de": "Der Nachbar / Die Nachbarin",
+          "pronunciation": "FTSCHI-nji / FTSCHI-nja",
+          "kosovo": "Kojshia",
+          "audioId": "kapitel-7-2/fqinji"
+        },
+        {
+          "id": "k7p2-lagjja",
+          "sq": "Lagjja",
+          "de": "Das Stadtviertel / Die Nachbarschaft",
+          "pronunciation": "LA-djja",
+          "kosovo": "Lagjja / Mahalla",
+          "audioId": "kapitel-7-2/lagjja"
+        },
+        {
+          "id": "k7p2-e-paster-ndricuar",
+          "sq": "E pastër dhe e ndriçuar",
+          "de": "Sauber und hell",
+          "pronunciation": "e PA-stör dhe e ndri-TSCHU-ar",
+          "audioId": "kapitel-7-2/e-paster-ndricuar"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Gastgeber",
+          "sq": "Kjo është banesa jonë e re! Këtu është salloni dhe kuzhina.",
+          "de": "Das ist unsere neue Wohnung! Hier ist das Wohnzimmer und die Küche.",
+          "kosovo": "Kjo asht banesa jonë e re! Këtu asht salloni edhe kuzhina.",
+          "audioId": "kapitel-7-2/dialog-1"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Sa e bukur dhe e ndriçuar! Edhe ballkoni është i madh.",
+          "de": "Wie schön und hell! Auch der Balkon ist groß.",
+          "audioId": "kapitel-7-2/dialog-2"
+        },
+        {
+          "speaker": "Gastgeber",
+          "sq": "Këtu djathtas është dhoma e gjumit dhe banjoja.",
+          "de": "Hier rechts sind das Schlafzimmer und das Badezimmer.",
+          "audioId": "kapitel-7-2/dialog-3"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Si është lagjja? A keni fqinjë të mirë?",
+          "de": "Wie ist das Viertel? Habt ihr nette Nachbarn?",
+          "kosovo": "Qysh asht lagjja? A keni kojshi të mirë?",
+          "audioId": "kapitel-7-2/dialog-4"
+        },
+        {
+          "speaker": "Gastgeber",
+          "sq": "Po, shumë të mirë dhe lagjja është e qetë.",
+          "de": "Ja, sehr nette, und die Gegend ist ruhig.",
+          "audioId": "kapitel-7-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Schuhe aus an der Haustür!",
+        "body": "In fast jedem albanischen Haushalt zieht man direkt an der Eingangstür („dera“) die Straßenschuhe aus und schlüpft in Hausschuhe („papuçe“ / Kosovo auch „papaçe“), die für Gäste immer bereitstehen. Frage beim Reinkommen kurz „Ku t’i lë këpucët?“ (Wo soll ich die Schuhe hinstellen?) – das zeigt sofort Aufmerksamkeit."
+      },
+      "exercises": [
+        {
+          "id": "k7p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Welcher Raum ist „Dhoma e gjumit“?",
+          "options": ["Küche", "Wohnzimmer", "Schlafzimmer", "Badezimmer"],
+          "correctIndex": 2,
+          "explanation": "„gjumë“ heißt Schlaf – also ist „dhoma e gjumit“ das Schlafzimmer."
+        },
+        {
+          "id": "k7p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was ist „Çelësi“?",
+          "options": ["Das Fenster", "Der Schlüssel", "Die Miete", "Das Licht"],
+          "correctIndex": 1,
+          "explanation": "„Çelësi“ bedeutet „der Schlüssel“."
+        },
+        {
+          "id": "k7p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Die Wohnung ist sauber und hell.“",
+          "targetSq": "Banesa është e pastër dhe e ndriçuar",
+          "tokens": ["pastër", "e", "ndriçuar", "Banesa", "dhe", "është", "e"],
+          "explanation": "Beide Adjektive bekommen den weiblichen Artikel „e“ passend zu „banesa“."
+        },
+        {
+          "id": "k7p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wie lautet das WLAN-Passwort?“",
+          "targetSq": "Cili është fjalëkalimi?",
+          "tokens": ["fjalëkalimi?", "Cili", "është"],
+          "explanation": "„fjalëkalimi“ setzt sich aus „fjalë“ (Wort) und „kalim“ (Durchgang) zusammen."
+        },
+        {
+          "id": "k7p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Balkon“:",
+          "sentenceBefore": "Po pijmë kafe në",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["ballkon"],
+          "explanation": "„ballkon“ (bestimmt: „ballkoni“) = Balkon."
+        },
+        {
+          "id": "k7p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Fenster“:",
+          "sentenceBefore": "Hape",
+          "sentenceAfter": ", të lutem.",
+          "acceptedAnswers": ["dritaren"],
+          "explanation": "„dritare“ (bestimmter Akkusativ: „dritaren“) = das Fenster."
+        }
+      ]
+    },
+    {
+      "id": "lektion-7-teil-3",
+      "partNumber": 3,
+      "title": "Tagesablauf & Haushalt",
+      "subtitle": "Routinen von morgens bis abends",
+      "description": "Über den eigenen Tagesablauf berichten und Aufgaben im Haushalt auf Albanisch absprechen.",
+      "vocab": [
+        {
+          "id": "k7p3-zgjohem",
+          "sq": "Zgjohem herët",
+          "de": "Ich wache früh auf / stehe früh auf",
+          "pronunciation": "SDJO-hem HE-röt",
+          "audioId": "kapitel-7-3/zgjohem"
+        },
+        {
+          "id": "k7p3-shkoj-ne-pune",
+          "sq": "Shkoj në punë",
+          "de": "Ich gehe zur Arbeit",
+          "pronunciation": "schkoj nö pun",
+          "audioId": "kapitel-7-3/shkoj-ne-pune"
+        },
+        {
+          "id": "k7p3-kthehem",
+          "sq": "Kthehem në shtëpi",
+          "de": "Ich komme nach Hause zurück",
+          "pronunciation": "KTHE-hem nö schtö-PI",
+          "kosovo": "Kthehem n’shpi",
+          "audioId": "kapitel-7-3/kthehem"
+        },
+        {
+          "id": "k7p3-pushoj-pak",
+          "sq": "Pushoj pak",
+          "de": "Ich ruhe mich kurz aus",
+          "pronunciation": "pu-SCHOJ pak",
+          "audioId": "kapitel-7-3/pushoj-pak"
+        },
+        {
+          "id": "k7p3-pastroj",
+          "sq": "Pastroj shtëpinë",
+          "de": "Ich putze die Wohnung / das Haus",
+          "pronunciation": "pa-STROJ schtö-PIN",
+          "kosovo": "Pastroj / Fshij shpinë",
+          "audioId": "kapitel-7-3/pastroj"
+        },
+        {
+          "id": "k7p3-laj-rrobat",
+          "sq": "Laj rrobat",
+          "de": "Ich wasche die Wäsche",
+          "pronunciation": "laj RRO-bat",
+          "kosovo": "Laj teshat",
+          "kosovoNote": "Für Kleidung/Wäsche sagt man im Kosovo sehr oft „teshat“ statt „rrobat“.",
+          "audioId": "kapitel-7-3/laj-rrobat"
+        },
+        {
+          "id": "k7p3-bej-pazar",
+          "sq": "Bëj pazar / Bëj blerje",
+          "de": "Ich gehe einkaufen",
+          "pronunciation": "böj pa-SAR",
+          "audioId": "kapitel-7-3/bej-pazar"
+        },
+        {
+          "id": "k7p3-hedh-mbeturinat",
+          "sq": "Hedh mbeturinat",
+          "de": "Ich bringe den Müll raus",
+          "pronunciation": "hedh mbe-tu-RI-nat",
+          "kosovo": "Gjuaj bërllogun",
+          "kosovoNote": "Im Kosovo ist „bërllog“ das völlig normale Alltagswort für Müll!",
+          "audioId": "kapitel-7-3/hedh-mbeturinat"
+        },
+        {
+          "id": "k7p3-hap-mbyll-dritaren",
+          "sq": "Hap dritaren / Mbyll derën",
+          "de": "Ich mache das Fenster auf / die Tür zu",
+          "pronunciation": "hap dri-TA-ren / mbül DE-rön",
+          "audioId": "kapitel-7-3/hap-mbyll-dritaren"
+        },
+        {
+          "id": "k7p3-duhet-te-blejme",
+          "sq": "Duhet të blejmë ...",
+          "de": "Wir müssen ... kaufen",
+          "pronunciation": "DU-het tö blejm",
+          "kosovo": "Duhet me ble ...",
+          "audioId": "kapitel-7-3/duhet-te-blejme"
+        },
+        {
+          "id": "k7p3-bej-dush",
+          "sq": "Bëj dush",
+          "de": "Ich dusche",
+          "pronunciation": "böj dusch",
+          "audioId": "kapitel-7-3/bej-dush"
+        },
+        {
+          "id": "k7p3-lexoj-shoh-tv",
+          "sq": "Lexoj një libër / Shikoj televizor",
+          "de": "Ich lese ein Buch / Ich schaue fern",
+          "pronunciation": "le-DSOJ njö LI-bör / schi-KOJ te-le-wi-SOR",
+          "audioId": "kapitel-7-3/lexoj-shoh-tv"
+        },
+        {
+          "id": "k7p3-shkoj-te-fle",
+          "sq": "Shkoj të fle",
+          "de": "Ich gehe schlafen",
+          "pronunciation": "schkoj tö fle",
+          "kosovo": "Po shkoj me fjetë",
+          "audioId": "kapitel-7-3/shkoj-te-fle"
+        },
+        {
+          "id": "k7p3-gjume-te-embel",
+          "sq": "Gjumë të ëmbël!",
+          "de": "Schlaf gut! / Süße Träume!",
+          "pronunciation": "DJUM tö ÖM-böl",
+          "audioId": "kapitel-7-3/gjume-te-embel"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Partnerin",
+          "sq": "Në çfarë ore kthehesh në shtëpi sot?",
+          "de": "Um wie viel Uhr kommst du heute nach Hause?",
+          "kosovo": "N’sa ora kthehesh n’shpi sot?",
+          "audioId": "kapitel-7-3/dialog-1"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Rreth orës gjashtë. A duhet të blej diçka rrugës?",
+          "de": "Gegen sechs Uhr. Soll ich unterwegs etwas kaufen?",
+          "kosovo": "Rreth orës gjashtë. A duhet me ble diçka rrugës?",
+          "audioId": "kapitel-7-3/dialog-2"
+        },
+        {
+          "speaker": "Partnerin",
+          "sq": "Po, bukë dhe qumësht! Unë pastroj kuzhinën tani.",
+          "de": "Ja, Brot und Milch! Ich mache jetzt die Küche sauber.",
+          "audioId": "kapitel-7-3/dialog-3"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Super! Kur të kthehem, hedh mbeturinat dhe gatuajmë darkën.",
+          "de": "Super! Wenn ich zurückkomme, bringe ich den Müll raus und wir kochen Abendessen.",
+          "kosovo": "Super! Kur t’kthehna, e gjuaj bërllogun edhe gatuajmë.",
+          "audioId": "kapitel-7-3/dialog-4"
+        },
+        {
+          "speaker": "Partnerin",
+          "sq": "Faleminderit, zemër! Shihemi më vonë.",
+          "de": "Danke, Schatz! Bis später.",
+          "audioId": "kapitel-7-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Gjumë të ëmbël!“ am Abend",
+        "body": "Wenn man sich gute Nacht wünscht, folgt nach „Natën e mirë!“ fast immer ein zärtliches „Gjumë të ëmbël!“ (wörtlich: süßen Schlaf!) – besonders für Partner und Kinder."
+      },
+      "exercises": [
+        {
+          "id": "k7p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet im Kosovo-Alltag „Laj teshat“?",
+          "options": [
+            "Ich putze die Wohnung",
+            "Ich wasche die Wäsche",
+            "Ich gehe zur Arbeit",
+            "Ich bringe den Müll raus"
+          ],
+          "correctIndex": 1,
+          "explanation": "„teshat“ (Standard: „rrobat“) sind Kleidung/Wäsche; „laj“ = ich wasche."
+        },
+        {
+          "id": "k7p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie sagst du abends „Ich gehe schlafen“?",
+          "options": ["Zgjohem herët", "Pushoj pak", "Shkoj të fle", "Bëj dush"],
+          "correctIndex": 2,
+          "explanation": "„Shkoj të fle“ (Kosovo: „Po shkoj me fjetë“) bedeutet „Ich gehe schlafen“."
+        },
+        {
+          "id": "k7p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich stehe früh auf.“",
+          "targetSq": "Zgjohem herët",
+          "tokens": ["herët", "Zgjohem"],
+          "explanation": "„Zgjohem“ = ich wache auf / stehe auf."
+        },
+        {
+          "id": "k7p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wir müssen Brot kaufen.“",
+          "targetSq": "Duhet të blejmë bukë",
+          "tokens": ["bukë", "të", "Duhet", "blejmë"],
+          "explanation": "„Duhet të blejmë ...“ = wir müssen ... kaufen."
+        },
+        {
+          "id": "k7p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Arbeit“:",
+          "sentenceBefore": "Shkoj në",
+          "sentenceAfter": "në mëngjes.",
+          "acceptedAnswers": ["punë"],
+          "explanation": "„në punë“ = zur / bei der Arbeit."
+        },
+        {
+          "id": "k7p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Schlaf gut / süßen Schlaf!“",
+          "sentenceBefore": "Gjumë të",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["ëmbël"],
+          "explanation": "„Gjumë të ëmbël!“ = Süße Träume!"
+        }
+      ]
+    }
+  ]
+}

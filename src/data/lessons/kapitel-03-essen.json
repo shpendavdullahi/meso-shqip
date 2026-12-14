@@ -1,0 +1,629 @@
+{
+  "id": "kapitel-03-essen",
+  "number": 3,
+  "title": "Essen, Kaffee & Küche",
+  "level": "A1",
+  "description": "Von der albanischen Kaffeekultur über frische Lebensmittel auf dem Markt bis zum gemeinsamen Kochen und Komplimenten am Esstisch.",
+  "parts": [
+    {
+      "id": "lektion-3-essen-kaffee",
+      "partNumber": 1,
+      "title": "Café, Tisch & Gastfreundschaft",
+      "subtitle": "Am Tisch und im Café",
+      "description": "Alles rund um die berühmte Kaffeekultur, Komplimente für die Küche und höfliches Bestellen oder Ablehnen am Esstisch.",
+      "vocab": [
+        {
+          "id": "l3-ju-befte-mire",
+          "sq": "Ju bëftë mirë!",
+          "de": "Guten Appetit! / Wohl bekomm’s!",
+          "pronunciation": "ju BÖFT mir",
+          "kosovo": "Ju bëftë mirë! / Të bëftë mirë!",
+          "kosovoNote": "Für eine einzelne Person sagt man auch „Të bëftë mirë!“ (im Kosovo oft kurz „T’boft mirë!“).",
+          "note": "Wird sowohl vor dem Essen als auch freundlich gewünscht, wenn jemand gerade isst oder Kaffee trinkt.",
+          "audioId": "lektion-3/ju-befte-mire"
+        },
+        {
+          "id": "l3-te-lumshin-duart",
+          "sq": "Të lumshin duart!",
+          "de": "Großes Lob fürs Kochen! (wörtl.: Gesegnet seien deine Hände)",
+          "pronunciation": "tö LUM-schin DU-art",
+          "kosovo": "T’lumshin duart!",
+          "note": "Das schönste Kompliment, das man der Mutter, dem Vater oder Gastgeber nach dem Essen machen kann.",
+          "audioId": "lektion-3/te-lumshin-duart"
+        },
+        {
+          "id": "l3-shume-e-shijshme",
+          "sq": "Ishte shumë e shijshme!",
+          "de": "Es war sehr lecker!",
+          "pronunciation": "ISCH-te schum e SCHIJ-schme",
+          "audioId": "lektion-3/shume-e-shijshme"
+        },
+        {
+          "id": "l3-a-deshironi-kafe",
+          "sq": "A dëshironi një kafe?",
+          "de": "Möchten Sie / möchtet ihr einen Kaffee?",
+          "pronunciation": "a dö-schi-RO-ni njö KA-fe",
+          "kosovo": "A po doni një kafe? / A pini kafe?",
+          "kosovoNote": "Im Alltag fragt man fast immer direkt „A pini kafe?“ (Trinkt ihr Kaffee?) oder „A po don një kafe?“.",
+          "audioId": "lektion-3/a-deshironi-kafe"
+        },
+        {
+          "id": "l3-makiato",
+          "sq": "Një makiato të madhe, ju lutem",
+          "de": "Einen großen Macchiato, bitte",
+          "pronunciation": "njö ma-ki-A-to tö MA-dhe ju LU-tem",
+          "note": "Im Kosovo und in Albanien ist ein „Makiato e madhe“ (großer Macchiato) der absolute Café-Standard.",
+          "audioId": "lektion-3/makiato"
+        },
+        {
+          "id": "l3-uje",
+          "sq": "Ujë (me gaz / pa gaz)",
+          "de": "Wasser (mit / ohne Kohlensäure)",
+          "pronunciation": "UJ (me gas / pa gas)",
+          "audioId": "lektion-3/uje"
+        },
+        {
+          "id": "l3-caj",
+          "sq": "Çaj",
+          "de": "Tee",
+          "pronunciation": "tschaj",
+          "note": "Im Kosovo ist schwarzer Tee („çaj rusi“) in kleinen Gläsern am Abend ein echtes Ritual.",
+          "audioId": "lektion-3/caj"
+        },
+        {
+          "id": "l3-buke",
+          "sq": "Bukë",
+          "de": "Brot",
+          "pronunciation": "buk",
+          "note": "„Me hëngër bukë“ (Brot essen) steht im Alltag oft allgemein für „eine Mahlzeit essen“.",
+          "audioId": "lektion-3/buke"
+        },
+        {
+          "id": "l3-pite",
+          "sq": "Pite / Byrek",
+          "de": "Herzhaftes Blätterteiggebäck (mit Käse, Spinat oder Fleisch)",
+          "pronunciation": "PI-te / bü-REK",
+          "kosovo": "Pite / Flija",
+          "kosovoNote": "Im Kosovo sagt man meist „Pite“ (oder für das traditionelle Schichtgericht „Flija“), in Albanien eher „Byrek“.",
+          "audioId": "lektion-3/pite"
+        },
+        {
+          "id": "l3-jam-ngopur",
+          "sq": "Jam ngopur, faleminderit!",
+          "de": "Ich bin satt, danke!",
+          "pronunciation": "jam NGO-pur fa-le-min-DE-rit",
+          "kosovo": "U ngopa, faleminderit!",
+          "kosovoNote": "„U ngopa“ wird im Alltag besonders häufig gesagt, wenn freundlich nachgelegt werden soll.",
+          "audioId": "lektion-3/jam-ngopur"
+        },
+        {
+          "id": "l3-me-pelqen",
+          "sq": "Më pëlqen shumë",
+          "de": "Es gefällt mir / schmeckt mir sehr",
+          "pronunciation": "mö pöl-TSCHEN schum",
+          "audioId": "lektion-3/me-pelqen"
+        },
+        {
+          "id": "l3-gezuar",
+          "sq": "Gëzuar!",
+          "de": "Prost! / Zum Wohl!",
+          "pronunciation": "gö-SU-ar",
+          "audioId": "lektion-3/gezuar"
+        },
+        {
+          "id": "l3-llogarine",
+          "sq": "Llogarinë, ju lutem",
+          "de": "Die Rechnung, bitte",
+          "pronunciation": "lo-ga-RIN ju LU-tem",
+          "kosovo": "Faturën / Llogarinë, ju lutem",
+          "audioId": "lektion-3/llogarine"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Kellner",
+          "sq": "Mirëdita! Çfarë dëshironi të pini?",
+          "de": "Guten Tag! Was möchten Sie trinken?",
+          "kosovo": "Mirëdita! Çka po doni me pi?",
+          "audioId": "lektion-3/dialog-1"
+        },
+        {
+          "speaker": "Gast 1",
+          "sq": "Një makiato të madhe dhe një ujë pa gaz, ju lutem.",
+          "de": "Einen großen Macchiato und ein stilles Wasser, bitte.",
+          "audioId": "lektion-3/dialog-2"
+        },
+        {
+          "speaker": "Gast 2",
+          "sq": "Për mua një çaj, ju lutem.",
+          "de": "Für mich einen Tee, bitte.",
+          "audioId": "lektion-3/dialog-3"
+        },
+        {
+          "speaker": "Kellner",
+          "sq": "Po, menjëherë! Ju bëftë mirë!",
+          "de": "Ja, sofort! Wohl bekomm’s!",
+          "audioId": "lektion-3/dialog-4"
+        },
+        {
+          "speaker": "Gast 1",
+          "sq": "Faleminderit shumë! Ishte shumë e shijshme.",
+          "de": "Vielen Dank! Es war sehr lecker.",
+          "audioId": "lektion-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Gastfreundschaft & „Nachschlag“",
+        "body": "Bei Familienbesuchen wird oft liebevoll nachgeschenkt und aufgefüllt. Wenn du wirklich satt bist, hilft ein freundliches „U ngopa, faleminderit – ishte shumë e shijshme!“ (Ich bin satt, danke – es war sehr lecker!) zusammen mit „Të lumshin duart!“. Und im Café gilt: Oft will jemand für alle mitbezahlen – ein kleines Streiten um die Rechnung gehört zur Herzlichkeit dazu."
+      },
+      "exercises": [
+        {
+          "id": "l3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Welcher Satz ist das traditionelle Lob für jemanden, der toll gekocht hat?",
+          "options": ["Gëzuar!", "Të lumshin duart!", "Llogarinë, ju lutem", "U ngopa!"],
+          "correctIndex": 1,
+          "explanation": "„Të lumshin duart!“ bedeutet wörtlich „Gesegnet seien deine Hände“ und ist das höchste Kochkompliment."
+        },
+        {
+          "id": "l3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie wünschst du am Tisch „Guten Appetit!“?",
+          "options": ["Ju bëftë mirë!", "Më pëlqen shumë", "Ujë pa gaz", "Mirë se erdhët"],
+          "correctIndex": 0,
+          "explanation": "„Ju bëftë mirë!“ wünscht man sowohl vor dem Essen als auch beim Kaffeetrinken."
+        },
+        {
+          "id": "l3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Die Rechnung, bitte.“",
+          "targetSq": "Llogarinë, ju lutem",
+          "tokens": ["lutem", "Llogarinë,", "ju"],
+          "explanation": "Mit „Llogarinë, ju lutem“ bittet man im Café oder Restaurant um die Rechnung."
+        },
+        {
+          "id": "l3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Es war sehr lecker!“",
+          "targetSq": "Ishte shumë e shijshme!",
+          "tokens": ["shijshme!", "Ishte", "e", "shumë"],
+          "explanation": "„Ishte“ bedeutet „es war“, „shumë e shijshme“ heißt „sehr lecker“."
+        },
+        {
+          "id": "l3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Bestelle ein stilles Wasser – ergänze das Wort für „Wasser“:",
+          "sentenceBefore": "Një",
+          "sentenceAfter": "pa gaz, ju lutem.",
+          "acceptedAnswers": ["ujë", "uje"],
+          "explanation": "„Ujë“ heißt Wasser; „pa gaz“ ist ohne Kohlensäure, „me gaz“ ist mit Kohlensäure."
+        },
+        {
+          "id": "l3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Wie sagt man „Prost!“ auf Albanisch?",
+          "sentenceBefore": "",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["Gëzuar"],
+          "explanation": "„Gëzuar!“ sagt man beim Anstoßen (und übrigens auch zu Feiertagen wie Neujahr!)."
+        }
+      ]
+    },
+    {
+      "id": "lektion-3-teil-2",
+      "partNumber": 2,
+      "title": "Lebensmittel, Obst & Gemüse",
+      "subtitle": "Grundzutaten & Markt",
+      "description": "Die wichtigsten Lebensmittel für Einkauf, Frühstückstisch und die tägliche Familienküche.",
+      "vocab": [
+        {
+          "id": "k3p2-djathe",
+          "sq": "Djathë",
+          "de": "Käse (oft Schafskäse / Feta-Art)",
+          "pronunciation": "djath",
+          "note": "In albanischen Haushalten steht frischer weißer Käse („djathë i bardhë“) fast zu jeder Mahlzeit auf dem Tisch.",
+          "audioId": "kapitel-3-2/djathe"
+        },
+        {
+          "id": "k3p2-kos",
+          "sq": "Kos / Jogurt",
+          "de": "Joghurt / Naturjoghurt",
+          "pronunciation": "kos / jo-GURT",
+          "audioId": "kapitel-3-2/kos"
+        },
+        {
+          "id": "k3p2-veze",
+          "sq": "Vezë",
+          "de": "Ei / Eier",
+          "pronunciation": "wes",
+          "audioId": "kapitel-3-2/veze"
+        },
+        {
+          "id": "k3p2-qumesht",
+          "sq": "Qumësht / Gjalpë",
+          "de": "Milch / Butter",
+          "pronunciation": "TSCHU-möscht / DJALP",
+          "kosovo": "Tomël / Qumësht & Putër",
+          "kosovoNote": "Für Milch hörst du regional im Kosovo auch noch „tomël“, sehr häufig aber einfach „qumësht“.",
+          "audioId": "kapitel-3-2/qumesht"
+        },
+        {
+          "id": "k3p2-mish",
+          "sq": "Mish (pule / viçi)",
+          "de": "Fleisch (Hähnchen / Rind)",
+          "pronunciation": "misch (PU-le / WI-tschi)",
+          "audioId": "kapitel-3-2/mish"
+        },
+        {
+          "id": "k3p2-peshk",
+          "sq": "Peshk",
+          "de": "Fisch",
+          "pronunciation": "peschk",
+          "audioId": "kapitel-3-2/peshk"
+        },
+        {
+          "id": "k3p2-oriz-patate",
+          "sq": "Oriz dhe patate",
+          "de": "Reis und Kartoffeln",
+          "pronunciation": "o-RIS dhe pa-TA-te",
+          "kosovo": "Oriz edhe kompir",
+          "kosovoNote": "Für Kartoffeln sagt man im Kosovo neben „patate“ sehr oft „kompir“.",
+          "audioId": "kapitel-3-2/oriz-patate"
+        },
+        {
+          "id": "k3p2-domate-tranguj",
+          "sq": "Domate dhe tranguj",
+          "de": "Tomaten und Gurken",
+          "pronunciation": "do-MA-te dhe TRAN-guj",
+          "kosovo": "Domate / Paradajz edhe kastravec",
+          "audioId": "kapitel-3-2/domate-tranguj"
+        },
+        {
+          "id": "k3p2-speca",
+          "sq": "Speca",
+          "de": "Paprika",
+          "pronunciation": "SPE-tsa",
+          "note": "Gefüllte Paprika („speca të mbushur“) oder gebratene Paprika in Sahne („speca me gjizë/mazë“) sind Klassiker!",
+          "audioId": "kapitel-3-2/speca"
+        },
+        {
+          "id": "k3p2-qepe-hudher",
+          "sq": "Qepë dhe hudhër",
+          "de": "Zwiebeln und Knoblauch",
+          "pronunciation": "TSCHEP dhe HU-dhör",
+          "audioId": "kapitel-3-2/qepe-hudher"
+        },
+        {
+          "id": "k3p2-molle-rrush",
+          "sq": "Mollë, banane dhe rrush",
+          "de": "Äpfel, Bananen und Weintrauben",
+          "pronunciation": "mol, ba-NA-ne dhe rrusch",
+          "audioId": "kapitel-3-2/molle-rrush"
+        },
+        {
+          "id": "k3p2-shalqiri",
+          "sq": "Shalqiri / Pjepri",
+          "de": "Wassermelone / Honigmelone",
+          "pronunciation": "schal-TSCHI-ri / PJE-pri",
+          "kosovo": "Bostan / Bostani",
+          "kosovoNote": "Im Sommer im Kosovo heißt Wassermelone im Alltag oft „bostan“ (oder „karpuz“).",
+          "audioId": "kapitel-3-2/shalqiri"
+        },
+        {
+          "id": "k3p2-kripe-sheqer",
+          "sq": "Kripë, piper dhe sheqer",
+          "de": "Salz, Pfeffer und Zucker",
+          "pronunciation": "krip, pi-PER dhe sche-TSCHER",
+          "audioId": "kapitel-3-2/kripe-sheqer"
+        },
+        {
+          "id": "k3p2-vaj-ulliri",
+          "sq": "Vaj ulliri",
+          "de": "Olivenöl",
+          "pronunciation": "waj u-LI-ri",
+          "audioId": "kapitel-3-2/vaj-ulliri"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Mutter",
+          "sq": "Çfarë të blejmë në treg sot?",
+          "de": "Was sollen wir heute auf dem Markt kaufen?",
+          "kosovo": "Çka me ble në pazar sot?",
+          "audioId": "kapitel-3-2/dialog-1"
+        },
+        {
+          "speaker": "Tochter",
+          "sq": "Na duhen domate, speca dhe djathë i bardhë.",
+          "de": "Wir brauchen Tomaten, Paprika und weißen Käse.",
+          "audioId": "kapitel-3-2/dialog-2"
+        },
+        {
+          "speaker": "Mutter",
+          "sq": "A kemi vezë dhe qumësht në shtëpi?",
+          "de": "Haben wir Eier und Milch zu Hause?",
+          "audioId": "kapitel-3-2/dialog-3"
+        },
+        {
+          "speaker": "Tochter",
+          "sq": "Vezë kemi, por qumësht dhe bukë duhet të blejmë.",
+          "de": "Eier haben wir, aber Milch und Brot müssen wir kaufen.",
+          "kosovo": "Vezë kemi, ama qumësht edhe bukë duhet me ble.",
+          "audioId": "kapitel-3-2/dialog-4"
+        },
+        {
+          "speaker": "Mutter",
+          "sq": "Mirë, marrim edhe një shalqi të freskët!",
+          "de": "Gut, dann nehmen wir auch eine frische Wassermelone!",
+          "audioId": "kapitel-3-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Tregu / Pazari“ – Frisches vom Wochenmarkt",
+        "body": "Obst und Gemüse kauft man im Kosovo und in Albanien am liebsten frisch auf dem Markt („tregu“ / Kosovo oft „pazari“). Tomaten, Paprika und Wassermelonen haben im Sommer einen ganz eigenen, intensiven Geschmack – und oft darf man direkt ein Stück probieren."
+      },
+      "exercises": [
+        {
+          "id": "k3p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was ist „Speca“ auf Deutsch?",
+          "options": ["Zwiebeln", "Paprika", "Kartoffeln", "Oliven"],
+          "correctIndex": 1,
+          "explanation": "„Speca“ (Einzahl: „spec“) sind Paprika."
+        },
+        {
+          "id": "k3p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welches Wort hörst du im Kosovo-Alltag oft für „Kartoffeln“?",
+          "options": ["Kompir", "Qepë", "Djathë", "Rrush"],
+          "correctIndex": 0,
+          "explanation": "Neben Standard „patate“ sagt man im Kosovo im Alltag oft „kompir“."
+        },
+        {
+          "id": "k3p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wir brauchen weißen Käse.“",
+          "targetSq": "Na duhet djathë i bardhë.",
+          "tokens": ["djathë", "duhet", "bardhë.", "Na", "i"],
+          "explanation": "„Na duhet“ = wir brauchen, „djathë i bardhë“ = weißer Käse."
+        },
+        {
+          "id": "k3p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Reis und Kartoffeln“",
+          "targetSq": "Oriz dhe patate",
+          "tokens": ["patate", "Oriz", "dhe"],
+          "explanation": "Zwei der häufigsten Beilagen: Reis (oriz) und Kartoffeln (patate)."
+        },
+        {
+          "id": "k3p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Milch“ (Standard-Albanisch):",
+          "sentenceBefore": "Kafe me",
+          "sentenceAfter": ", ju lutem.",
+          "acceptedAnswers": ["qumësht"],
+          "explanation": "„Kafe me qumësht“ = Kaffee mit Milch."
+        },
+        {
+          "id": "k3p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Salz“:",
+          "sentenceBefore": "Më jep pak",
+          "sentenceAfter": ", të lutem.",
+          "acceptedAnswers": ["kripë"],
+          "explanation": "„kripë“ = Salz, „piper“ = Pfeffer."
+        }
+      ]
+    },
+    {
+      "id": "lektion-3-teil-3",
+      "partNumber": 3,
+      "title": "Kochen, Geschmack & Mahlzeiten",
+      "subtitle": "In der Küche helfen",
+      "description": "Hunger und Durst ausdrücken, Geschmack beschreiben, beim Kochen mit anpacken und typische Nachspeisen kennen.",
+      "vocab": [
+        {
+          "id": "k3p3-mahlzeiten",
+          "sq": "Mëngjesi, dreka dhe darka",
+          "de": "Das Frühstück, das Mittagessen und das Abendessen",
+          "pronunciation": "mön-DJE-si, DRE-ka dhe DAR-ka",
+          "audioId": "kapitel-3-3/mahlzeiten"
+        },
+        {
+          "id": "k3p3-kam-uri",
+          "sq": "Kam uri / Jam i uritur / e uritur",
+          "de": "Ich habe Hunger / Ich bin hungrig (m / w)",
+          "pronunciation": "kam u-RI",
+          "kosovo": "Jam untë / M’ka kapë una",
+          "kosovoNote": "Im Kosovo hört man oft kurz „Jam untë!“ oder „Jam i untë“.",
+          "audioId": "kapitel-3-3/kam-uri"
+        },
+        {
+          "id": "k3p3-kam-etje",
+          "sq": "Kam etje",
+          "de": "Ich habe Durst",
+          "pronunciation": "kam ET-je",
+          "audioId": "kapitel-3-3/kam-etje"
+        },
+        {
+          "id": "k3p3-e-embel-kripur",
+          "sq": "E ëmbël / E kripur / E thartë",
+          "de": "Süß / Salzig / Sauer",
+          "pronunciation": "e ÖM-böl / e KRI-pur / e THART",
+          "audioId": "kapitel-3-3/e-embel-kripur"
+        },
+        {
+          "id": "k3p3-pikante",
+          "sq": "Djegës / Pikant",
+          "de": "Scharf / Pikant",
+          "pronunciation": "DJE-gös / pi-KANT",
+          "note": "„A djeg?“ fragt man, ob eine Paprika oder Soße scharf ist.",
+          "audioId": "kapitel-3-3/pikante"
+        },
+        {
+          "id": "k3p3-e-nxehte-ftohte",
+          "sq": "E nxehtë / E ftohtë",
+          "de": "Heiß / Kalt",
+          "pronunciation": "e NDSEHT / e FTOHT",
+          "kosovo": "E nxehtë / E ftoftë",
+          "audioId": "kapitel-3-3/e-nxehte-ftohte"
+        },
+        {
+          "id": "k3p3-po-gatuaj",
+          "sq": "Po gatuaj",
+          "de": "Ich koche gerade",
+          "pronunciation": "po ga-TU-aj",
+          "kosovo": "Jam tu gatu / Jam tu zi",
+          "audioId": "kapitel-3-3/po-gatuaj"
+        },
+        {
+          "id": "k3p3-kuzhine",
+          "sq": "A mund të ndihmoj në kuzhinë?",
+          "de": "Kann ich in der Küche helfen?",
+          "pronunciation": "a mund tö ndi-HMOJ nö ku-SCHIN",
+          "kosovo": "A muj me ndihmu n’kuzhinë?",
+          "audioId": "kapitel-3-3/kuzhine"
+        },
+        {
+          "id": "k3p3-shtroj-tavolinen",
+          "sq": "Po shtroj tavolinën",
+          "de": "Ich decke gerade den Tisch",
+          "pronunciation": "po schtroj ta-wo-LI-nön",
+          "audioId": "kapitel-3-3/shtroj-tavolinen"
+        },
+        {
+          "id": "k3p3-laj-enet",
+          "sq": "Po laj enët",
+          "de": "Ich spüle gerade das Geschirr",
+          "pronunciation": "po laj E-nöt",
+          "audioId": "kapitel-3-3/laj-enet"
+        },
+        {
+          "id": "k3p3-lug-pirun-thike",
+          "sq": "Luga, piruni, thika dhe pjata",
+          "de": "Löffel, Gabel, Messer und Teller",
+          "pronunciation": "LU-ga, pi-RU-ni, THI-ka dhe PJA-ta",
+          "audioId": "kapitel-3-3/lug-pirun-thike"
+        },
+        {
+          "id": "k3p3-embelsire",
+          "sq": "Ëmbëlsira (Bakllava / Trileçe)",
+          "de": "Das Dessert / Die Nachspeise (z. B. Baklava, Trileçe)",
+          "pronunciation": "öm-böl-SI-ra (ba-kla-WA / tri-LE-tsche)",
+          "audioId": "kapitel-3-3/embelsire"
+        },
+        {
+          "id": "k3p3-pa-mish",
+          "sq": "Unë nuk ha mish",
+          "de": "Ich esse kein Fleisch",
+          "pronunciation": "un nuk ha misch",
+          "kosovo": "Unë s’ha mish",
+          "audioId": "kapitel-3-3/pa-mish"
+        },
+        {
+          "id": "k3p3-recete",
+          "sq": "A ma jep recetën?",
+          "de": "Gibst du mir das Rezept?",
+          "pronunciation": "a ma jep re-TSE-tön",
+          "note": "Das schönste Nachhaken nach einem tollen Familienessen!",
+          "audioId": "kapitel-3-3/recete"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Gast",
+          "sq": "Mmm, çfarë arome e mirë! Çfarë po gatuani?",
+          "de": "Mmm, was für ein guter Duft! Was kochen Sie gerade?",
+          "kosovo": "Mmm, çfarë ere e mirë! Çka jeni tu gatu?",
+          "audioId": "kapitel-3-3/dialog-1"
+        },
+        {
+          "speaker": "Mutter",
+          "sq": "Po bëj pite me spinaq dhe sallatë.",
+          "de": "Ich mache Pite mit Spinat und Salat.",
+          "audioId": "kapitel-3-3/dialog-2"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "A mund të ndihmoj në kuzhinë? Po shtroj tavolinën!",
+          "de": "Kann ich in der Küche helfen? Ich decke den Tisch!",
+          "kosovo": "A muj me ndihmu? Po e shtroj tavolinën!",
+          "audioId": "kapitel-3-3/dialog-3"
+        },
+        {
+          "speaker": "Mutter",
+          "sq": "Faleminderit, zemër! Darka është gati pas dhjetë minutash.",
+          "de": "Danke, Schatz! Das Abendessen ist in zehn Minuten fertig.",
+          "audioId": "kapitel-3-3/dialog-4"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "Shumë mirë, sepse kam pak uri!",
+          "de": "Sehr gut, denn ich habe schon ein bisschen Hunger!",
+          "audioId": "kapitel-3-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Trileçe“, „Bakllava“ & gemeinsames Aufräumen",
+        "body": "Nach dem Essen gibt es oft Obst oder etwas Süßes wie „Bakllava“ oder „Trileçe“ (ein super saftiger Milchkuchen) zusammen mit türkischem Kaffee oder Tee. Wenn du freiwillig „Po shtroj tavolinën“ (Ich decke den Tisch) oder „Po laj enët“ anbietest, sammelst du bei der Familie sofort Pluspunkte."
+      },
+      "exercises": [
+        {
+          "id": "k3p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Po shtroj tavolinën“?",
+          "options": [
+            "Ich spüle das Geschirr",
+            "Ich decke den Tisch",
+            "Ich habe Durst",
+            "Ich esse kein Fleisch"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Po shtroj tavolinën“ bedeutet „Ich decke den Tisch“."
+        },
+        {
+          "id": "k3p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welche Tageszeit gehört zu „Darka“?",
+          "options": ["Frühstück", "Mittagessen", "Abendessen", "Nachspeise"],
+          "correctIndex": 2,
+          "explanation": "„Mëngjesi“ = Frühstück, „dreka“ = Mittagessen, „darka“ = Abendessen."
+        },
+        {
+          "id": "k3p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich habe großen Hunger.“",
+          "targetSq": "Kam shumë uri.",
+          "tokens": ["uri.", "Kam", "shumë"],
+          "explanation": "„Kam uri“ heißt wörtlich „Ich habe Hunger“."
+        },
+        {
+          "id": "k3p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich esse kein Fleisch.“",
+          "targetSq": "Unë nuk ha mish",
+          "tokens": ["mish", "Unë", "ha", "nuk"],
+          "explanation": "„ha“ ist die Ich-Form von „essen“ (ich esse)."
+        },
+        {
+          "id": "k3p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „kochen“ (ich koche):",
+          "sentenceBefore": "Sot po",
+          "sentenceAfter": "oriz me perime.",
+          "acceptedAnswers": ["gatuaj"],
+          "explanation": "„po gatuaj“ bedeutet „ich koche gerade“."
+        },
+        {
+          "id": "k3p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „kalt“ (z. B. kaltes Wasser):",
+          "sentenceBefore": "Ujë të",
+          "sentenceAfter": ", ju lutem.",
+          "acceptedAnswers": ["ftohtë", "ftoftë"],
+          "explanation": "„ftohtë“ (Kosovo oft „ftoftë“) bedeutet „kalt“."
+        }
+      ]
+    }
+  ]
+}

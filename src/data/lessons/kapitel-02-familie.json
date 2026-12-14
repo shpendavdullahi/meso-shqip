@@ -1,0 +1,636 @@
+{
+  "id": "kapitel-02-familie",
+  "number": 2,
+  "title": "Familie, Eltern & Feste",
+  "level": "A1",
+  "description": "Herzliche Willkommensgrüße an der Haustür, die ganze Großfamilie von Halla bis Vjehrra sowie Glückwünsche und Gastfreundschaft.",
+  "parts": [
+    {
+      "id": "lektion-2-familie",
+      "partNumber": 1,
+      "title": "Zu Besuch bei den Eltern",
+      "subtitle": "Willkommen zu Hause",
+      "description": "Herzliche Willkommensgrüße an der Haustür, engste Familienmitglieder und aufmerksame Sätze für Besuche bei den Eltern.",
+      "vocab": [
+        {
+          "id": "l2-mire-se-erdhet",
+          "sq": "Mirë se erdhët!",
+          "de": "Herzlich willkommen! (an Gäste / Plural)",
+          "pronunciation": "mir se ER-dhöt",
+          "kosovo": "Mirë se erdhët! / Mirë se na keni ardhë!",
+          "kosovoNote": "Wenn jemand in sein Zuhause einlädt, hört man oft beide Formen voller Wärme.",
+          "note": "Das sagt der Gastgeber zur Begrüßung. An eine einzelne vertraute Person: „Mirë se erdhe!“.",
+          "audioId": "lektion-2/mire-se-erdhet"
+        },
+        {
+          "id": "l2-mire-se-ju-gjeta",
+          "sq": "Mirë se ju gjeta!",
+          "de": "Schön, euch hier anzutreffen! (Antwort auf Willkommen)",
+          "pronunciation": "mir se ju DJE-ta",
+          "kosovo": "Mirë se ju gjeta!",
+          "note": "Die traditionelle Antwort des Gastes auf „Mirë se erdhët!“. Wird bei Eltern extrem geschätzt!",
+          "audioId": "lektion-2/mire-se-ju-gjeta"
+        },
+        {
+          "id": "l2-nena",
+          "sq": "Nëna / Mami",
+          "de": "Die Mutter / Mama",
+          "pronunciation": "NÖ-na / MA-mi",
+          "kosovo": "Nana / Mami",
+          "kosovoNote": "Im Kosovo wird „nëna“ meist mit langem a als „nana“ gesprochen (oder „mami“).",
+          "audioId": "lektion-2/nena"
+        },
+        {
+          "id": "l2-babai",
+          "sq": "Babai / Babi",
+          "de": "Der Vater / Papa",
+          "pronunciation": "ba-BA-i / BA-bi",
+          "kosovo": "Baba / Babi",
+          "kosovoNote": "„Baba“ ist die häufige Alltagsform im Kosovo.",
+          "audioId": "lektion-2/babai"
+        },
+        {
+          "id": "l2-prinderit",
+          "sq": "Prindërit",
+          "de": "Die Eltern",
+          "pronunciation": "PRIN-dö-rit",
+          "audioId": "lektion-2/prinderit"
+        },
+        {
+          "id": "l2-vellai",
+          "sq": "Vëllai",
+          "de": "Der Bruder",
+          "pronunciation": "vö-LA-i",
+          "kosovo": "Vëllau / Vllau",
+          "kosovoNote": "Im Kosovo-Alltag wird „Vëllai“ fast immer zu „Vëllau“ bzw. kurz „Vllau“.",
+          "note": "Achte auf das doppelte „ll“ – es wird dunkler und tiefer gesprochen als ein deutsches L.",
+          "audioId": "lektion-2/vellai"
+        },
+        {
+          "id": "l2-motra",
+          "sq": "Motra",
+          "de": "Die Schwester",
+          "pronunciation": "MO-tra",
+          "audioId": "lektion-2/motra"
+        },
+        {
+          "id": "l2-gjyshja-gjyshi",
+          "sq": "Gjyshja dhe gjyshi",
+          "de": "Die Großmutter und der Großvater",
+          "pronunciation": "DJÜ-schja dhe DJÜ-schi",
+          "kosovo": "Gjyshja / Nana e madhe & Gjyshi / Baba i madh",
+          "kosovoNote": "In manchen Familien nennt man Oma und Opa liebevoll „nana“ bzw. „baba“ oder „gjyshja/gjyshi“.",
+          "audioId": "lektion-2/gjyshja-gjyshi"
+        },
+        {
+          "id": "l2-familja",
+          "sq": "Familja",
+          "de": "Die Familie",
+          "pronunciation": "fa-MI-lja",
+          "audioId": "lektion-2/familja"
+        },
+        {
+          "id": "l2-femijet",
+          "sq": "Fëmijët",
+          "de": "Die Kinder",
+          "pronunciation": "fö-MI-jöt",
+          "kosovo": "Fmitë",
+          "kosovoNote": "Im schnellen Gespräch wird „fëmijët“ oft zu „fmitë“ verkürzt.",
+          "audioId": "lektion-2/femijet"
+        },
+        {
+          "id": "l2-a-jeni-lodhur",
+          "sq": "A jeni lodhur?",
+          "de": "Seid ihr müde? (nach der Reise)",
+          "pronunciation": "a JE-ni LO-dhur",
+          "kosovo": "A u lodhët?",
+          "kosovoNote": "Typische fürsorgliche Frage nach der Ankunft – meist beantwortet mit „Jo, fare!“ (Nein, gar nicht!).",
+          "audioId": "lektion-2/a-jeni-lodhur"
+        },
+        {
+          "id": "l2-me-vjen-mire",
+          "sq": "Më vjen shumë mirë që jemi bashkë",
+          "de": "Ich freue mich sehr, dass wir zusammen sind",
+          "pronunciation": "mö wjen schum mir tschö JE-mi BASCHK",
+          "audioId": "lektion-2/me-vjen-mire"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Mutter",
+          "sq": "Mirë se erdhët në shtëpi!",
+          "de": "Herzlich willkommen zu Hause!",
+          "kosovo": "Mirë se erdhët te shpia!",
+          "audioId": "lektion-2/dialog-1"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "Mirë se ju gjeta! Si jeni?",
+          "de": "Schön, euch anzutreffen! Wie geht es euch?",
+          "kosovo": "Mirë se ju gjeta! Qysh jeni?",
+          "audioId": "lektion-2/dialog-2"
+        },
+        {
+          "speaker": "Vater",
+          "sq": "Shumë mirë tani që erdhët ju! A jeni lodhur?",
+          "de": "Sehr gut, jetzt wo ihr da seid! Seid ihr müde?",
+          "kosovo": "Shumë mirë tash që erdhët ju! A u lodhët?",
+          "audioId": "lektion-2/dialog-3"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "Jo, faleminderit! Më vjen shumë mirë që jemi bashkë.",
+          "de": "Nein, danke! Ich freue mich sehr, dass wir zusammen sind.",
+          "audioId": "lektion-2/dialog-4"
+        },
+        {
+          "speaker": "Mutter",
+          "sq": "Hyni brenda, uluni!",
+          "de": "Kommt rein, setzt euch!",
+          "kosovo": "Hini mrena, uluni!",
+          "audioId": "lektion-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Die Zauberformel an der Haustür",
+        "body": "Auf „Mirë se erdhët!“ (Willkommen!) antwortet man im Albanischen nicht mit „Danke“, sondern traditionell mit „Mirë se ju gjeta!“ (Schön, euch wohlauf anzutreffen!). Wenn man diese Antwort beherrscht, strahlen albanische Eltern sofort – es zeigt echte Vertrautheit mit der Kultur."
+      },
+      "exercises": [
+        {
+          "id": "l2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Die Eltern begrüßen dich an der Tür mit „Mirë se erdhët!“. Was ist die klassische Antwort?",
+          "options": ["Mirë se ju gjeta!", "Mirëdita!", "Natën e mirë!", "A jeni lodhur?"],
+          "correctIndex": 0,
+          "explanation": "„Mirë se ju gjeta!“ ist die passende Antwort auf „Mirë se erdhët!“."
+        },
+        {
+          "id": "l2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Prindërit“?",
+          "options": ["Die Geschwister", "Die Großeltern", "Die Eltern", "Die Kinder"],
+          "correctIndex": 2,
+          "explanation": "„Prindërit“ heißt „die Eltern“. „Fëmijët“ sind die Kinder."
+        },
+        {
+          "id": "l2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Herzlich willkommen!“",
+          "targetSq": "Mirë se erdhët!",
+          "tokens": ["erdhët!", "Mirë", "se"],
+          "explanation": "„Mirë se erdhët!“ richtet sich höflich an mehrere Personen oder Gäste."
+        },
+        {
+          "id": "l2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Die Großmutter und der Großvater“",
+          "targetSq": "Gjyshja dhe gjyshi",
+          "tokens": ["gjyshi", "Gjyshja", "dhe"],
+          "explanation": "„dhe“ bedeutet „und“. „Gjyshja“ endet auf -a (weiblich), „gjyshi“ auf -i (männlich)."
+        },
+        {
+          "id": "l2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das albanische Wort für „Schwester“:",
+          "sentenceBefore": "Kjo është",
+          "sentenceAfter": "ime.",
+          "acceptedAnswers": ["motra"],
+          "explanation": "„Motra ime“ bedeutet „meine Schwester“."
+        },
+        {
+          "id": "l2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Familie“:",
+          "sentenceBefore": "",
+          "sentenceAfter": "jonë është e madhe.",
+          "acceptedAnswers": ["Familja"],
+          "explanation": "„Familja jonë“ bedeutet „unsere Familie“."
+        }
+      ]
+    },
+    {
+      "id": "lektion-2-teil-2",
+      "partNumber": 2,
+      "title": "Die große Familie",
+      "subtitle": "Onkel, Tanten & Schwiegerfamilie",
+      "description": "Im Albanischen gibt es eigene Namen für Verwandte väterlicher- und mütterlicherseits – extrem nützlich bei Familientreffen.",
+      "vocab": [
+        {
+          "id": "k2p2-halla",
+          "sq": "Halla",
+          "de": "Die Tante (Schwester des Vaters)",
+          "pronunciation": "HA-la",
+          "note": "Das Albanische unterscheidet genau zwischen Tante väterlicherseits (Halla) und mütterlicherseits (Tezja).",
+          "audioId": "kapitel-2-2/halla"
+        },
+        {
+          "id": "k2p2-tezja",
+          "sq": "Tezja",
+          "de": "Die Tante (Schwester der Mutter)",
+          "pronunciation": "TES-ja",
+          "audioId": "kapitel-2-2/tezja"
+        },
+        {
+          "id": "k2p2-xhaxhai",
+          "sq": "Xhaxhai / Mixha",
+          "de": "Der Onkel (Bruder des Vaters)",
+          "pronunciation": "DSCHA-dscha-i / MI-dscha",
+          "kosovo": "Axha / Mixha",
+          "kosovoNote": "Im Kosovo ist „Axha“ oder „Mixha“ absolut geläufig; man nennt ältere Bekannte der Familie oft respektvoll „Axha [Name]“.",
+          "audioId": "kapitel-2-2/xhaxhai"
+        },
+        {
+          "id": "k2p2-daja",
+          "sq": "Daja",
+          "de": "Der Onkel (Bruder der Mutter)",
+          "pronunciation": "DA-ja",
+          "kosovo": "Daja / Dajë",
+          "kosovoNote": "Der „Daja“ hat in albanischen Familien traditionell eine besonders herzliche Ehrenrolle.",
+          "audioId": "kapitel-2-2/daja"
+        },
+        {
+          "id": "k2p2-kusheriri",
+          "sq": "Kushëriri / Kushërira",
+          "de": "Der Cousin / Die Cousine",
+          "pronunciation": "ku-schö-RI-ri / ku-schö-RI-ra",
+          "kosovo": "Kushërini / Kushërina",
+          "audioId": "kapitel-2-2/kusheriri"
+        },
+        {
+          "id": "k2p2-vjehrri-vjehrra",
+          "sq": "Vjehrri dhe vjehrra",
+          "de": "Der Schwiegervater und die Schwiegermutter",
+          "pronunciation": "WJEH-rri dhe WJEH-rra",
+          "audioId": "kapitel-2-2/vjehrri-vjehrra"
+        },
+        {
+          "id": "k2p2-kunati",
+          "sq": "Kunati / Kunata",
+          "de": "Der Schwager / Die Schwägerin",
+          "pronunciation": "ku-NA-ti / ku-NA-ta",
+          "audioId": "kapitel-2-2/kunati"
+        },
+        {
+          "id": "k2p2-nusja",
+          "sq": "Nusja / Dhëndri",
+          "de": "Die Braut (Schwiegertochter) / Der Bräutigam (Schwiegersohn)",
+          "pronunciation": "NU-sja / DHÖN-dri",
+          "kosovo": "Nusja / Dhandrri",
+          "note": "In der Familie wird die eingeheiratete Partnerin oft liebevoll „nusja jonë“ genannt.",
+          "audioId": "kapitel-2-2/nusja"
+        },
+        {
+          "id": "k2p2-nipi-mbesa",
+          "sq": "Nipi / Mbesa",
+          "de": "Der Neffe (auch Enkel) / Die Nichte (auch Enkelin)",
+          "pronunciation": "NI-pi / MBE-sa",
+          "audioId": "kapitel-2-2/nipi-mbesa"
+        },
+        {
+          "id": "k2p2-burri-gruaja",
+          "sq": "Burri / Gruaja",
+          "de": "Der Ehemann / Die Ehefrau",
+          "pronunciation": "BU-rri / GRU-a-ja",
+          "kosovo": "Burri / Gruja",
+          "audioId": "kapitel-2-2/burri-gruaja"
+        },
+        {
+          "id": "k2p2-djali-vajza",
+          "sq": "Djali / Vajza",
+          "de": "Der Sohn (Junge) / Die Tochter (Mädchen)",
+          "pronunciation": "DJA-li / WAJ-sa",
+          "kosovo": "Djali / Qika",
+          "kosovoNote": "Im Kosovo hört man für Tochter oder Mädchen neben „Vajza“ sehr oft „Qika“ (oder „Çika“).",
+          "audioId": "kapitel-2-2/djali-vajza"
+        },
+        {
+          "id": "k2p2-te-afermit",
+          "sq": "Të afërmit / Farefisi",
+          "de": "Die Verwandten / Die Verwandtschaft",
+          "pronunciation": "tö A-för-mit / fa-re-FI-si",
+          "audioId": "kapitel-2-2/te-afermit"
+        },
+        {
+          "id": "k2p2-i-martuar",
+          "sq": "I martuar / E martuar",
+          "de": "Verheiratet (m / w)",
+          "pronunciation": "i mar-TU-ar / e mar-TU-ar",
+          "kosovo": "I martum / E martume",
+          "audioId": "kapitel-2-2/i-martuar"
+        },
+        {
+          "id": "k2p2-familje-e-madhe",
+          "sq": "Kemi familje të madhe",
+          "de": "Wir haben eine große Familie",
+          "pronunciation": "KE-mi fa-MI-lje tö MA-dhe",
+          "audioId": "kapitel-2-2/familje-e-madhe"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Partner",
+          "sq": "Shiko, kjo është tezja ime dhe ai është daja.",
+          "de": "Schau, das ist meine Tante (mütterlicherseits) und das dort ist mein Onkel.",
+          "audioId": "kapitel-2-2/dialog-1"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Sa familje e madhe! Po kush është ai djalë?",
+          "de": "Was für eine große Familie! Und wer ist der Junge dort?",
+          "audioId": "kapitel-2-2/dialog-2"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Ai është nipi im, djali i motrës.",
+          "de": "Das ist mein Neffe, der Sohn meiner Schwester.",
+          "audioId": "kapitel-2-2/dialog-3"
+        },
+        {
+          "speaker": "Tante",
+          "sq": "Mirë se erdhe në familjen tonë, zemër!",
+          "de": "Willkommen in unserer Familie, Schatz!",
+          "audioId": "kapitel-2-2/dialog-4"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Mirë se ju gjeta! Më vjen shumë mirë që ju njoha!",
+          "de": "Schön, euch anzutreffen! Ich freue mich sehr, euch kennengelernt zu haben!",
+          "audioId": "kapitel-2-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Axha, Daja, Halla, Tezja – Warum man unterscheidet",
+        "body": "Im Albanischen weiß man schon am Wort, ob Onkel oder Tante von der Vater- oder Mutterseite kommen: „Axha/Xhaxhai“ und „Halla“ gehören zur Vaterseite; „Daja“ und „Tezja“ zur Mutterseite. Außerdem ruft man ältere Familienfreunde aus Respekt gern einfach „Axha [Vorname]“ oder „Teta [Vorname]“."
+      },
+      "exercises": [
+        {
+          "id": "k2p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie heißt der Bruder des Vaters im Kosovo-Alltag?",
+          "options": ["Daja", "Axha / Mixha", "Kunati", "Nipi"],
+          "correctIndex": 1,
+          "explanation": "„Axha“ / „Mixha“ (Standard: „Xhaxhai“) ist der Onkel väterlicherseits. „Daja“ ist der Bruder der Mutter."
+        },
+        {
+          "id": "k2p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wer ist „Nipi“?",
+          "options": [
+            "Der Schwiegervater",
+            "Der Neffe oder Enkel",
+            "Der Schwager",
+            "Der Cousin"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Nipi“ bedeutet sowohl Neffe als auch Enkel; „Mbesa“ ist die Nichte oder Enkelin."
+        },
+        {
+          "id": "k2p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wir haben eine große Familie.“",
+          "targetSq": "Kemi familje të madhe",
+          "tokens": ["madhe", "familje", "Kemi", "të"],
+          "explanation": "„Kemi“ = wir haben, „familje të madhe“ = eine große Familie."
+        },
+        {
+          "id": "k2p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Das ist mein Neffe.“",
+          "targetSq": "Ai është nipi im",
+          "tokens": ["im", "është", "nipi", "Ai"],
+          "explanation": "„nipi im“ = mein Neffe."
+        },
+        {
+          "id": "k2p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für die „Schwester der Mutter“ (Tante):",
+          "sentenceBefore": "Kjo është",
+          "sentenceAfter": "ime.",
+          "acceptedAnswers": ["tezja"],
+          "explanation": "„Tezja“ = Schwester der Mutter, „Halla“ = Schwester des Vaters."
+        },
+        {
+          "id": "k2p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Tochter / Mädchen“ (Standard):",
+          "sentenceBefore": "",
+          "sentenceAfter": "ime është gjashtë vjeçe.",
+          "acceptedAnswers": ["Vajza", "Qika"],
+          "explanation": "Standard: „Vajza“, Kosovo-Alltag: auch „Qika“."
+        }
+      ]
+    },
+    {
+      "id": "lektion-2-teil-3",
+      "partNumber": 3,
+      "title": "Feste, Glückwünsche & Besuch",
+      "subtitle": "Feiern & Herzlichkeit",
+      "description": "Geburtstage, Hochzeiten, Geschenke und die schönsten Wünsche – von „Urime!“ bis „Faleminderit për mikpritjen!“.",
+      "vocab": [
+        {
+          "id": "k2p3-urime",
+          "sq": "Urime!",
+          "de": "Herzlichen Glückwunsch!",
+          "pronunciation": "u-RI-me",
+          "note": "Das universelle Glückwunschwort für Geburtstage, Verlobungen, neue Jobs oder Feiertage.",
+          "audioId": "kapitel-2-3/urime"
+        },
+        {
+          "id": "k2p3-urime-ditelindjen",
+          "sq": "Urime ditëlindjen! / Gëzuar ditëlindjen!",
+          "de": "Alles Gute zum Geburtstag!",
+          "pronunciation": "u-RI-me di-tö-LIN-djen",
+          "audioId": "kapitel-2-3/urime-ditelindjen"
+        },
+        {
+          "id": "k2p3-edhe-njeqind",
+          "sq": "Edhe njëqind (100)!",
+          "de": "Auf weitere 100 Jahre! (Geburtstags-Wunsch)",
+          "pronunciation": "E-dhe njö-TSCHIND",
+          "kosovo": "Edhe njëqind të tjera!",
+          "note": "Der klassische Spruch nach „Urime ditëlindjen!“.",
+          "audioId": "kapitel-2-3/edhe-njeqind"
+        },
+        {
+          "id": "k2p3-me-fat",
+          "sq": "Me fat! / Ju trashëgofshi!",
+          "de": "Viel Glück! / Alles Gute zur Hochzeit/Verlobung!",
+          "pronunciation": "me fat / ju tra-schö-GOF-schi",
+          "note": "„Ju trashëgofshi!“ wünscht man dem Brautpaar (wörtlich: Möget ihr ein gemeinsames Erbe/Zukunft aufbauen).",
+          "audioId": "kapitel-2-3/me-fat"
+        },
+        {
+          "id": "k2p3-dasma",
+          "sq": "Dasma / Fejesa",
+          "de": "Die Hochzeit / Die Verlobung",
+          "pronunciation": "DAS-ma / fe-JE-sa",
+          "audioId": "kapitel-2-3/dasma"
+        },
+        {
+          "id": "k2p3-dhurata",
+          "sq": "Një dhuratë e vogël për ju",
+          "de": "Ein kleines Geschenk für Sie / euch",
+          "pronunciation": "njö dhu-RAT e WO-göl pör ju",
+          "kosovo": "Një dhuratë e vogël / Një hediye",
+          "audioId": "kapitel-2-3/dhurata"
+        },
+        {
+          "id": "k2p3-mikpritja",
+          "sq": "Faleminderit për mikpritjen!",
+          "de": "Vielen Dank für die Gastfreundschaft!",
+          "pronunciation": "fa-le-min-DE-rit pör mik-PRI-tjen",
+          "note": "Ein Satz, der nach einem Familienessen oder Besuch tiefen Eindruck hinterlässt.",
+          "audioId": "kapitel-2-3/mikpritja"
+        },
+        {
+          "id": "k2p3-rri-edhe-pak",
+          "sq": "Rrini edhe pak!",
+          "de": "Bleibt doch noch ein bisschen!",
+          "pronunciation": "RRI-ni E-dhe pak",
+          "kosovo": "Rri edhe pak! / Mos shkoni hala!",
+          "audioId": "kapitel-2-3/rri-edhe-pak"
+        },
+        {
+          "id": "k2p3-duhet-te-shkojme",
+          "sq": "Duhet të shkojmë tani",
+          "de": "Wir müssen jetzt losgehen",
+          "pronunciation": "DU-het tö SCHKOJ-mö ta-NI",
+          "kosovo": "Duhemi me shku tash",
+          "audioId": "kapitel-2-3/duhet-te-shkojme"
+        },
+        {
+          "id": "k2p3-festa",
+          "sq": "Gëzuar festat!",
+          "de": "Frohe Festtage / Feiertage!",
+          "pronunciation": "gö-SU-ar FES-tat",
+          "audioId": "kapitel-2-3/festa"
+        },
+        {
+          "id": "k2p3-shendet-e-lumturi",
+          "sq": "Shëndet dhe lumturi!",
+          "de": "Gesundheit und Glück!",
+          "pronunciation": "schön-DET dhe lum-tu-RI",
+          "audioId": "kapitel-2-3/shendet-e-lumturi"
+        },
+        {
+          "id": "k2p3-keni-bere-mundim",
+          "sq": "Pse u munduat kaq shumë?",
+          "de": "Warum habt ihr euch so viel Mühe gemacht?",
+          "pronunciation": "pse u mun-DU-at katsch schum",
+          "note": "Freundliches Kompliment, wenn der Tisch voll gedeckt ist.",
+          "audioId": "kapitel-2-3/keni-bere-mundim"
+        },
+        {
+          "id": "k2p3-nuk-eshte-asgje",
+          "sq": "Nuk është asgjë, me gjithë zemër!",
+          "de": "Das ist gar nichts, von ganzem Herzen!",
+          "pronunciation": "nuk öscht as-DJÖ me djith SE-mör",
+          "kosovo": "S’asht kurrgjë, me gjithë zemër!",
+          "audioId": "kapitel-2-3/nuk-eshte-asgje"
+        },
+        {
+          "id": "k2p3-eja-perseri",
+          "sq": "Ejani përsëri!",
+          "de": "Kommt bald wieder!",
+          "pronunciation": "e-JA-ni pör-sö-RI",
+          "kosovo": "Hajdeni prapë!",
+          "kosovoNote": "„Hajde!“ (Komm!) und „Hajdeni!“ (Kommt!) sind aus dem Alltag nicht wegzudenken.",
+          "audioId": "kapitel-2-3/eja-perseri"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Besucher",
+          "sq": "Urime ditëlindjen, babi! Edhe njëqind!",
+          "de": "Alles Gute zum Geburtstag, Papa! Auf weitere 100 Jahre!",
+          "audioId": "kapitel-2-3/dialog-1"
+        },
+        {
+          "speaker": "Vater",
+          "sq": "Faleminderit shumë! Shëndet dhe lumturi për të gjithë!",
+          "de": "Vielen Dank! Gesundheit und Glück für alle!",
+          "audioId": "kapitel-2-3/dialog-2"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Kemi një dhuratë të vogël për ju.",
+          "de": "Wir haben ein kleines Geschenk für Sie.",
+          "audioId": "kapitel-2-3/dialog-3"
+        },
+        {
+          "speaker": "Vater",
+          "sq": "Pse u munduat kaq shumë? Nuk kishte nevojë!",
+          "de": "Warum habt ihr euch so viel Mühe gemacht? Das war nicht nötig!",
+          "audioId": "kapitel-2-3/dialog-4"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Me gjithë zemër! Faleminderit për mikpritjen!",
+          "de": "Von ganzem Herzen! Vielen Dank für die Gastfreundschaft!",
+          "audioId": "kapitel-2-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Besa & Mikpritja“ – Gastfreundschaft aus Überzeugung",
+        "body": "Das Wort „mikpritje“ setzt sich aus „mik“ (Freund/Gast) und „pritje“ (Empfang) zusammen. Im Kosovo wie in Albanien bringt man zu Familienbesuchen gerne eine Kleinigkeit mit (Kaffee, Pralinen, Baklava oder Blumen) und verabschiedet sich selten beim ersten „Wir müssen los“ – ein herzliches „Rrini edhe pak!“ gehört fast immer dazu."
+      },
+      "exercises": [
+        {
+          "id": "k2p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie gratulierst du jemandem zum Geburtstag?",
+          "options": ["Ju trashëgofshi!", "Urime ditëlindjen!", "Rrini edhe pak!", "Me falni!"],
+          "correctIndex": 1,
+          "explanation": "„Urime ditëlindjen!“ (oder „Gëzuar ditëlindjen!“) heißt „Alles Gute zum Geburtstag!“."
+        },
+        {
+          "id": "k2p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Hajdeni prapë!“ im Kosovo-Alltag?",
+          "options": [
+            "Kommt bald wieder!",
+            "Herzlichen Glückwunsch!",
+            "Wir müssen gehen",
+            "Ein kleines Geschenk"
+          ],
+          "correctIndex": 0,
+          "explanation": "„Hajdeni prapë!“ (Standard: „Ejani përsëri!“) bedeutet „Kommt wieder!“."
+        },
+        {
+          "id": "k2p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Vielen Dank für die Gastfreundschaft!“",
+          "targetSq": "Faleminderit për mikpritjen!",
+          "tokens": ["mikpritjen!", "Faleminderit", "për"],
+          "explanation": "„mikpritjen“ ist die bestimmte Akkusativform von „mikpritje“ (Gastfreundschaft)."
+        },
+        {
+          "id": "k2p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Gesundheit und Glück!“",
+          "targetSq": "Shëndet dhe lumturi!",
+          "tokens": ["lumturi!", "dhe", "Shëndet"],
+          "explanation": "Ein klassischer, herzlicher Wunsch für jede Feier."
+        },
+        {
+          "id": "k2p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das fehlende Wort für „Geschenk“:",
+          "sentenceBefore": "Kjo është një",
+          "sentenceAfter": "e vogël për ju.",
+          "acceptedAnswers": ["dhuratë"],
+          "explanation": "„dhuratë“ bedeutet „Geschenk“."
+        },
+        {
+          "id": "k2p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das albanische Wort für „Hochzeit“:",
+          "sentenceBefore": "",
+          "sentenceAfter": "ishte shumë e bukur!",
+          "acceptedAnswers": ["Dasma"],
+          "explanation": "„Dasma“ = die Hochzeit; „Fejesa“ = die Verlobung."
+        }
+      ]
+    }
+  ]
+}

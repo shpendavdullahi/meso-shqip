@@ -1,0 +1,654 @@
+{
+  "id": "kapitel-01-hallo",
+  "number": 1,
+  "title": "Hallo & Höflichkeit",
+  "level": "A1",
+  "description": "Begrüßungen zu jeder Tageszeit, höfliche Reaktionen im Gespräch sowie herzliche Smalltalk- und Abschiedsformeln.",
+  "parts": [
+    {
+      "id": "lektion-1-hallo",
+      "partNumber": 1,
+      "title": "Begrüßen & Vorstellen",
+      "subtitle": "Erste Begegnungen",
+      "description": "Begrüßungen zu jeder Tageszeit, sich vorstellen und die wichtigsten Höflichkeitswörter für den ersten Eindruck.",
+      "vocab": [
+        {
+          "id": "l1-pershendetje",
+          "sq": "Përshëndetje",
+          "de": "Hallo / Grüße",
+          "pronunciation": "pör-schön-DE-tje",
+          "kosovo": "Tung!",
+          "kosovoNote": "Unter Gleichaltrigen und in der Familie im Kosovo das absolut häufigste „Hallo!“ oder „Tschüss!“.",
+          "note": "Passt immer – höflich und freundlich, egal zu welcher Tageszeit.",
+          "audioId": "lektion-1/pershendetje"
+        },
+        {
+          "id": "l1-miremengjesi",
+          "sq": "Mirëmëngjesi",
+          "de": "Guten Morgen",
+          "pronunciation": "mi-rö-mön-DJE-si",
+          "kosovo": "Mirëmëngjes",
+          "kosovoNote": "Im Alltag wird das End-i oft weggelassen und das „ë“ kaum betont.",
+          "audioId": "lektion-1/miremengjesi"
+        },
+        {
+          "id": "l1-miredita",
+          "sq": "Mirëdita",
+          "de": "Guten Tag",
+          "pronunciation": "mi-rö-DI-ta",
+          "note": "Der Klassiker ab ca. 10 Uhr bis zum späten Nachmittag.",
+          "audioId": "lektion-1/miredita"
+        },
+        {
+          "id": "l1-mirembrema",
+          "sq": "Mirëmbrëma",
+          "de": "Guten Abend",
+          "pronunciation": "mi-rö-MBRÖ-ma",
+          "audioId": "lektion-1/mirembrema"
+        },
+        {
+          "id": "l1-naten-e-mire",
+          "sq": "Natën e mirë",
+          "de": "Gute Nacht",
+          "pronunciation": "NA-tön e mir",
+          "kosovo": "Natën e mirë!",
+          "kosovoNote": "Das „ë“ am Ende von „mirë“ wird meist stumm gesprochen.",
+          "audioId": "lektion-1/naten-e-mire"
+        },
+        {
+          "id": "l1-si-jeni",
+          "sq": "Si jeni?",
+          "de": "Wie geht es Ihnen / euch?",
+          "pronunciation": "si JE-ni",
+          "kosovo": "Qysh jeni? / Qysh je?",
+          "kosovoNote": "Im Kosovo hörst du fast immer „Qysh“ (wie) statt „Si“ – bei Bekannten „Qysh je?“, bei Älteren „Qysh jeni?“.",
+          "note": "„Si jeni?“ (Sie/Ihr) nutzt man respektvoll bei Eltern und Älteren; „Si je?“ (du) bei Freunden.",
+          "audioId": "lektion-1/si-jeni"
+        },
+        {
+          "id": "l1-mire-faleminderit",
+          "sq": "Mirë, faleminderit. Po ju?",
+          "de": "Gut, danke. Und Ihnen / euch?",
+          "pronunciation": "mir fa-le-min-DE-rit po ju",
+          "kosovo": "Mirë, faleminderit. Ti qysh je?",
+          "audioId": "lektion-1/mire-faleminderit"
+        },
+        {
+          "id": "l1-une-quhem",
+          "sq": "Unë quhem ...",
+          "de": "Ich heiße ...",
+          "pronunciation": "UN tschu-hem",
+          "kosovo": "Unë jam ...",
+          "kosovoNote": "Im Alltag sagt man oft ganz unkompliziert „Unë jam [Name]“ (Ich bin ...).",
+          "note": "„q“ klingt ähnlich wie ein weiches „tsch“ (zwischen tj und tsch).",
+          "audioId": "lektion-1/une-quhem"
+        },
+        {
+          "id": "l1-gezohem",
+          "sq": "Gëzohem që u njohëm",
+          "de": "Schön, Sie/dich kennenzulernen",
+          "pronunciation": "gö-SO-hem tschö u NJO-höm",
+          "kosovo": "Më vjen mirë që u njohëm",
+          "kosovoNote": "„Më vjen mirë“ (Es freut mich) wirkt im persönlichen Gespräch besonders warm.",
+          "audioId": "lektion-1/gezohem"
+        },
+        {
+          "id": "l1-faleminderit",
+          "sq": "Faleminderit shumë",
+          "de": "Vielen Dank",
+          "pronunciation": "fa-le-min-DE-rit schum",
+          "kosovo": "Faleminderit shumë / Rrofsh!",
+          "kosovoNote": "Unter Freunden hört man für „Danke!“ auch oft „Rrofsh!“ (wörtlich: Mögest du lange leben).",
+          "audioId": "lektion-1/faleminderit"
+        },
+        {
+          "id": "l1-ju-lutem",
+          "sq": "Ju lutem / Të lutem",
+          "de": "Bitte (Sie / du)",
+          "pronunciation": "ju LU-tem / tö LU-tem",
+          "note": "„Ju lutem“ bei Älteren oder im Café, „Të lutem“ beim Partner oder Freunden.",
+          "audioId": "lektion-1/ju-lutem"
+        },
+        {
+          "id": "l1-me-falni",
+          "sq": "Më fal / Më falni",
+          "de": "Entschuldigung (du / Sie)",
+          "pronunciation": "mö fal / mö FAL-ni",
+          "audioId": "lektion-1/me-falni"
+        },
+        {
+          "id": "l1-mirupafshim",
+          "sq": "Mirupafshim",
+          "de": "Auf Wiedersehen",
+          "pronunciation": "mi-ru-PAF-schim",
+          "kosovo": "Tung! / Shihemi!",
+          "kosovoNote": "„Shihemi!“ heißt „Wir sehen uns!“ und wird im Alltag viel häufiger verwendet.",
+          "audioId": "lektion-1/mirupafshim"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A (Besuch)",
+          "sq": "Mirëdita! Përshëndetje!",
+          "de": "Guten Tag! Hallo!",
+          "kosovo": "Mirëdita! Tung!",
+          "audioId": "lektion-1/dialog-1"
+        },
+        {
+          "speaker": "B (Familie)",
+          "sq": "Mirëdita! Si jeni?",
+          "de": "Guten Tag! Wie geht es Ihnen / euch?",
+          "kosovo": "Mirëdita! Qysh jeni?",
+          "audioId": "lektion-1/dialog-2"
+        },
+        {
+          "speaker": "A (Besuch)",
+          "sq": "Mirë, faleminderit shumë. Po ju?",
+          "de": "Gut, vielen Dank. Und Ihnen?",
+          "kosovo": "Mirë, faleminderit shumë. Po ju qysh jeni?",
+          "audioId": "lektion-1/dialog-3"
+        },
+        {
+          "speaker": "B (Familie)",
+          "sq": "Shumë mirë, faleminderit! Unë quhem Arta.",
+          "de": "Sehr gut, danke! Ich heiße Arta.",
+          "kosovo": "Shumë mirë, faleminderit! Unë jam Arta.",
+          "audioId": "lektion-1/dialog-4"
+        },
+        {
+          "speaker": "A (Besuch)",
+          "sq": "Gëzohem që u njohëm, Arta!",
+          "de": "Schön, dich/Sie kennenzulernen, Arta!",
+          "kosovo": "Më vjen shumë mirë, Arta!",
+          "audioId": "lektion-1/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Ju“ (Sie/Ihr) vs. „Ti“ (Du) in der Familie",
+        "body": "Im Albanischen spricht man ältere Menschen, Eltern des Partners und neue Bekannte oft respektvoll mit „Ju“ (2. Person Plural) an – auch wenn man später herzlich vertraut ist. Ein einfaches „Si jeni?“ statt „Si je?“ zeigt sofort Respekt und kommt bei Schwiegereltern besonders gut an."
+      },
+      "exercises": [
+        {
+          "id": "l1-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie wünschst du abends vor dem Schlafengehen „Gute Nacht“?",
+          "options": ["Mirëdita", "Natën e mirë", "Mirëmëngjesi", "Mirupafshim"],
+          "correctIndex": 1,
+          "explanation": "„Natën e mirë“ bedeutet „Gute Nacht“. „Mirëmëngjesi“ ist „Guten Morgen“ und „Mirëdita“ ist „Guten Tag“.",
+          "kosovoHint": "Im Kosovo spricht man das End-ë von „mirë“ meist nicht mit („Natën e mir“)."
+        },
+        {
+          "id": "l1-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Du triffst die Tante deines Partners zum ersten Mal. Wie fragst du höflich „Wie geht es Ihnen?“?",
+          "options": ["Si je?", "Si jeni?", "Unë quhem ...", "Më fal"],
+          "correctIndex": 1,
+          "explanation": "„Si jeni?“ nutzt die höfliche Pluralform „ju“ (Sie/Ihr) und passt perfekt für Eltern und ältere Verwandte.",
+          "kosovoHint": "Im Kosovo hörst du dafür ganz oft „Qysh jeni?“."
+        },
+        {
+          "id": "l1-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Gut, vielen Dank.“",
+          "targetSq": "Mirë, faleminderit shumë.",
+          "tokens": ["shumë.", "Mirë,", "faleminderit"],
+          "explanation": "„Mirë“ (gut) steht am Anfang, gefolgt von „faleminderit shumë“ (vielen Dank)."
+        },
+        {
+          "id": "l1-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Schön, Sie kennenzulernen.“",
+          "targetSq": "Gëzohem që u njohëm",
+          "tokens": ["njohëm", "që", "Gëzohem", "u"],
+          "explanation": "„Gëzohem që u njohëm“ ist der Standardgruß beim ersten Kennenlernen."
+        },
+        {
+          "id": "l1-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das fehlende Wort für „Danke“ (Standard-Albanisch):",
+          "sentenceBefore": "Mirë,",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["faleminderit", "faleminderit shumë"],
+          "explanation": "„Faleminderit“ bedeutet „Danke“. Das betont man auf der vorletzten Silbe: fa-le-min-DE-rit."
+        },
+        {
+          "id": "l1-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Wie heißt „Guten Tag“ auf Albanisch?",
+          "sentenceBefore": "",
+          "sentenceAfter": "! Si jeni?",
+          "acceptedAnswers": ["Mirëdita"],
+          "explanation": "„Mirëdita“ setzt sich aus „mirë“ (gut) und „dita“ (der Tag) zusammen."
+        }
+      ]
+    },
+    {
+      "id": "lektion-1-teil-2",
+      "partNumber": 2,
+      "title": "Höflichkeit & Reaktionen",
+      "subtitle": "Kleine Wörter mit großer Wirkung",
+      "description": "Sicher reagieren auf Fragen, Bitten und Komplimente: Ja, Nein, Gern geschehen, Entschuldigungen und freundliche Wünsche.",
+      "vocab": [
+        {
+          "id": "k1p2-po-jo",
+          "sq": "Po / Jo",
+          "de": "Ja / Nein",
+          "pronunciation": "po / jo",
+          "note": "Wichtig: Ein Kopfschütteln kann manchmal schwer zu deuten sein – mit „Po“ oder „Jo“ bist du immer klar.",
+          "audioId": "kapitel-1-2/po-jo"
+        },
+        {
+          "id": "k1p2-ndoshta",
+          "sq": "Ndoshta",
+          "de": "Vielleicht",
+          "pronunciation": "NDOSCH-ta",
+          "kosovo": "Ndoshta / Mbase",
+          "audioId": "kapitel-1-2/ndoshta"
+        },
+        {
+          "id": "k1p2-me-kenaqesi",
+          "sq": "Me kënaqësi!",
+          "de": "Mit Vergnügen! / Sehr gerne!",
+          "pronunciation": "me kö-na-TSCHÖ-si",
+          "kosovo": "Me gjithë qejf!",
+          "kosovoNote": "„Me gjithë qejf!“ (aus voller Freude/Lust) klingt im Kosovo besonders herzlich.",
+          "audioId": "kapitel-1-2/me-kenaqesi"
+        },
+        {
+          "id": "k1p2-ska-perse",
+          "sq": "S’ka përse / Ju lutem",
+          "de": "Nichts zu danken / Gern geschehen",
+          "pronunciation": "ska pör-SE / ju LU-tem",
+          "kosovo": "S’ka gjë / S’ka pse",
+          "kosovoNote": "Auf „Faleminderit“ antwortet man im Alltag oft mit „S’ka gjë“ oder „S’ka pse“.",
+          "audioId": "kapitel-1-2/ska-perse"
+        },
+        {
+          "id": "k1p2-ashtu-eshte",
+          "sq": "Ashtu është",
+          "de": "So ist es / Das stimmt",
+          "pronunciation": "a-SCHTU öscht",
+          "kosovo": "Ashtu asht / Bash ashtu",
+          "kosovoNote": "„Bash“ verstärkt eine Aussage wie „genau“ („Bash ashtu!“ = Genau so!).",
+          "audioId": "kapitel-1-2/ashtu-eshte"
+        },
+        {
+          "id": "k1p2-vonohem",
+          "sq": "Më falni që po vonohem",
+          "de": "Entschuldigen Sie, dass ich mich verspäte",
+          "pronunciation": "mö FAL-ni tschö po wo-NO-hem",
+          "kosovo": "Më falni që u vonova",
+          "audioId": "kapitel-1-2/vonohem"
+        },
+        {
+          "id": "k1p2-ndihmoj",
+          "sq": "A mund t’ju ndihmoj?",
+          "de": "Kann ich Ihnen / euch helfen?",
+          "pronunciation": "a mund tju ndi-HMOJ",
+          "kosovo": "A muj me ju ndihmu?",
+          "kosovoNote": "Ideal beim Tischdecken, Tragen von Taschen oder in der Küche.",
+          "audioId": "kapitel-1-2/ndihmoj"
+        },
+        {
+          "id": "k1p2-me-lejoni",
+          "sq": "Më lejoni të kaloj",
+          "de": "Darf ich vorbei? (Entschuldigung, ich möchte durch)",
+          "pronunciation": "mö le-JO-ni tö ka-LOJ",
+          "kosovo": "Më falni, veç pak!",
+          "audioId": "kapitel-1-2/me-lejoni"
+        },
+        {
+          "id": "k1p2-kalofshi-bukur",
+          "sq": "Kalofshi bukur!",
+          "de": "Habt eine schöne Zeit! / Viel Spaß!",
+          "pronunciation": "ka-LOF-schi BU-kur",
+          "kosovo": "Kalofshi mirë!",
+          "audioId": "kapitel-1-2/kalofshi-bukur"
+        },
+        {
+          "id": "k1p2-diten-e-mire",
+          "sq": "Ditën e mirë!",
+          "de": "Schönen Tag noch!",
+          "pronunciation": "DI-tön e mir",
+          "audioId": "kapitel-1-2/diten-e-mire"
+        },
+        {
+          "id": "k1p2-shendet",
+          "sq": "Shëndet!",
+          "de": "Gesundheit! (beim Niesen oder als Wunsch)",
+          "pronunciation": "schön-DET",
+          "audioId": "kapitel-1-2/shendet"
+        },
+        {
+          "id": "k1p2-suksese",
+          "sq": "Suksese! / Fat të mbarë!",
+          "de": "Viel Erfolg! / Viel Glück!",
+          "pronunciation": "suk-SE-se / fat tö mbar",
+          "audioId": "kapitel-1-2/suksese"
+        },
+        {
+          "id": "k1p2-te-lutem-uluni",
+          "sq": "Urdhëroni, uluni!",
+          "de": "Bitte sehr, nehmen Sie Platz!",
+          "pronunciation": "ur-dhö-RO-ni U-lu-ni",
+          "kosovo": "Urdhëroni, uluni! / Bujrum!",
+          "kosovoNote": "„Urdhëroni“ heißt wörtlich „Bitte sehr / Wie kann ich dienen?“ – extrem höflich.",
+          "audioId": "kapitel-1-2/te-lutem-uluni"
+        },
+        {
+          "id": "k1p2-shume-mire",
+          "sq": "Shumë mirë / Faleminderit shumë",
+          "de": "Sehr gut / Sehr viel",
+          "pronunciation": "schum mir",
+          "note": "„Shumë“ (sehr / viel) ist eines der meistgenutzten Wörter im Albanischen.",
+          "audioId": "kapitel-1-2/shume-mire"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Gast",
+          "sq": "Më falni që po vonohem!",
+          "de": "Entschuldigung, dass ich mich verspäte!",
+          "kosovo": "Më falni që u vonova!",
+          "audioId": "kapitel-1-2/dialog-1"
+        },
+        {
+          "speaker": "Gastgeber",
+          "sq": "S’ka gjë fare! Urdhëroni, uluni!",
+          "de": "Macht überhaupt nichts! Bitte sehr, setzen Sie sich!",
+          "audioId": "kapitel-1-2/dialog-2"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "Faleminderit! A mund t’ju ndihmoj me tavolinën?",
+          "de": "Danke! Kann ich Ihnen beim Tisch helfen?",
+          "kosovo": "Faleminderit! A muj me ju ndihmu?",
+          "audioId": "kapitel-1-2/dialog-3"
+        },
+        {
+          "speaker": "Gastgeber",
+          "sq": "Jo, faleminderit! Po ti kalofsh bukur sot.",
+          "de": "Nein, danke! Aber hab du eine schöne Zeit heute.",
+          "audioId": "kapitel-1-2/dialog-4"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "Me kënaqësi! Ditën e mirë!",
+          "de": "Sehr gerne! Schönen Tag noch!",
+          "kosovo": "Me gjithë qejf! Ditën e mirë!",
+          "audioId": "kapitel-1-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Urdhëro / Urdhëroni“ – das höfliche Universalwort",
+        "body": "Wenn du in einen Laden kommst, ans Telefon gehst oder jemandem etwas reichst, hörst du fast immer „Urdhëro!“ (du) oder „Urdhëroni!“ (Sie). Es bedeutet je nach Situation „Bitte sehr!“, „Hier bitte!“, „Ja, bitte?“ oder „Was darf es sein?“. Mit einem freundlichen „Urdhëroni!“ wirkst du sofort sicher und höflich."
+      },
+      "exercises": [
+        {
+          "id": "k1p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie antwortest du herzlich auf „Faleminderit!“ im Sinne von „Nichts zu danken“?",
+          "options": ["Ndoshta", "S’ka përse!", "Shëndet!", "Më falni"],
+          "correctIndex": 1,
+          "explanation": "„S’ka përse!“ (Kosovo-Alltag: „S’ka gjë“ oder „S’ka pse“) bedeutet „Nichts zu danken!“."
+        },
+        {
+          "id": "k1p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Jemand niest neben dir. Was wünschst du auf Albanisch?",
+          "options": ["Shëndet!", "Suksese!", "Kalofshi bukur!", "Me kënaqësi!"],
+          "correctIndex": 0,
+          "explanation": "„Shëndet!“ bedeutet „Gesundheit!“ – genau wie im Deutschen beim Niesen."
+        },
+        {
+          "id": "k1p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Sehr gerne!“ (Standard-Albanisch)",
+          "targetSq": "Me kënaqësi!",
+          "tokens": ["kënaqësi!", "Me"],
+          "explanation": "„Me kënaqësi!“ (im Kosovo auch „Me gjithë qejf!“) heißt „Sehr gerne!“."
+        },
+        {
+          "id": "k1p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Kann ich Ihnen helfen?“",
+          "targetSq": "A mund t’ju ndihmoj?",
+          "tokens": ["ndihmoj?", "mund", "A", "t’ju"],
+          "explanation": "Mit „A mund t’ju ndihmoj?“ bietest du höflich deine Hilfe an."
+        },
+        {
+          "id": "k1p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Vielleicht“:",
+          "sentenceBefore": "A vjen nesër? —",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["Ndoshta"],
+          "explanation": "„Ndoshta“ heißt „vielleicht“."
+        },
+        {
+          "id": "k1p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Schönen Tag noch!“",
+          "sentenceBefore": "Mirupafshim,",
+          "sentenceAfter": "e mirë!",
+          "acceptedAnswers": ["ditën"],
+          "explanation": "„Ditën e mirë!“ wünscht man zum Abschied tagsüber."
+        }
+      ]
+    },
+    {
+      "id": "lektion-1-teil-3",
+      "partNumber": 3,
+      "title": "Smalltalk, Herkunft & Grüße",
+      "subtitle": "Erste längere Unterhaltungen",
+      "description": "Über Sprachkenntnisse sprechen, Grüße an die Familie ausrichten und liebevolle Abschiedsworte nach einem Besuch.",
+      "vocab": [
+        {
+          "id": "k1p3-flas-pak-shqip",
+          "sq": "Flas pak shqip",
+          "de": "Ich spreche ein bisschen Albanisch",
+          "pronunciation": "flas pak schtschip",
+          "kosovo": "Di pak shqip / Flas pak shqip",
+          "audioId": "kapitel-1-3/flas-pak-shqip"
+        },
+        {
+          "id": "k1p3-kuptoj-me-shume",
+          "sq": "Kuptoj më shumë sesa flas",
+          "de": "Ich verstehe mehr, als ich spreche",
+          "pronunciation": "kup-TOJ mö schum SE-sa flas",
+          "kosovo": "Kuptoj ma shumë se që flas",
+          "note": "Einer der ehrlichsten und hilfreichsten Sätze für Lernende!",
+          "audioId": "kapitel-1-3/kuptoj-me-shume"
+        },
+        {
+          "id": "k1p3-a-flisni-gjermanisht",
+          "sq": "A flisni gjermanisht / anglisht?",
+          "de": "Sprechen Sie Deutsch / Englisch?",
+          "pronunciation": "a FLIS-ni djer-ma-NISCHT / an-GLISCHT",
+          "audioId": "kapitel-1-3/a-flisni-gjermanisht"
+        },
+        {
+          "id": "k1p3-banoj-ne",
+          "sq": "Banoj në Gjermani",
+          "de": "Ich wohne in Deutschland",
+          "pronunciation": "ba-NOJ nö djer-ma-NI",
+          "kosovo": "Jetoj në Gjermani",
+          "audioId": "kapitel-1-3/banoj-ne"
+        },
+        {
+          "id": "k1p3-hera-e-pare",
+          "sq": "Kjo është hera e parë këtu",
+          "de": "Das ist das erste Mal hier",
+          "pronunciation": "kjo öscht HE-ra e par kö-TU",
+          "kosovo": "Kjo asht hera e parë këtu",
+          "audioId": "kapitel-1-3/hera-e-pare"
+        },
+        {
+          "id": "k1p3-sa-vjec",
+          "sq": "Sa vjeç jeni / je?",
+          "de": "Wie alt sind Sie / bist du?",
+          "pronunciation": "sa wjetsch JE-ni / je",
+          "note": "Für Kinder und Freunde sehr üblich; Antwort: „Jam ... vjeç“ (m) / „vjeçe“ (w).",
+          "audioId": "kapitel-1-3/sa-vjec"
+        },
+        {
+          "id": "k1p3-kemi-kohe",
+          "sq": "Kemi kohë pa u parë!",
+          "de": "Wir haben uns lange nicht gesehen!",
+          "pronunciation": "KE-mi ko pa u par",
+          "kosovo": "Sa kohë s’jemi pa!",
+          "audioId": "kapitel-1-3/kemi-kohe"
+        },
+        {
+          "id": "k1p3-te-fala",
+          "sq": "Të fala familjes!",
+          "de": "Viele Grüße an die Familie!",
+          "pronunciation": "tö FA-la fa-MI-ljes",
+          "kosovo": "Bëju të fala familjes! / Përshëndeti të gjithë!",
+          "kosovoNote": "Albaner geben fast immer herzliche Grüße („të fala“) an Eltern und Geschwister mit!",
+          "audioId": "kapitel-1-3/te-fala"
+        },
+        {
+          "id": "k1p3-shume-mire-faleminderit",
+          "sq": "Faleminderit për gjithçka!",
+          "de": "Vielen Dank für alles!",
+          "pronunciation": "fa-le-min-DE-rit pör djith-TSCHKA",
+          "audioId": "kapitel-1-3/shume-mire-faleminderit"
+        },
+        {
+          "id": "k1p3-qofshi-mire",
+          "sq": "Qofshi mirë!",
+          "de": "Bleibt gesund / Möge es euch gut gehen!",
+          "pronunciation": "TSCHOF-schi mir",
+          "kosovo": "Kalofshi mirë e shëndet!",
+          "audioId": "kapitel-1-3/qofshi-mire"
+        },
+        {
+          "id": "k1p3-emri-im",
+          "sq": "Emri im është ...",
+          "de": "Mein Name ist ...",
+          "pronunciation": "EM-ri im öscht",
+          "kosovo": "Emri jem asht ...",
+          "audioId": "kapitel-1-3/emri-im"
+        },
+        {
+          "id": "k1p3-shoku-shoqja",
+          "sq": "Shoku im / Shoqja ime",
+          "de": "Mein Freund / Meine Freundin (Kumpel/Freundin)",
+          "pronunciation": "SCHO-ku im / SCHO-tscha I-me",
+          "note": "Für feste Partner sagt man eher „i dashuri im“ (mein Freund) bzw. „e dashura ime“ (meine Freundin).",
+          "audioId": "kapitel-1-3/shoku-shoqja"
+        },
+        {
+          "id": "k1p3-i-dashuri-e-dashura",
+          "sq": "I dashuri im / E dashura ime",
+          "de": "Mein Partner / Meine Partnerin",
+          "pronunciation": "i da-SCHU-ri im / e da-SCHU-ra I-me",
+          "audioId": "kapitel-1-3/i-dashuri-e-dashura"
+        },
+        {
+          "id": "k1p3-me-vjen-keq",
+          "sq": "Më vjen keq",
+          "de": "Es tut mir leid",
+          "pronunciation": "mö wjen ketsch",
+          "audioId": "kapitel-1-3/me-vjen-keq"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Onkel",
+          "sq": "Sa bukur që po flet shqip!",
+          "de": "Wie schön, dass du Albanisch sprichst!",
+          "audioId": "kapitel-1-3/dialog-1"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Faleminderit! Flas pak shqip, por kuptoj më shumë sesa flas.",
+          "de": "Danke! Ich spreche ein bisschen Albanisch, aber ich verstehe mehr, als ich spreche.",
+          "kosovo": "Faleminderit! Flas pak shqip, ama kuptoj ma shumë se që flas.",
+          "audioId": "kapitel-1-3/dialog-2"
+        },
+        {
+          "speaker": "Onkel",
+          "sq": "A është kjo hera e parë këtu?",
+          "de": "Ist das das erste Mal hier?",
+          "kosovo": "A asht kjo hera e parë këtu?",
+          "audioId": "kapitel-1-3/dialog-3"
+        },
+        {
+          "speaker": "Besucherin",
+          "sq": "Po! Banoj në Gjermani, por më pëlqen shumë këtu.",
+          "de": "Ja! Ich wohne in Deutschland, aber es gefällt mir hier sehr gut.",
+          "audioId": "kapitel-1-3/dialog-4"
+        },
+        {
+          "speaker": "Onkel",
+          "sq": "Të fala familjes! Qofshi mirë!",
+          "de": "Viele Grüße an die Familie! Bleibt gesund!",
+          "audioId": "kapitel-1-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Të fala“ – Grüße gehören immer dazu",
+        "body": "Am Ende eines Telefonats oder Besuchs sagt man fast immer „Të fala familjes!“ oder „Bëju të fala prindërve!“ (Richte den Eltern viele Grüße aus!). Wer umgekehrt zurückgrüßt („Faleminderit, edhe juve!“), zeigt sofort das richtige Fingerspitzengefühl."
+      },
+      "exercises": [
+        {
+          "id": "k1p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Të fala familjes!“?",
+          "options": [
+            "Ich wohne in Deutschland",
+            "Viele Grüße an die Familie!",
+            "Das ist das erste Mal hier",
+            "Es tut mir leid"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Të fala ...!“ ist die Standardformel für herzliche Grüße an jemanden."
+        },
+        {
+          "id": "k1p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie drückst du aus: „Es tut mir leid“?",
+          "options": ["Më vjen keq", "Kemi kohë pa u parë", "Flas pak shqip", "Qofshi mirë"],
+          "correctIndex": 0,
+          "explanation": "„Më vjen keq“ bedeutet „Es tut mir leid“ (wörtlich: Es kommt mir schlecht vor)."
+        },
+        {
+          "id": "k1p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich spreche ein bisschen Albanisch.“",
+          "targetSq": "Flas pak shqip",
+          "tokens": ["shqip", "Flas", "pak"],
+          "explanation": "„Flas“ = ich spreche, „pak“ = ein wenig, „shqip“ = Albanisch."
+        },
+        {
+          "id": "k1p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Vielen Dank für alles!“",
+          "targetSq": "Faleminderit për gjithçka!",
+          "tokens": ["gjithçka!", "për", "Faleminderit"],
+          "explanation": "„gjithçka“ bedeutet „alles“ – perfekt am Ende eines Besuchs."
+        },
+        {
+          "id": "k1p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Ich wohne“:",
+          "sentenceBefore": "Unë",
+          "sentenceAfter": "në Gjermani.",
+          "acceptedAnswers": ["banoj", "jetoj"],
+          "explanation": "„banoj“ (ich wohne) oder „jetoj“ (ich lebe) passen beide hervorragend."
+        },
+        {
+          "id": "k1p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „erste“ (das erste Mal):",
+          "sentenceBefore": "Kjo është hera e",
+          "sentenceAfter": "këtu.",
+          "acceptedAnswers": ["parë"],
+          "explanation": "„hera e parë“ bedeutet „das erste Mal“."
+        }
+      ]
+    }
+  ]
+}

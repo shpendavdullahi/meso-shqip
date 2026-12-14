@@ -1,0 +1,612 @@
+{
+  "id": "kapitel-06-reisen",
+  "number": 6,
+  "title": "Unterwegs, Reisen & Einkaufen",
+  "level": "A1–A2",
+  "description": "Sicher unterwegs in Prishtina, Tirana oder an der Küste: Nachfragen, Flughafen & Auto sowie Einkaufen auf dem Markt und im Laden.",
+  "parts": [
+    {
+      "id": "lektion-6-reisen-unterwegs",
+      "partNumber": 1,
+      "title": "Nachfragen, Weg & Reisen",
+      "subtitle": "Sich zurechtfinden & nachfragen",
+      "description": "Sicher unterwegs in Prishtina, Tirana oder am Meer: nach dem Weg fragen, einkaufen und charmant erklären, dass man noch lernt.",
+      "vocab": [
+        {
+          "id": "l6-po-mesoj-shqip",
+          "sq": "Unë po mësoj shqip",
+          "de": "Ich lerne gerade Albanisch",
+          "pronunciation": "un po mö-SOJ schtschip",
+          "kosovo": "Unë jam tu mësu shqip",
+          "kosovoNote": "Mit „jam tu + Partizip“ drückt man im Kosovo aus, dass man gerade dabei ist, etwas zu tun.",
+          "note": "Der beste Türöffner überhaupt! Alle reagieren sofort geduldig und begeistert.",
+          "audioId": "lektion-6/po-mesoj-shqip"
+        },
+        {
+          "id": "l6-me-ngadale",
+          "sq": "A mund të flisni më ngadalë?",
+          "de": "Könnten Sie bitte langsamer sprechen?",
+          "pronunciation": "a mund tö FLIS-ni mö nga-DA-lö",
+          "kosovo": "A mundesh me fol ma ngadalë?",
+          "kosovoNote": "Hier siehst du die typische Kosovo-Form „me fol“ (zu sprechen) statt „të flisni“.",
+          "audioId": "lektion-6/me-ngadale"
+        },
+        {
+          "id": "l6-nuk-e-kuptova",
+          "sq": "Nuk e kuptova",
+          "de": "Ich habe es nicht verstanden",
+          "pronunciation": "nuk e kup-TO-wa",
+          "kosovo": "S’e kuptova",
+          "kosovoNote": "„Nuk“ wird im gesprochenen Albanisch sehr oft zu „s’“ direkt vor dem Verb abgekürzt.",
+          "audioId": "lektion-6/nuk-e-kuptova"
+        },
+        {
+          "id": "l6-si-thuhet",
+          "sq": "Si thuhet kjo në shqip?",
+          "de": "Wie sagt man das auf Albanisch?",
+          "pronunciation": "si THU-het kjo nö schtschip",
+          "kosovo": "Qysh i thonë kësaj shqip?",
+          "audioId": "lektion-6/si-thuhet"
+        },
+        {
+          "id": "l6-sa-kushton",
+          "sq": "Sa kushton kjo?",
+          "de": "Wie viel kostet das?",
+          "pronunciation": "sa kusch-TON kjo",
+          "audioId": "lektion-6/sa-kushton"
+        },
+        {
+          "id": "l6-ku-eshte",
+          "sq": "Ku është ...?",
+          "de": "Wo ist ...?",
+          "pronunciation": "ku öscht",
+          "kosovo": "Ku asht ...?",
+          "audioId": "lektion-6/ku-eshte"
+        },
+        {
+          "id": "l6-djathtas-majtas",
+          "sq": "Djathtas / Majtas / Drejt",
+          "de": "Rechts / Links / Geradeaus",
+          "pronunciation": "DJATH-tas / MAJ-tas / drejt",
+          "audioId": "lektion-6/djathtas-majtas"
+        },
+        {
+          "id": "l6-me-karte",
+          "sq": "A mund të paguaj me kartë?",
+          "de": "Kann ich mit Karte bezahlen?",
+          "pronunciation": "a mund tö pa-GU-aj me kart",
+          "kosovo": "A bën me pagu me kartelë?",
+          "kosovoNote": "In vielen kleineren Läden, Bäckereien und Taxis im Kosovo & in Albanien lohnt sich auch etwas Bargeld (Euro im Kosovo / Lek in Albanien).",
+          "audioId": "lektion-6/me-karte"
+        },
+        {
+          "id": "l6-qyteti-plazhi",
+          "sq": "Qyteti / Fshati / Plazhi",
+          "de": "Die Stadt / Das Dorf / Der Strand",
+          "pronunciation": "tschu-TE-ti / FSCHA-ti / PLA-schi",
+          "audioId": "lektion-6/qyteti-plazhi"
+        },
+        {
+          "id": "l6-rruge-te-mbare",
+          "sq": "Rrugë të mbarë!",
+          "de": "Gute Reise! / Gute Fahrt!",
+          "pronunciation": "RRU-gö tö mbar",
+          "note": "Das doppelte „rr“ am Wortanfang rollt man deutlich mit der Zungenspitze.",
+          "audioId": "lektion-6/rruge-te-mbare"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Reisende/r",
+          "sq": "Më falni! Ku është qendra e qytetit?",
+          "de": "Entschuldigung! Wo ist das Stadtzentrum?",
+          "audioId": "lektion-6/dialog-1"
+        },
+        {
+          "speaker": "Passant",
+          "sq": "Shkoni drejt dhe pastaj djathtas. Është shumë afër.",
+          "de": "Gehen Sie geradeaus und dann rechts. Es ist ganz nah.",
+          "kosovo": "Shkoni drejt edhe masnej djathtas. Asht shumë afër.",
+          "audioId": "lektion-6/dialog-2"
+        },
+        {
+          "speaker": "Reisende/r",
+          "sq": "Më falni, nuk e kuptova mirë. Unë po mësoj shqip!",
+          "de": "Entschuldigung, ich habe es nicht gut verstanden. Ich lerne Albanisch!",
+          "kosovo": "Më falni, s’e kuptova mirë. Jam tu mësu shqip!",
+          "audioId": "lektion-6/dialog-3"
+        },
+        {
+          "speaker": "Passant",
+          "sq": "Bravo! Flisni shumë mirë! Drejt, pastaj djathtas.",
+          "de": "Bravo! Sie sprechen sehr gut! Geradeaus, dann rechts.",
+          "audioId": "lektion-6/dialog-4"
+        },
+        {
+          "speaker": "Reisende/r",
+          "sq": "Faleminderit shumë! Ditën e mirë!",
+          "de": "Vielen Dank! Schönen Tag noch!",
+          "audioId": "lektion-6/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Mut zur Lücke wird sofort belohnt",
+        "body": "Kaum etwas löst im Kosovo oder in Albanien so viel herzliche Hilfsbereitschaft aus wie der Satz „Unë po mësoj shqip“. Selbst wenn du danach auf Deutsch oder Englisch wechselst, öffnet dieser Satz jede Tür – und oft bekommst du sofort ein ehrliches „Bravo!“ zurück."
+      },
+      "exercises": [
+        {
+          "id": "l6-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie fragst du im Laden: „Wie viel kostet das?“",
+          "options": ["Ku është kjo?", "Sa kushton kjo?", "Si thuhet kjo?", "Nuk e kuptova"],
+          "correctIndex": 1,
+          "explanation": "„Sa kushton kjo?“ bedeutet „Wie viel kostet das?“."
+        },
+        {
+          "id": "l6-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Rrugë të mbarë!“?",
+          "options": [
+            "Auf Wiedersehen!",
+            "Kein Problem!",
+            "Gute Reise / Gute Fahrt!",
+            "Bitte langsamer sprechen!"
+          ],
+          "correctIndex": 2,
+          "explanation": "„Rrugë të mbarë!“ wünscht man jemandem zum Abschied vor einer Fahrt oder Reise."
+        },
+        {
+          "id": "l6-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich lerne gerade Albanisch.“",
+          "targetSq": "Unë po mësoj shqip",
+          "tokens": ["shqip", "po", "Unë", "mësoj"],
+          "explanation": "„po“ vor dem Verb zeigt eine laufende Handlung an."
+        },
+        {
+          "id": "l6-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wie sagt man das auf Albanisch?“",
+          "targetSq": "Si thuhet kjo në shqip?",
+          "tokens": ["shqip?", "kjo", "Si", "në", "thuhet"],
+          "explanation": "Extrem praktisch im Alltag: „Si thuhet kjo në shqip?“."
+        },
+        {
+          "id": "l6-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „links“ (Gegenteil von djathtas):",
+          "sentenceBefore": "Ktheni",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["majtas"],
+          "explanation": "„majtas“ = links, „djathtas“ = rechts, „drejt“ = geradeaus."
+        },
+        {
+          "id": "l6-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Ich habe es nicht verstanden.“",
+          "sentenceBefore": "Nuk e",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["kuptova"],
+          "explanation": "„Nuk e kuptova“ (oder kurz „S’e kuptova“) hilft sofort, wenn etwas zu schnell ging."
+        }
+      ]
+    },
+    {
+      "id": "lektion-6-teil-2",
+      "partNumber": 2,
+      "title": "Flughafen, Auto & Verkehr",
+      "subtitle": "Ankommen & mobil sein",
+      "description": "Alles rund um Flug, Gepäck, Mietwagen, Bus, Taxi und Orientierung zwischen Flughafen und Familie.",
+      "vocab": [
+        {
+          "id": "k6p2-aeroporti",
+          "sq": "Aeroporti / Fluturimi",
+          "de": "Der Flughafen / Der Flug",
+          "pronunciation": "a-e-ro-POR-ti / flu-tu-RI-mi",
+          "audioId": "kapitel-6-2/aeroporti"
+        },
+        {
+          "id": "k6p2-bileta-pasaporta",
+          "sq": "Bileta dhe pasaporta",
+          "de": "Das Ticket und der Reisepass",
+          "pronunciation": "bi-LE-ta dhe pa-sa-POR-ta",
+          "audioId": "kapitel-6-2/bileta-pasaporta"
+        },
+        {
+          "id": "k6p2-valixhja",
+          "sq": "Valixhja / Çanta",
+          "de": "Der Koffer / Die Tasche",
+          "pronunciation": "wa-LI-dschja / TSCHAN-ta",
+          "audioId": "kapitel-6-2/valixhja"
+        },
+        {
+          "id": "k6p2-autobusi-stacioni",
+          "sq": "Autobusi / Stacioni",
+          "de": "Der Bus / Die Haltestelle (Bahnhof)",
+          "pronunciation": "au-to-BU-si / sta-TSI-o-ni",
+          "audioId": "kapitel-6-2/autobusi-stacioni"
+        },
+        {
+          "id": "k6p2-taksi",
+          "sq": "A mund të thërrasim një taksi?",
+          "de": "Können wir ein Taxi rufen?",
+          "pronunciation": "a mund tö thö-RRA-sim njö tak-SI",
+          "kosovo": "A mujmë me thirrë ni taksi?",
+          "audioId": "kapitel-6-2/taksi"
+        },
+        {
+          "id": "k6p2-makina",
+          "sq": "Makina / Vetura",
+          "de": "Das Auto / Der Wagen",
+          "pronunciation": "ma-KI-na / we-TU-ra",
+          "kosovo": "Kerri / Vetura",
+          "kosovoNote": "Im Kosovo hört man für Auto im Alltag sehr häufig „kerri“ oder „vetura“.",
+          "audioId": "kapitel-6-2/makina"
+        },
+        {
+          "id": "k6p2-parkim",
+          "sq": "Ku mund të parkoj?",
+          "de": "Wo kann ich parken?",
+          "pronunciation": "ku mund tö par-KOJ",
+          "kosovo": "Ku muj me parku?",
+          "audioId": "kapitel-6-2/parkim"
+        },
+        {
+          "id": "k6p2-benzine",
+          "sq": "Naftë / Benzinë (mbushim plot)",
+          "de": "Diesel / Benzin (wir tanken voll)",
+          "pronunciation": "naft / ben-SIN",
+          "audioId": "kapitel-6-2/benzine"
+        },
+        {
+          "id": "k6p2-kufiri",
+          "sq": "Kufiri / Dogana",
+          "de": "Die Grenze / Der Zoll",
+          "pronunciation": "ku-FI-ri / do-GA-na",
+          "audioId": "kapitel-6-2/kufiri"
+        },
+        {
+          "id": "k6p2-larg-afer",
+          "sq": "Larg / Afër",
+          "de": "Weit / Nah",
+          "pronunciation": "larg / A-för",
+          "audioId": "kapitel-6-2/larg-afer"
+        },
+        {
+          "id": "k6p2-ketu-atje",
+          "sq": "Këtu / Atje",
+          "de": "Hier / Dort",
+          "pronunciation": "kö-TU / a-TJE",
+          "audioId": "kapitel-6-2/ketu-atje"
+        },
+        {
+          "id": "k6p2-ndaloni-ketu",
+          "sq": "Ndaloni këtu, ju lutem!",
+          "de": "Halten Sie bitte hier an!",
+          "pronunciation": "nda-LO-ni kö-TU ju LU-tem",
+          "audioId": "kapitel-6-2/ndaloni-ketu"
+        },
+        {
+          "id": "k6p2-traffic",
+          "sq": "Ka shumë trafik",
+          "de": "Es gibt viel Verkehr / Stau",
+          "pronunciation": "ka schum tra-FIK",
+          "kosovo": "Ka tollovi",
+          "kosovoNote": "„Tollovi“ beschreibt perfektes Gedränge oder Stau auf der Straße!",
+          "audioId": "kapitel-6-2/traffic"
+        },
+        {
+          "id": "k6p2-harta",
+          "sq": "Harta / Rruga kryesore",
+          "de": "Die Karte (Landkarte) / Die Hauptstraße",
+          "pronunciation": "HAR-ta / RRU-ga krü-e-SO-re",
+          "audioId": "kapitel-6-2/harta"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Reisende",
+          "sq": "Mirëdita! A mund të shkojmë në qendër?",
+          "de": "Guten Tag! Können wir ins Zentrum fahren?",
+          "kosovo": "Mirëdita! A mujmë me shku n’qendër?",
+          "audioId": "kapitel-6-2/dialog-1"
+        },
+        {
+          "speaker": "Taxifahrer",
+          "sq": "Po, urdhëroni! A keni valixhe?",
+          "de": "Ja, bitte sehr! Haben Sie Koffer?",
+          "audioId": "kapitel-6-2/dialog-2"
+        },
+        {
+          "speaker": "Reisende",
+          "sq": "Vetëm një valixhe dhe një çantë. A është larg nga aeroporti?",
+          "de": "Nur einen Koffer und eine Tasche. Ist es weit vom Flughafen?",
+          "kosovo": "Veç ni valixhe edhe ni çantë. A asht larg prej aeroportit?",
+          "audioId": "kapitel-6-2/dialog-3"
+        },
+        {
+          "speaker": "Taxifahrer",
+          "sq": "Jo, rreth njëzet minuta, nëse nuk ka trafik.",
+          "de": "Nein, etwa zwanzig Minuten, wenn kein Verkehr ist.",
+          "audioId": "kapitel-6-2/dialog-4"
+        },
+        {
+          "speaker": "Reisende",
+          "sq": "Shumë mirë! Ndaloni atje majtas, ju lutem.",
+          "de": "Sehr gut! Halten Sie bitte dort links an.",
+          "audioId": "kapitel-6-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Tollovi“ & Taxifahren in Prishtina / Tirana",
+        "body": "Taxis sind in Prishtina und vielen albanischen Städten günstig und praktisch. Kurz vorher fragen „Sa kushton deri në ...?“ (Was kostet es bis ...?) oder auf den Taxameter achten vermeidet Missverständnisse. Und wenn es auf der Straße mal eng wird, seufzen alle lächelnd: „Ka tollovi sot!“"
+      },
+      "exercises": [
+        {
+          "id": "k6p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Welches Wort hörst du im Kosovo-Alltag oft für „Auto“?",
+          "options": ["Kerri", "Valixhja", "Harta", "Kufiri"],
+          "correctIndex": 0,
+          "explanation": "„Kerri“ oder „vetura“ (Standard oft „makina“) bedeutet „das Auto“."
+        },
+        {
+          "id": "k6p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Ndaloni këtu, ju lutem!“?",
+          "options": [
+            "Wo kann ich parken?",
+            "Halten Sie bitte hier an!",
+            "Haben Sie einen Koffer?",
+            "Es ist sehr weit"
+          ],
+          "correctIndex": 1,
+          "explanation": "„ndaloni“ = halten Sie an, „këtu“ = hier."
+        },
+        {
+          "id": "k6p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Es gibt viel Verkehr.“",
+          "targetSq": "Ka shumë trafik",
+          "tokens": ["trafik", "Ka", "shumë"],
+          "explanation": "„Ka“ = es gibt, „shumë trafik“ = viel Verkehr."
+        },
+        {
+          "id": "k6p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wo kann ich parken?“",
+          "targetSq": "Ku mund të parkoj?",
+          "tokens": ["parkoj?", "të", "Ku", "mund"],
+          "explanation": "„Ku“ = wo, „mund të parkoj?“ = kann ich parken?"
+        },
+        {
+          "id": "k6p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Gegenteil von „afër“ (nah):",
+          "sentenceBefore": "Aeroporti nuk është shumë",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["larg"],
+          "explanation": "„larg“ = weit, „afër“ = nah."
+        },
+        {
+          "id": "k6p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Reisepass“:",
+          "sentenceBefore": "Urdhëroni bileta dhe",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["pasaporta"],
+          "explanation": "„pasaporta“ = der Reisepass."
+        }
+      ]
+    },
+    {
+      "id": "lektion-6-teil-3",
+      "partNumber": 3,
+      "title": "Einkaufen, Markt & Kleidung",
+      "subtitle": "Laden, Preise & Farben",
+      "description": "In der Bäckerei, im Bekleidungsgeschäft oder auf dem Markt souverän einkaufen, Größen und Farben nennen.",
+      "vocab": [
+        {
+          "id": "k6p3-dyqani-tregu",
+          "sq": "Dyqani / Tregu / Supermarkti",
+          "de": "Der Laden / Der Markt / Der Supermarkt",
+          "pronunciation": "dü-TSCHA-ni / TRE-gu",
+          "kosovo": "Shitores / Pazari",
+          "audioId": "kapitel-6-3/dyqani-tregu"
+        },
+        {
+          "id": "k6p3-furra",
+          "sq": "Furra e bukës",
+          "de": "Die Bäckerei",
+          "pronunciation": "FU-rra e BU-kös",
+          "note": "Albanische Bäckereien („furra“) haben oft früh morgens bis spät abends frisches Brot und Pite.",
+          "audioId": "kapitel-6-3/furra"
+        },
+        {
+          "id": "k6p3-sa-kushtojne",
+          "sq": "Sa kushtojnë këto?",
+          "de": "Wie viel kosten diese (Plural)?",
+          "pronunciation": "sa kusch-TOJ-nö kö-TO",
+          "audioId": "kapitel-6-3/sa-kushtojne"
+        },
+        {
+          "id": "k6p3-shtrenjte-lire",
+          "sq": "E shtrenjtë / E lirë",
+          "de": "Teuer / Günstig (billig)",
+          "pronunciation": "e SCHTRENJT / e LIR",
+          "audioId": "kapitel-6-3/shtrenjte-lire"
+        },
+        {
+          "id": "k6p3-madhe-vogel",
+          "sq": "E madhe / E vogël",
+          "de": "Groß / Klein",
+          "pronunciation": "e MA-dhe / e WO-göl",
+          "audioId": "kapitel-6-3/madhe-vogel"
+        },
+        {
+          "id": "k6p3-ta-provoj",
+          "sq": "A mund ta provoj?",
+          "de": "Kann ich es anprobieren?",
+          "pronunciation": "a mund ta pro-WOJ",
+          "kosovo": "A muj me provu?",
+          "audioId": "kapitel-6-3/ta-provoj"
+        },
+        {
+          "id": "k6p3-ngjyrat",
+          "sq": "E kuqe, e zezë, e bardhë, blu, jeshile",
+          "de": "Rot, schwarz, weiß, blau, grün",
+          "pronunciation": "e KU-tsche, e SES, e BARDH, blu, je-SCHI-le",
+          "kosovo": "E kuqe, e zezë, e bardhë, kaltër, gjelbër",
+          "kosovoNote": "Für Blau hört man im Kosovo oft „kaltër“ und für Grün „gjelbër“.",
+          "audioId": "kapitel-6-3/ngjyrat"
+        },
+        {
+          "id": "k6p3-kepucet-xhaketa",
+          "sq": "Këpucët / Xhaketa / Fustani",
+          "de": "Die Schuhe / Die Jacke / Das Kleid",
+          "pronunciation": "kö-PU-tsöt / dscha-KE-ta / fu-STA-ni",
+          "audioId": "kapitel-6-3/kepucet-xhaketa"
+        },
+        {
+          "id": "k6p3-nje-qese",
+          "sq": "Një qese, ju lutem",
+          "de": "Eine Tüte, bitte",
+          "pronunciation": "njö TSCHE-se ju LU-tem",
+          "kosovo": "Ni kese, ju lutem",
+          "audioId": "kapitel-6-3/nje-qese"
+        },
+        {
+          "id": "k6p3-vetem-po-shikoj",
+          "sq": "Faleminderit, vetëm po shikoj",
+          "de": "Danke, ich schaue mich nur um",
+          "pronunciation": "fa-le-min-DE-rit WE-töm po schi-KOJ",
+          "kosovo": "Faleminderit, veç po kqyri",
+          "kosovoNote": "„Me kqyrë“ (schauen) hörst du im Kosovo super häufig statt „shikoj“.",
+          "audioId": "kapitel-6-3/vetem-po-shikoj"
+        },
+        {
+          "id": "k6p3-kusuri",
+          "sq": "Fatura / Kusuri",
+          "de": "Der Kassenbon / Das Wechselgeld",
+          "pronunciation": "fa-TU-ra / ku-SU-ri",
+          "audioId": "kapitel-6-3/kusuri"
+        },
+        {
+          "id": "k6p3-hapur-mbyllur",
+          "sq": "E hapur / E mbyllur",
+          "de": "Geöffnet / Geschlossen",
+          "pronunciation": "e HA-pur / e MBÜ-lur",
+          "kosovo": "Çelë / Mbyllë",
+          "audioId": "kapitel-6-3/hapur-mbyllur"
+        },
+        {
+          "id": "k6p3-zbritje",
+          "sq": "Zbritje / Ofertë",
+          "de": "Rabatt / Angebot",
+          "pronunciation": "SBRI-tje / o-FERT",
+          "audioId": "kapitel-6-3/zbritje"
+        },
+        {
+          "id": "k6p3-kete-marr",
+          "sq": "Po e marr këtë!",
+          "de": "Ich nehme das hier!",
+          "pronunciation": "po e marr kö-TÖ",
+          "audioId": "kapitel-6-3/kete-marr"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Verkäuferin",
+          "sq": "Urdhëroni! Si mund t’ju ndihmoj?",
+          "de": "Bitte sehr! Wie kann ich Ihnen helfen?",
+          "audioId": "kapitel-6-3/dialog-1"
+        },
+        {
+          "speaker": "Kundin",
+          "sq": "Sa kushton kjo xhaketë e zezë?",
+          "de": "Wie viel kostet diese schwarze Jacke?",
+          "audioId": "kapitel-6-3/dialog-2"
+        },
+        {
+          "speaker": "Verkäuferin",
+          "sq": "Është në zbritje, dyzet euro. A dëshironi ta provoni?",
+          "de": "Sie ist im Angebot, vierzig Euro. Möchten Sie sie anprobieren?",
+          "audioId": "kapitel-6-3/dialog-3"
+        },
+        {
+          "speaker": "Kundin",
+          "sq": "Po, faleminderit! A e keni një masë më të madhe?",
+          "de": "Ja, danke! Haben Sie eine Nummer größer?",
+          "audioId": "kapitel-6-3/dialog-4"
+        },
+        {
+          "speaker": "Verkäuferin",
+          "sq": "Po, menjëherë! Ja ku është.",
+          "de": "Ja, sofort! Hier bitte.",
+          "audioId": "kapitel-6-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Euro im Kosovo, Lek in Albanien",
+        "body": "Im Kosovo bezahlst du ganz bequem mit Euro. In Albanien heißt die Währung „Lek“ (ALL). Achte beim Sprechen manchmal darauf, dass manche ältere Menschen in Albanien bei Beträgen gedanklich eine Null anhängen („alte Lek“ vs. „neue Lek“) – auf Preisschildern steht aber immer der offizielle Betrag."
+      },
+      "exercises": [
+        {
+          "id": "k6p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Faleminderit, vetëm po shikoj“ im Geschäft?",
+          "options": [
+            "Ich nehme das hier!",
+            "Danke, ich schaue mich nur um",
+            "Haben Sie eine Tüte?",
+            "Ist es noch geöffnet?"
+          ],
+          "correctIndex": 1,
+          "explanation": "„vetëm po shikoj“ (Kosovo: „veç po kqyri“) bedeutet „ich schaue nur“."
+        },
+        {
+          "id": "k6p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welche Farbe ist „E kuqe“?",
+          "options": ["Blau", "Schwarz", "Rot", "Weiß"],
+          "correctIndex": 2,
+          "explanation": "E kuqe = rot, e zezë = schwarz, e bardhë = weiß."
+        },
+        {
+          "id": "k6p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Kann ich es anprobieren?“",
+          "targetSq": "A mund ta provoj?",
+          "tokens": ["provoj?", "ta", "A", "mund"],
+          "explanation": "„ta provoj“ = es probieren / anprobieren."
+        },
+        {
+          "id": "k6p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Eine Tüte, bitte.“",
+          "targetSq": "Një qese, ju lutem",
+          "tokens": ["qese,", "lutem", "Një", "ju"],
+          "explanation": "„qese“ (im Kosovo auch „kese“) bedeutet Tüte / Beutel."
+        },
+        {
+          "id": "k6p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Gegenteil von „e shtrenjtë“ (teuer):",
+          "sentenceBefore": "Kjo bluzë është shumë e",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["lirë"],
+          "explanation": "„e lirë“ bedeutet sowohl „günstig / billig“ als auch „frei“."
+        },
+        {
+          "id": "k6p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Bäckerei“:",
+          "sentenceBefore": "Po blej bukë te",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["furra"],
+          "explanation": "„furra“ (e bukës) = die Bäckerei."
+        }
+      ]
+    }
+  ]
+}

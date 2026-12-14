@@ -1,0 +1,17 @@
+{
+  "name": "Mëso Shqip – Albanisch lernen",
+  "short_name": "Mëso Shqip",
+  "description": "Alltagsnahes Standard-Albanisch mit Kosovo-Alltagshinweisen, Aussprache-Tipps und Karteikarten.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

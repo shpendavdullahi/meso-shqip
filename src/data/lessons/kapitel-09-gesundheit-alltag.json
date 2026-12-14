@@ -1,0 +1,609 @@
+{
+  "id": "kapitel-09-gesundheit-alltag",
+  "number": 9,
+  "title": "Gesundheit, Hilfe & Organisieren",
+  "level": "A2",
+  "description": "Sicher beim Arzt und in der Apotheke, schnelle Hilfe bei Notfällen oder Technikproblemen sowie Bank, Post und Behörden vor Ort.",
+  "parts": [
+    {
+      "id": "lektion-9-teil-1",
+      "partNumber": 1,
+      "title": "Beim Arzt & Beschwerden",
+      "subtitle": "Gesundheit & Apotheke",
+      "description": "Symptome verständlich beschreiben, Medikamente in der Apotheke holen und Genesungswünsche aussprechen.",
+      "vocab": [
+        {
+          "id": "k9p1-mjeku",
+          "sq": "Mjeku / Mjekja",
+          "de": "Der Arzt / Die Ärztin",
+          "pronunciation": "MJE-ku / MJE-kja",
+          "kosovo": "Doktori / Doktoresha",
+          "audioId": "kapitel-9-1/mjeku"
+        },
+        {
+          "id": "k9p1-spitali",
+          "sq": "Spitali / Klinika",
+          "de": "Das Krankenhaus / Die Klinik (Arztpraxis)",
+          "pronunciation": "spi-TA-li / kli-NI-ka",
+          "kosovo": "Spitali / Ordinanca",
+          "kosovoNote": "Für eine private Arztpraxis sagt man im Kosovo oft „ordinanca“.",
+          "audioId": "kapitel-9-1/spitali"
+        },
+        {
+          "id": "k9p1-farmacia",
+          "sq": "Farmacia",
+          "de": "Die Apotheke",
+          "pronunciation": "far-ma-TSI-a",
+          "kosovo": "Barnatorja",
+          "kosovoNote": "Im Kosovo steht auf fast allen Apotheken „Barnatorja“!",
+          "audioId": "kapitel-9-1/farmacia"
+        },
+        {
+          "id": "k9p1-nuk-ndihem-mire",
+          "sq": "Nuk ndihem mirë",
+          "de": "Ich fühle mich nicht wohl",
+          "pronunciation": "nuk NDI-hem mir",
+          "kosovo": "S’po ndihem mirë",
+          "audioId": "kapitel-9-1/nuk-ndihem-mire"
+        },
+        {
+          "id": "k9p1-dhemb-koka",
+          "sq": "Më dhemb koka",
+          "de": "Ich habe Kopfschmerzen (mir tut der Kopf weh)",
+          "pronunciation": "mö dhemb KO-ka",
+          "kosovo": "Po m’dhemb krytë / koka",
+          "audioId": "kapitel-9-1/dhemb-koka"
+        },
+        {
+          "id": "k9p1-dhemb-barku-fyti",
+          "sq": "Më dhemb barku / fyti",
+          "de": "Ich habe Bauchschmerzen / Halsschmerzen",
+          "pronunciation": "mö dhemb BAR-ku / FÜ-ti",
+          "audioId": "kapitel-9-1/dhemb-barku-fyti"
+        },
+        {
+          "id": "k9p1-kam-temperature",
+          "sq": "Kam temperaturë / ethe",
+          "de": "Ich habe Fieber / Schüttelfrost",
+          "pronunciation": "kam tem-pe-ra-TUR / E-the",
+          "audioId": "kapitel-9-1/kam-temperature"
+        },
+        {
+          "id": "k9p1-kam-kolle",
+          "sq": "Kam kollë / rrufë",
+          "de": "Ich habe Husten / Schnupfen",
+          "pronunciation": "kam kol / rruf",
+          "audioId": "kapitel-9-1/kam-kolle"
+        },
+        {
+          "id": "k9p1-alergjik",
+          "sq": "Jam alergjik / alergjike ndaj ...",
+          "de": "Ich bin allergisch gegen ... (m / w)",
+          "pronunciation": "jam a-ler-DJIK / a-ler-DJI-ke ndaj",
+          "audioId": "kapitel-9-1/alergjik"
+        },
+        {
+          "id": "k9p1-takim",
+          "sq": "Dua një takim te mjeku",
+          "de": "Ich möchte einen Arzttermin",
+          "pronunciation": "DU-a njö ta-KIM te MJE-ku",
+          "kosovo": "Du me caktu një termin te doktori",
+          "audioId": "kapitel-9-1/takim"
+        },
+        {
+          "id": "k9p1-ilac",
+          "sq": "Ilaç / Receta",
+          "de": "Das Medikament / Das Rezept",
+          "pronunciation": "i-LATSCH / re-TSE-ta",
+          "kosovo": "Barna / Receta",
+          "kosovoNote": "Für Medikamente nutzt man im Kosovo meist „barna“.",
+          "audioId": "kapitel-9-1/ilac"
+        },
+        {
+          "id": "k9p1-sa-here-ne-dite",
+          "sq": "Sa herë në ditë ta marr?",
+          "de": "Wie oft am Tag soll ich es einnehmen?",
+          "pronunciation": "sa her nö dit ta marr",
+          "audioId": "kapitel-9-1/sa-here-ne-dite"
+        },
+        {
+          "id": "k9p1-te-shkuara",
+          "sq": "Të shkuara!",
+          "de": "Gute Besserung! (wörtl.: Möge es vorübergehen)",
+          "pronunciation": "tö SCHKU-a-ra",
+          "kosovo": "Të kalume! / Të shkuara!",
+          "audioId": "kapitel-9-1/te-shkuara"
+        },
+        {
+          "id": "k9p1-sherim-te-shpejte",
+          "sq": "Shërim të shpejtë!",
+          "de": "Schnelle Genesung / Gute Besserung!",
+          "pronunciation": "schö-RIM tö schpejt",
+          "audioId": "kapitel-9-1/sherim-te-shpejte"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Apothekerin",
+          "sq": "Mirëdita! Si mund t’ju ndihmoj?",
+          "de": "Guten Tag! Wie kann ich Ihnen helfen?",
+          "audioId": "kapitel-9-1/dialog-1"
+        },
+        {
+          "speaker": "Patientin",
+          "sq": "Nuk ndihem mirë. Më dhemb fyti dhe kam pak temperaturë.",
+          "de": "Ich fühle mich nicht wohl. Ich habe Halsschmerzen und ein bisschen Fieber.",
+          "kosovo": "S’po ndihem mirë. Po m’dhemb fyti edhe kam pak temperaturë.",
+          "audioId": "kapitel-9-1/dialog-2"
+        },
+        {
+          "speaker": "Apothekerin",
+          "sq": "A jeni alergjike ndaj ndonjë ilaçi?",
+          "de": "Sind Sie allergisch gegen irgendein Medikament?",
+          "kosovo": "A jeni alergjike ndaj naj barni?",
+          "audioId": "kapitel-9-1/dialog-3"
+        },
+        {
+          "speaker": "Patientin",
+          "sq": "Jo, nuk jam alergjike. Sa herë në ditë ta marr këtë?",
+          "de": "Nein, ich bin nicht allergisch. Wie oft am Tag soll ich das einnehmen?",
+          "audioId": "kapitel-9-1/dialog-4"
+        },
+        {
+          "speaker": "Apothekerin",
+          "sq": "Dy herë në ditë pas buke. Të shkuara!",
+          "de": "Zweimal täglich nach dem Essen. Gute Besserung!",
+          "audioId": "kapitel-9-1/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Të shkuara!“ & „Të kalume!“",
+        "body": "Wenn in der Familie jemand erkältet ist oder im Krankenhaus liegt, sagt man „Të shkuara!“ (Möge es vergangen sein!) oder im Kosovo sehr herzlich „Të kalume!“ (Möge es vorbeigehen!)."
+      },
+      "exercises": [
+        {
+          "id": "k9p1-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Welches Schild zeigt dir im Kosovo eine Apotheke?",
+          "options": ["Ordinanca", "Barnatorja", "Posta", "Furra"],
+          "correctIndex": 1,
+          "explanation": "Im Kosovo heißt die Apotheke „Barnatorja“ (Standard: „Farmacia“)."
+        },
+        {
+          "id": "k9p1-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie wünschst du jemandem „Gute Besserung!“?",
+          "options": ["Të shkuara!", "Kujdes!", "Urime!", "Gëzuar!"],
+          "correctIndex": 0,
+          "explanation": "„Të shkuara!“ (oder „Shërim të shpejtë!“) bedeutet „Gute Besserung!“."
+        },
+        {
+          "id": "k9p1-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich fühle mich nicht wohl.“",
+          "targetSq": "Nuk ndihem mirë",
+          "tokens": ["mirë", "Nuk", "ndihem"],
+          "explanation": "„ndihem“ = ich fühle mich."
+        },
+        {
+          "id": "k9p1-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich habe Kopfschmerzen.“",
+          "targetSq": "Më dhemb koka",
+          "tokens": ["koka", "Më", "dhemb"],
+          "explanation": "Wörtlich: „Mir tut der Kopf weh“."
+        },
+        {
+          "id": "k9p1-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Fieber / Temperatur“:",
+          "sentenceBefore": "Kam pak",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["temperaturë"],
+          "explanation": "„Kam temperaturë“ = Ich habe Fieber."
+        },
+        {
+          "id": "k9p1-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Hals“:",
+          "sentenceBefore": "Më dhemb",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["fyti"],
+          "explanation": "„fyti“ = der Hals / Rachen."
+        }
+      ]
+    },
+    {
+      "id": "lektion-9-teil-2",
+      "partNumber": 2,
+      "title": "Notfälle, Technik & schnelle Hilfe",
+      "subtitle": "Wenn etwas schiefgeht",
+      "description": "Ruhig und klar um Hilfe bitten, wenn etwas verloren geht, kaputt ist oder der Akku leer wird.",
+      "vocab": [
+        {
+          "id": "k9p2-ndihme",
+          "sq": "Ndihmë! / Më ndihmoni!",
+          "de": "Hilfe! / Helfen Sie mir!",
+          "pronunciation": "ndihm / mö ndi-HMO-ni",
+          "audioId": "kapitel-9-2/ndihme"
+        },
+        {
+          "id": "k9p2-ambulanca-policia",
+          "sq": "Thirrni ambulancën / policinë!",
+          "de": "Rufen Sie den Krankenwagen / die Polizei!",
+          "pronunciation": "THIRR-ni am-bu-LAN-tsön / po-li-TSIN",
+          "note": "Wichtige Notrufnummern in Albanien & Kosovo: Polizei 192 (Kosovo) / 129 (Albanien), Notruf 112 (EU-Standard funktioniert ebenfalls meist).",
+          "audioId": "kapitel-9-2/ambulanca-policia"
+        },
+        {
+          "id": "k9p2-kam-humbur",
+          "sq": "Kam humbur portofolin / çelësin",
+          "de": "Ich habe das Portemonnaie / den Schlüssel verloren",
+          "pronunciation": "kam HUM-bur por-to-FO-lin",
+          "kosovo": "E kam humbë kuletën / çelësin",
+          "kosovoNote": "Für Portemonnaie sagt man im Kosovo oft „kuleta“.",
+          "audioId": "kapitel-9-2/kam-humbur"
+        },
+        {
+          "id": "k9p2-nuk-punon",
+          "sq": "Nuk punon",
+          "de": "Es funktioniert nicht",
+          "pronunciation": "nuk pu-NON",
+          "kosovo": "S’po punon",
+          "audioId": "kapitel-9-2/nuk-punon"
+        },
+        {
+          "id": "k9p2-prishur",
+          "sq": "Është prishur",
+          "de": "Es ist kaputt",
+          "pronunciation": "öscht PRI-schur",
+          "kosovo": "Asht prishë",
+          "audioId": "kapitel-9-2/prishur"
+        },
+        {
+          "id": "k9p2-bateria",
+          "sq": "Më ka rënë bateria",
+          "de": "Mein Akku ist leer",
+          "pronunciation": "mö ka rön ba-te-RI-a",
+          "kosovo": "M’ka ra bateria",
+          "audioId": "kapitel-9-2/bateria"
+        },
+        {
+          "id": "k9p2-karikues",
+          "sq": "A keni karikues për telefon?",
+          "de": "Haben Sie ein Ladekabel fürs Handy?",
+          "pronunciation": "a KE-ni ka-ri-KU-es pör te-le-FON",
+          "kosovo": "A keni mbushës për telefon?",
+          "kosovoNote": "Im Kosovo heißt das Ladegerät fast immer „mbushës“ (oder umgangssprachlich „polnjach“).",
+          "audioId": "kapitel-9-2/karikues"
+        },
+        {
+          "id": "k9p2-sigurimi",
+          "sq": "Sigurimi shëndetësor",
+          "de": "Die Krankenversicherung",
+          "pronunciation": "si-gu-RI-mi schön-de-tö-SOR",
+          "audioId": "kapitel-9-2/sigurimi"
+        },
+        {
+          "id": "k9p2-dokumentet",
+          "sq": "Dokumentet / Letërnjoftimi",
+          "de": "Die Dokumente / Der Personalausweis",
+          "pronunciation": "do-ku-MEN-tet / le-tör-njof-TI-mi",
+          "audioId": "kapitel-9-2/dokumentet"
+        },
+        {
+          "id": "k9p2-urgjente",
+          "sq": "Është urgjente!",
+          "de": "Es ist dringend!",
+          "pronunciation": "öscht ur-DJEN-te",
+          "audioId": "kapitel-9-2/urgjente"
+        },
+        {
+          "id": "k9p2-qetesohu",
+          "sq": "Qetësohu!",
+          "de": "Beruhige dich! / Keine Panik!",
+          "pronunciation": "tsche-tö-SO-hu",
+          "audioId": "kapitel-9-2/qetesohu"
+        },
+        {
+          "id": "k9p2-telefonoj",
+          "sq": "A mund të telefonoj një herë?",
+          "de": "Darf ich kurz telefonieren?",
+          "pronunciation": "a mund tö te-le-fo-NOJ njö her",
+          "audioId": "kapitel-9-2/telefonoj"
+        },
+        {
+          "id": "k9p2-faleminderit-ndihmen",
+          "sq": "Faleminderit shumë për ndihmën!",
+          "de": "Vielen Dank für Ihre Hilfe!",
+          "pronunciation": "fa-le-min-DE-rit schum pör NDIH-mön",
+          "audioId": "kapitel-9-2/faleminderit-ndihmen"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Gast",
+          "sq": "Më falni, kam një problem! Më ka rënë bateria e telefonit.",
+          "de": "Entschuldigung, ich habe ein Problem! Mein Handy-Akku ist leer.",
+          "kosovo": "Më falni, kam ni problem! M’ka ra bateria.",
+          "audioId": "kapitel-9-2/dialog-1"
+        },
+        {
+          "speaker": "Mitarbeiter",
+          "sq": "Mos u shqetëso! Çfarë karikuesi ju duhet?",
+          "de": "Keine Sorge! Welches Ladekabel brauchen Sie?",
+          "kosovo": "Mos u bëj merak! Çfarë mbushësi ju duhet?",
+          "audioId": "kapitel-9-2/dialog-2"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "USB-C, ju lutem. A mund të telefonoj një herë shpejt?",
+          "de": "USB-C, bitte. Darf ich kurz schnell telefonieren?",
+          "audioId": "kapitel-9-2/dialog-3"
+        },
+        {
+          "speaker": "Mitarbeiter",
+          "sq": "Sigurisht, urdhëroni!",
+          "de": "Natürlich, bitte sehr!",
+          "audioId": "kapitel-9-2/dialog-4"
+        },
+        {
+          "speaker": "Gast",
+          "sq": "Faleminderit shumë për ndihmën!",
+          "de": "Vielen Dank für Ihre Hilfe!",
+          "audioId": "kapitel-9-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Hilfsbereitschaft im Alltag",
+        "body": "Falls du unterwegs einmal verloren gehst, der Akku leer ist oder etwas am Mietwagen klemmt: Scheue dich nicht, in ein Café oder einen kleinen Laden zu gehen und „Më falni, a mund të më ndihmoni?“ zu fragen. Fast überall hilft man sofort – oft sogar mit einem gemeinsamen Anruf."
+      },
+      "exercises": [
+        {
+          "id": "k9p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Nuk punon“?",
+          "options": ["Es ist dringend", "Es funktioniert nicht", "Ich habe es verloren", "Beruhige dich"],
+          "correctIndex": 1,
+          "explanation": "„Nuk punon“ (wörtlich: es arbeitet nicht) bedeutet „Es funktioniert nicht“."
+        },
+        {
+          "id": "k9p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welches Wort hörst du im Kosovo oft für „Handy-Ladegerät“?",
+          "options": ["Mbushës", "Kuleta", "Letërnjoftimi", "Policia"],
+          "correctIndex": 0,
+          "explanation": "„Mbushës“ (von mbush = füllen/laden) ist das kosovarische Wort für Ladegerät (Standard: karikues)."
+        },
+        {
+          "id": "k9p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Vielen Dank für Ihre Hilfe!“",
+          "targetSq": "Faleminderit për ndihmën!",
+          "tokens": ["ndihmën!", "për", "Faleminderit"],
+          "explanation": "„ndihmën“ = die Hilfe."
+        },
+        {
+          "id": "k9p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Es ist dringend!“",
+          "targetSq": "Është urgjente!",
+          "tokens": ["urgjente!", "Është"],
+          "explanation": "Kurz und klar im Notfall: „Është urgjente!“."
+        },
+        {
+          "id": "k9p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „verloren“:",
+          "sentenceBefore": "Kam",
+          "sentenceAfter": "çelësin.",
+          "acceptedAnswers": ["humbur", "humbë"],
+          "explanation": "„Kam humbur ...“ = Ich habe ... verloren."
+        },
+        {
+          "id": "k9p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „kaputt“:",
+          "sentenceBefore": "Lavatriçja është",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["prishur", "prishë"],
+          "explanation": "„prishur“ = kaputt / verdorben."
+        }
+      ]
+    },
+    {
+      "id": "lektion-9-teil-3",
+      "partNumber": 3,
+      "title": "Bank, Post, Amt & Alltag",
+      "subtitle": "Leben vor Ort regeln",
+      "description": "Alles für längere Aufenthalte oder das Leben vor Ort: Konto, Postpaket, Gemeindeamt, Verträge, Stromrechnung und Job.",
+      "vocab": [
+        {
+          "id": "k9p3-banka-llogaria",
+          "sq": "Banka dhe llogaria bankare",
+          "de": "Die Bank und das Bankkonto",
+          "pronunciation": "BAN-ka dhe lo-ga-RI-a",
+          "audioId": "kapitel-9-3/banka-llogaria"
+        },
+        {
+          "id": "k9p3-posta-pakoja",
+          "sq": "Posta dhe pakoja",
+          "de": "Die Post und das Paket",
+          "pronunciation": "POS-ta dhe pa-KO-ja",
+          "audioId": "kapitel-9-3/posta-pakoja"
+        },
+        {
+          "id": "k9p3-komuna",
+          "sq": "Komuna / Bashkia",
+          "de": "Die Gemeinde / Das Rathaus",
+          "pronunciation": "ko-MU-na / basch-KI-a",
+          "note": "Im Kosovo sagt man „Komuna“, in Albanien meist „Bashkia“.",
+          "audioId": "kapitel-9-3/komuna"
+        },
+        {
+          "id": "k9p3-kontrata",
+          "sq": "Kontrata",
+          "de": "Der Vertrag (z. B. Miet- oder Arbeitsvertrag)",
+          "pronunciation": "kon-TRA-ta",
+          "audioId": "kapitel-9-3/kontrata"
+        },
+        {
+          "id": "k9p3-adresa",
+          "sq": "Adresa / Kodi postar",
+          "de": "Die Adresse / Die Postleitzahl",
+          "pronunciation": "a-DRE-sa / KO-di po-STAR",
+          "audioId": "kapitel-9-3/adresa"
+        },
+        {
+          "id": "k9p3-numri-telefonit",
+          "sq": "Numri i telefonit",
+          "de": "Die Telefonnummer",
+          "pronunciation": "NUM-ri i te-le-FO-nit",
+          "audioId": "kapitel-9-3/numri-telefonit"
+        },
+        {
+          "id": "k9p3-puna",
+          "sq": "Puna / Intervista e punës",
+          "de": "Die Arbeit / Das Vorstellungsgespräch",
+          "pronunciation": "PU-na / in-ter-WIS-ta e PU-nös",
+          "audioId": "kapitel-9-3/puna"
+        },
+        {
+          "id": "k9p3-pushimi",
+          "sq": "Pushimi vjetor",
+          "de": "Der Jahresurlaub",
+          "pronunciation": "pu-SCHI-mi wje-TOR",
+          "audioId": "kapitel-9-3/pushimi"
+        },
+        {
+          "id": "k9p3-fatura",
+          "sq": "Fatura e rrymës / e ujit",
+          "de": "Die Stromrechnung / Wasserrechnung",
+          "pronunciation": "fa-TU-ra e RRÜ-mös / e U-jit",
+          "audioId": "kapitel-9-3/fatura"
+        },
+        {
+          "id": "k9p3-nenshkrimi",
+          "sq": "Nënshkrimi / Firma",
+          "de": "Die Unterschrift",
+          "pronunciation": "nön-SCHKRI-mi",
+          "audioId": "kapitel-9-3/nenshkrimi"
+        },
+        {
+          "id": "k9p3-kopja",
+          "sq": "Një kopje e pasaportës",
+          "de": "Eine Kopie des Reisepasses",
+          "pronunciation": "njö KOP-je e pa-sa-POR-tös",
+          "audioId": "kapitel-9-3/kopja"
+        },
+        {
+          "id": "k9p3-formular",
+          "sq": "A mund të më ndihmoni me këtë formular?",
+          "de": "Können Sie mir bei diesem Formular helfen?",
+          "pronunciation": "a mund tö mö ndi-HMO-ni me kö-TÖ for-mu-LAR",
+          "audioId": "kapitel-9-3/formular"
+        },
+        {
+          "id": "k9p3-ne-rregull",
+          "sq": "Gjithçka është në rregull!",
+          "de": "Alles ist in Ordnung!",
+          "pronunciation": "djith-TSCHKA öscht nö RRE-gul",
+          "audioId": "kapitel-9-3/ne-rregull"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Beamtin",
+          "sq": "Mirëdita! A i keni dokumentet me vete?",
+          "de": "Guten Tag! Haben Sie die Dokumente dabei?",
+          "audioId": "kapitel-9-3/dialog-1"
+        },
+        {
+          "speaker": "Bürgerin",
+          "sq": "Po, këtu është pasaporta dhe një kopje e kontratës.",
+          "de": "Ja, hier ist der Reisepass und eine Kopie des Vertrags.",
+          "audioId": "kapitel-9-3/dialog-2"
+        },
+        {
+          "speaker": "Beamtin",
+          "sq": "Shumë mirë. Shkruani adresën dhe numrin e telefonit këtu.",
+          "de": "Sehr gut. Schreiben Sie hier die Adresse und die Telefonnummer auf.",
+          "audioId": "kapitel-9-3/dialog-3"
+        },
+        {
+          "speaker": "Bürgerin",
+          "sq": "A duhet edhe nënshkrimi im këtu poshtë?",
+          "de": "Braucht es hier unten auch meine Unterschrift?",
+          "audioId": "kapitel-9-3/dialog-4"
+        },
+        {
+          "speaker": "Beamtin",
+          "sq": "Po, ju lutem. Tani gjithçka është në rregull!",
+          "de": "Ja, bitte. Jetzt ist alles in Ordnung!",
+          "audioId": "kapitel-9-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Gjithçka në rregull“ – Immer eine Kopie parat",
+        "body": "Auf Ämtern („Komuna“ im Kosovo, „Bashkia“ in Albanien) oder bei der Bank braucht man oft eine gedruckte Kopie des Passes („kopje e pasaportës“). Mit einem freundlichen „A mund të më ndihmoni me këtë formular?“ nimmt man sich jede Hürde."
+      },
+      "exercises": [
+        {
+          "id": "k9p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie heißt das Gemeindeamt / Rathaus im Kosovo?",
+          "options": ["Komuna", "Posta", "Kontrata", "Barnatorja"],
+          "correctIndex": 0,
+          "explanation": "Im Kosovo sagt man „Komuna“, in Albanien „Bashkia“."
+        },
+        {
+          "id": "k9p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Gjithçka është në rregull!“?",
+          "options": [
+            "Das Formular fehlt",
+            "Alles ist in Ordnung!",
+            "Eine Kopie des Passes",
+            "Die Stromrechnung"
+          ],
+          "correctIndex": 1,
+          "explanation": "„në rregull“ bedeutet „in Ordnung / okay“."
+        },
+        {
+          "id": "k9p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Alles ist in Ordnung!“",
+          "targetSq": "Gjithçka është në rregull!",
+          "tokens": ["në", "Gjithçka", "rregull!", "është"],
+          "explanation": "Eine super nützliche Bestätigung im Alltag."
+        },
+        {
+          "id": "k9p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Hier ist meine Telefonnummer.“",
+          "targetSq": "Këtu është numri im",
+          "tokens": ["im", "numri", "Këtu", "është"],
+          "explanation": "„numri im“ = meine Nummer."
+        },
+        {
+          "id": "k9p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Vertrag“:",
+          "sentenceBefore": "Duhet të nënshkruajmë",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["kontratën"],
+          "explanation": "„kontratën“ = den Vertrag."
+        },
+        {
+          "id": "k9p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Adresse“:",
+          "sentenceBefore": "Cila është",
+          "sentenceAfter": "juaj?",
+          "acceptedAnswers": ["adresa"],
+          "explanation": "„adresa juaj“ = Ihre Adresse."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "id": "kapitel-05-zeit",
+  "number": 5,
+  "title": "Zahlen, Zeit & Jahreszeiten",
+  "level": "A1",
+  "description": "Zählen, Uhrzeiten, Wochentage, Jahreszeiten und entspannte Verabredungen für den Alltag.",
+  "parts": [
+    {
+      "id": "lektion-5-zahlen-zeit",
+      "partNumber": 1,
+      "title": "Zahlen, Uhrzeit & Verabreden",
+      "subtitle": "Termine und Alltag",
+      "description": "Zählen von eins bis zehn, Uhrzeiten erfragen und entspannte Verabredungen treffen.",
+      "vocab": [
+        {
+          "id": "l5-nje-pese",
+          "sq": "Një, dy, tre, katër, pesë",
+          "de": "Eins, zwei, drei, vier, fünf",
+          "pronunciation": "njö, dü, tre, KA-tör, pes",
+          "kosovo": "Ni, dy, tre, katër, pesë",
+          "kosovoNote": "Vor Hauptwörtern wird „një“ (eins / ein) im Kosovo fast immer als kurzes „ni“ gesprochen (z. B. „ni kafe“).",
+          "audioId": "lektion-5/nje-pese"
+        },
+        {
+          "id": "l5-gjashte-dhjete",
+          "sq": "Gjashtë, shtatë, tetë, nëntë, dhjetë",
+          "de": "Sechs, sieben, acht, neun, zehn",
+          "pronunciation": "djascht, schtat, tet, nönt, dhjet",
+          "note": "Bei „dhjetë“ (zehn) liegt die Zunge für „dh“ weich zwischen den Zähnen wie beim englischen „the“.",
+          "audioId": "lektion-5/gjashte-dhjete"
+        },
+        {
+          "id": "l5-sot-neser-dje",
+          "sq": "Sot / Nesër / Dje",
+          "de": "Heute / Morgen / Gestern",
+          "pronunciation": "sot / NE-sör / dje",
+          "audioId": "lektion-5/sot-neser-dje"
+        },
+        {
+          "id": "l5-tani",
+          "sq": "Tani",
+          "de": "Jetzt",
+          "pronunciation": "ta-NI",
+          "kosovo": "Tash",
+          "kosovoNote": "Im Kosovo hört man fast ausschließlich „Tash“ (jetzt) statt „Tani“.",
+          "audioId": "lektion-5/tani"
+        },
+        {
+          "id": "l5-me-vone",
+          "sq": "Më vonë",
+          "de": "Später",
+          "pronunciation": "mö won",
+          "kosovo": "Ma vonë",
+          "audioId": "lektion-5/me-vone"
+        },
+        {
+          "id": "l5-sa-eshte-ora",
+          "sq": "Sa është ora?",
+          "de": "Wie spät ist es?",
+          "pronunciation": "sa öscht O-ra",
+          "kosovo": "Sa asht ora?",
+          "kosovoNote": "Statt „është“ (ist) sagt man im Gegischen oft „asht“ oder kurz „osht“.",
+          "audioId": "lektion-5/sa-eshte-ora"
+        },
+        {
+          "id": "l5-ne-oren-shtate",
+          "sq": "Në orën shtatë",
+          "de": "Um sieben Uhr",
+          "pronunciation": "nö O-rön schtat",
+          "kosovo": "N’shtatë / N’orën shtatë",
+          "audioId": "lektion-5/ne-oren-shtate"
+        },
+        {
+          "id": "l5-kur-takohemi",
+          "sq": "Kur takohemi?",
+          "de": "Wann treffen wir uns?",
+          "pronunciation": "kur ta-KO-he-mi",
+          "kosovo": "Kur po shihemi? / Kur po takohemi?",
+          "audioId": "lektion-5/kur-takohemi"
+        },
+        {
+          "id": "l5-ne-fundjave",
+          "sq": "Në fundjavë",
+          "de": "Am Wochenende",
+          "pronunciation": "nö fund-JA-wö",
+          "note": "Zusammengesetzt aus „fund“ (Ende) und „javë“ (Woche).",
+          "audioId": "lektion-5/ne-fundjave"
+        },
+        {
+          "id": "l5-nje-minute",
+          "sq": "Një minutë, të lutem",
+          "de": "Eine Minute, bitte",
+          "pronunciation": "njö mi-NUT tö LU-tem",
+          "kosovo": "Ni minutë, të lutem",
+          "audioId": "lektion-5/nje-minute"
+        },
+        {
+          "id": "l5-jam-gati",
+          "sq": "Jam gati!",
+          "de": "Ich bin fertig / bereit!",
+          "pronunciation": "jam GA-ti",
+          "audioId": "lektion-5/jam-gati"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "sq": "Sa është ora tani?",
+          "de": "Wie spät ist es jetzt?",
+          "kosovo": "Sa asht ora tash?",
+          "audioId": "lektion-5/dialog-1"
+        },
+        {
+          "speaker": "B",
+          "sq": "Është ora pesë. Kur takohemi me prindërit?",
+          "de": "Es ist fünf Uhr. Wann treffen wir uns mit den Eltern?",
+          "kosovo": "Asht ora pesë. Kur po shihemi me prindërit?",
+          "audioId": "lektion-5/dialog-2"
+        },
+        {
+          "speaker": "A",
+          "sq": "Në orën shtatë. A je gati?",
+          "de": "Um sieben Uhr. Bist du fertig?",
+          "audioId": "lektion-5/dialog-3"
+        },
+        {
+          "speaker": "B",
+          "sq": "Një minutë, të lutem! Edhe pesë minuta jam gati.",
+          "de": "Eine Minute, bitte! In fünf Minuten bin ich fertig.",
+          "kosovo": "Ni minutë, të lutem! Edhe pesë minuta jam gati.",
+          "audioId": "lektion-5/dialog-4"
+        },
+        {
+          "speaker": "A",
+          "sq": "Nuk ka problem, kemi kohë!",
+          "de": "Kein Problem, wir haben Zeit!",
+          "kosovo": "S’ka gajle, kemi kohë!",
+          "audioId": "lektion-5/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Tash“ & entspanntes Zeitgefühl",
+        "body": "Im Kosovo ist „Tash“ (jetzt) ein kleines Allzweckwort: „Po vij tash!“ bedeutet oft „Ich komme gleich / mache mich gerade fertig“. Wenn man bei Verabredungen auf die Uhr schaut, rechnet man in lockerer Familienrunde oft ein paar gemütliche Minuten Puffer mit ein."
+      },
+      "exercises": [
+        {
+          "id": "l5-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Welches Wort hörst du im Kosovo fast immer für „jetzt“ (Standard: „tani“)?",
+          "options": ["Nesër", "Tash", "Dje", "Kur"],
+          "correctIndex": 1,
+          "explanation": "„Tash“ ist das typische kosovarische Alltagswort für „jetzt“ (Standard: „tani“)."
+        },
+        {
+          "id": "l5-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie fragst du „Wie spät ist es?“?",
+          "options": ["Kur takohemi?", "Sa kushton?", "Sa është ora?", "Ku je?"],
+          "correctIndex": 2,
+          "explanation": "„Sa është ora?“ fragt nach der Uhrzeit."
+        },
+        {
+          "id": "l5-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wann treffen wir uns?“",
+          "targetSq": "Kur takohemi?",
+          "tokens": ["takohemi?", "Kur"],
+          "explanation": "„Kur“ bedeutet „wann“, „takohemi“ heißt „wir treffen uns“."
+        },
+        {
+          "id": "l5-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich bin bereit!“",
+          "targetSq": "Jam gati!",
+          "tokens": ["gati!", "Jam"],
+          "explanation": "„Jam gati!“ kannst du immer nutzen, wenn du abfahrbereit bist."
+        },
+        {
+          "id": "l5-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze die Zahl „sieben“ auf Albanisch:",
+          "sentenceBefore": "Takohemi në orën",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["shtatë"],
+          "explanation": "„shtatë“ bedeutet sieben (6 = gjashtë, 7 = shtatë, 8 = tetë)."
+        },
+        {
+          "id": "l5-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „morgen“ (der morgige Tag):",
+          "sentenceBefore": "Shihemi",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["nesër"],
+          "explanation": "„nesër“ = morgen, „sot“ = heute, „dje“ = gestern."
+        }
+      ]
+    },
+    {
+      "id": "lektion-5-teil-2",
+      "partNumber": 2,
+      "title": "Wochentage & Tageszeiten",
+      "subtitle": "Wann passiert was?",
+      "description": "Alle sieben Wochentage, Tagesabschnitte und praktische Häufigkeitswörter wie immer, oft und manchmal.",
+      "vocab": [
+        {
+          "id": "k5p2-hene-marte",
+          "sq": "E hënë, e martë, e mërkurë",
+          "de": "Montag, Dienstag, Mittwoch",
+          "pronunciation": "e hön, e mart, e mör-KU-rö",
+          "note": "Albanische Wochentage beginnen immer klein (mit dem Begleiter „e“).",
+          "audioId": "kapitel-5-2/hene-marte"
+        },
+        {
+          "id": "k5p2-enjte-premte",
+          "sq": "E enjte, e premte",
+          "de": "Donnerstag, Freitag",
+          "pronunciation": "e ENJ-te, e PREM-te",
+          "audioId": "kapitel-5-2/enjte-premte"
+        },
+        {
+          "id": "k5p2-shtune-diel",
+          "sq": "E shtunë, e diel",
+          "de": "Samstag, Sonntag",
+          "pronunciation": "e schtun, e djel",
+          "kosovo": "E shtunë, e diell",
+          "audioId": "kapitel-5-2/shtune-diel"
+        },
+        {
+          "id": "k5p2-ne-mengjes",
+          "sq": "Në mëngjes / Në mesditë",
+          "de": "Am Morgen / Am Mittag",
+          "pronunciation": "nö mön-DJES / nö mes-DIT",
+          "audioId": "kapitel-5-2/ne-mengjes"
+        },
+        {
+          "id": "k5p2-pasdite-mbremje",
+          "sq": "Pasdite / Në mbrëmje / Natën",
+          "de": "Am Nachmittag / Am Abend / Nachts",
+          "pronunciation": "pas-DI-te / nö MBRÖM-je / NA-tön",
+          "kosovo": "Masdite / Në mbrëmje",
+          "audioId": "kapitel-5-2/pasdite-mbremje"
+        },
+        {
+          "id": "k5p2-gjithmone",
+          "sq": "Gjithmonë",
+          "de": "Immer",
+          "pronunciation": "djith-MON",
+          "audioId": "kapitel-5-2/gjithmone"
+        },
+        {
+          "id": "k5p2-shpesh",
+          "sq": "Shpesh",
+          "de": "Oft / Häufig",
+          "pronunciation": "schpesch",
+          "audioId": "kapitel-5-2/shpesh"
+        },
+        {
+          "id": "k5p2-ndonjehere",
+          "sq": "Ndonjëherë",
+          "de": "Manchmal",
+          "pronunciation": "ndo-njö-HER",
+          "audioId": "kapitel-5-2/ndonjehere"
+        },
+        {
+          "id": "k5p2-rralle-kurre",
+          "sq": "Rrallë / Kurrë",
+          "de": "Selten / Nie",
+          "pronunciation": "rrall / kurr",
+          "note": "Bei „kurrë“ (nie) braucht das albanische Verb trotzdem „nuk“/„s’“: „Nuk shkoj kurrë“.",
+          "audioId": "kapitel-5-2/rralle-kurre"
+        },
+        {
+          "id": "k5p2-cdo-dite",
+          "sq": "Çdo ditë",
+          "de": "Jeden Tag",
+          "pronunciation": "tschdo dit",
+          "kosovo": "Çdo ditë / Përditë",
+          "audioId": "kapitel-5-2/cdo-dite"
+        },
+        {
+          "id": "k5p2-heret-vone",
+          "sq": "Herët / Vonë",
+          "de": "Früh / Spät",
+          "pronunciation": "HE-röt / won",
+          "audioId": "kapitel-5-2/heret-vone"
+        },
+        {
+          "id": "k5p2-shpejt-ngadale",
+          "sq": "Shpejt / Ngadalë",
+          "de": "Schnell (bald) / Langsam",
+          "pronunciation": "schpejt / nga-DA-lö",
+          "audioId": "kapitel-5-2/shpejt-ngadale"
+        },
+        {
+          "id": "k5p2-pasneser-pardje",
+          "sq": "Pasnesër / Pardje",
+          "de": "Übermorgen / Vorgestern",
+          "pronunciation": "pas-NE-sör / PAR-dje",
+          "kosovo": "Masnesër / Pardje",
+          "audioId": "kapitel-5-2/pasneser-pardje"
+        },
+        {
+          "id": "k5p2-sot-eshte-e-shtune",
+          "sq": "Sot është e shtunë",
+          "de": "Heute ist Samstag",
+          "pronunciation": "sot öscht e schtun",
+          "audioId": "kapitel-5-2/sot-eshte-e-shtune"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Freundin",
+          "sq": "Çfarë dite është sot? E premte?",
+          "de": "Welcher Tag ist heute? Freitag?",
+          "kosovo": "Çfarë dite asht sot? E premte?",
+          "audioId": "kapitel-5-2/dialog-1"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Po, sot është e premte! Nesër është e shtunë.",
+          "de": "Ja, heute ist Freitag! Morgen ist Samstag.",
+          "audioId": "kapitel-5-2/dialog-2"
+        },
+        {
+          "speaker": "Freundin",
+          "sq": "Shumë mirë! Çfarë bëjmë në fundjavë?",
+          "de": "Sehr gut! Was machen wir am Wochenende?",
+          "audioId": "kapitel-5-2/dialog-3"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Të shtunën pasdite shkojmë te prindërit. Të dielën pushojmë.",
+          "de": "Am Samstagnachmittag fahren wir zu den Eltern. Am Sonntag ruhen wir uns aus.",
+          "audioId": "kapitel-5-2/dialog-4"
+        },
+        {
+          "speaker": "Freundin",
+          "sq": "Unë zgjohem herët të shtunën, sepse duhet të blejmë dhurata.",
+          "de": "Ich stehe am Samstag früh auf, weil wir Geschenke kaufen müssen.",
+          "audioId": "kapitel-5-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Doppelte Verneinung mit „kurrë“ (nie)",
+        "body": "Im Deutschen sagt man „Ich mache das nie“. Im Albanischen verstärken sich zwei Verneinungen: „Nuk e bëj kurrë“ (wörtlich: Ich mache es nicht nie). Gewöhne dir also gleich „nuk ... kurrë“ oder „s’... kurrë“ als festes Paar an!"
+      },
+      "exercises": [
+        {
+          "id": "k5p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Welcher Wochentag ist „E diel“?",
+          "options": ["Freitag", "Samstag", "Sonntag", "Montag"],
+          "correctIndex": 2,
+          "explanation": "„E shtunë“ ist Samstag und „E diel“ ist Sonntag."
+        },
+        {
+          "id": "k5p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Ndonjëherë“?",
+          "options": ["Immer", "Manchmal", "Nie", "Jeden Tag"],
+          "correctIndex": 1,
+          "explanation": "„Gjithmonë“ = immer, „ndonjëherë“ = manchmal, „kurrë“ = nie."
+        },
+        {
+          "id": "k5p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Heute ist Samstag.“",
+          "targetSq": "Sot është e shtunë",
+          "tokens": ["shtunë", "Sot", "e", "është"],
+          "explanation": "Bei Wochentagen mit „është“ steht das „e“ vor dem Tag."
+        },
+        {
+          "id": "k5p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich lerne jeden Tag Albanisch.“",
+          "targetSq": "Mësoj shqip çdo ditë",
+          "tokens": ["ditë", "Mësoj", "çdo", "shqip"],
+          "explanation": "„çdo ditë“ bedeutet „jeden Tag“."
+        },
+        {
+          "id": "k5p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Gegenteil von „herët“ (früh):",
+          "sentenceBefore": "Mos eja shumë",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["vonë"],
+          "explanation": "„herët“ = früh, „vonë“ = spät."
+        },
+        {
+          "id": "k5p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „immer“:",
+          "sentenceBefore": "Ti je",
+          "sentenceAfter": "në zemrën time.",
+          "acceptedAnswers": ["gjithmonë"],
+          "explanation": "„gjithmonë“ = immer."
+        }
+      ]
+    },
+    {
+      "id": "lektion-5-teil-3",
+      "partNumber": 3,
+      "title": "Jahreszeiten, Termine & Pünktlichkeit",
+      "subtitle": "Monate & Pläne",
+      "description": "Über Sommerurlaub und Winter sprechen, Zeitangaben bei Verabredungen machen und Halbstunden nennen.",
+      "vocab": [
+        {
+          "id": "k5p3-jahreszeiten",
+          "sq": "Pranvera, vera, vjeshta, dimri",
+          "de": "Frühling, Sommer, Herbst, Winter",
+          "pronunciation": "pran-WE-ra, WE-ra, WJESH-ta, DIM-ri",
+          "audioId": "kapitel-5-3/jahreszeiten"
+        },
+        {
+          "id": "k5p3-muaj-vit",
+          "sq": "Dita, java, muaji, viti",
+          "de": "Der Tag, die Woche, der Monat, das Jahr",
+          "pronunciation": "DI-ta, JA-wa, MU-a-ji, WI-ti",
+          "audioId": "kapitel-5-3/muaj-vit"
+        },
+        {
+          "id": "k5p3-java-e-ardhshme",
+          "sq": "Javën e ardhshme",
+          "de": "Nächste Woche",
+          "pronunciation": "JA-wön e ARDH-schme",
+          "kosovo": "Javën tjetër",
+          "kosovoNote": "„Javën tjetër“ (die nächste/andere Woche) ist im Alltag sehr kurz und beliebt.",
+          "audioId": "kapitel-5-3/java-e-ardhshme"
+        },
+        {
+          "id": "k5p3-muaji-i-kaluar",
+          "sq": "Muajin e kaluar",
+          "de": "Letzten Monat",
+          "pronunciation": "MU-a-jin e ka-LU-ar",
+          "audioId": "kapitel-5-3/muaji-i-kaluar"
+        },
+        {
+          "id": "k5p3-kur-ke-kohe",
+          "sq": "Kur ke kohë?",
+          "de": "Wann hast du Zeit?",
+          "pronunciation": "kur ke ko",
+          "audioId": "kapitel-5-3/kur-ke-kohe"
+        },
+        {
+          "id": "k5p3-jam-i-zene",
+          "sq": "Jam i zënë / e zënë",
+          "de": "Ich bin beschäftigt / habe keine Zeit (m / w)",
+          "pronunciation": "jam i sön / e sön",
+          "kosovo": "Jam i nxënë / e nxënë",
+          "audioId": "kapitel-5-3/jam-i-zene"
+        },
+        {
+          "id": "k5p3-jam-i-lire",
+          "sq": "Jam i lirë / e lirë",
+          "de": "Ich bin frei / habe Zeit (m / w)",
+          "pronunciation": "jam i lir / e lir",
+          "audioId": "kapitel-5-3/jam-i-lire"
+        },
+        {
+          "id": "k5p3-shtate-e-gjysme",
+          "sq": "Ora shtatë e gjysmë",
+          "de": "Halb acht (wörtlich: sieben Uhr und halb)",
+          "pronunciation": "O-ra schtat e DJÜ-smö",
+          "note": "Achtung: Wie im Englischen „7:30“ („shtatë e gjysmë“), nicht wie „halb acht“!",
+          "audioId": "kapitel-5-3/shtate-e-gjysme"
+        },
+        {
+          "id": "k5p3-sapo-mberrita",
+          "sq": "Sapo mbërrita!",
+          "de": "Ich bin gerade angekommen!",
+          "pronunciation": "SA-po mbö-RRI-ta",
+          "kosovo": "Veç sa arrita! / Tash erdha!",
+          "audioId": "kapitel-5-3/sapo-mberrita"
+        },
+        {
+          "id": "k5p3-pas-pak",
+          "sq": "Pas pak / Menjëherë",
+          "de": "Gleich / Sofort",
+          "pronunciation": "pas pak / me-njö-HER",
+          "kosovo": "Mas pak / Tash",
+          "audioId": "kapitel-5-3/pas-pak"
+        },
+        {
+          "id": "k5p3-ne-kohe",
+          "sq": "Në kohë",
+          "de": "Pünktlich / Rechtzeitig",
+          "pronunciation": "nö ko",
+          "audioId": "kapitel-5-3/ne-kohe"
+        },
+        {
+          "id": "k5p3-me-vonese",
+          "sq": "Me vonesë",
+          "de": "Verspätet / Zu spät",
+          "pronunciation": "me wo-NES",
+          "audioId": "kapitel-5-3/me-vonese"
+        },
+        {
+          "id": "k5p3-prej-cdo-here",
+          "sq": "Prej orës tetë deri në dhjetë",
+          "de": "Von acht bis zehn Uhr",
+          "pronunciation": "prej O-rös tet DE-ri nö dhjet",
+          "audioId": "kapitel-5-3/prej-cdo-here"
+        },
+        {
+          "id": "k5p3-veres-shkojme",
+          "sq": "Në verë shkojmë në pushime",
+          "de": "Im Sommer fahren wir in den Urlaub",
+          "pronunciation": "nö wer SCHKOJ-mö nö pu-SCHI-me",
+          "audioId": "kapitel-5-3/veres-shkojme"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "sq": "Kur ke kohë këtë javë?",
+          "de": "Wann hast du diese Woche Zeit?",
+          "audioId": "kapitel-5-3/dialog-1"
+        },
+        {
+          "speaker": "B",
+          "sq": "Sot jam e zënë, por nesër pasdite jam e lirë.",
+          "de": "Heute bin ich beschäftigt, aber morgen Nachmittag bin ich frei.",
+          "kosovo": "Sot jam e nxënë, ama nesër masdite jam e lirë.",
+          "audioId": "kapitel-5-3/dialog-2"
+        },
+        {
+          "speaker": "A",
+          "sq": "A takohemi në orën gjashtë e gjysmë?",
+          "de": "Treffen wir uns um halb sieben (6:30 Uhr)?",
+          "audioId": "kapitel-5-3/dialog-3"
+        },
+        {
+          "speaker": "B",
+          "sq": "Po, patjetër! Do të jem atje në kohë.",
+          "de": "Ja, unbedingt! Ich werde pünktlich dort sein.",
+          "audioId": "kapitel-5-3/dialog-4"
+        },
+        {
+          "speaker": "A",
+          "sq": "Shumë mirë, pastaj planifikojmë pushimet e verës!",
+          "de": "Super, dann planen wir den Sommerurlaub!",
+          "audioId": "kapitel-5-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Achtung bei der Uhrzeit: „shtatë e gjysmë“",
+        "body": "Im Deutschen bedeutet „halb acht“ = 7:30 Uhr. Im Albanischen zählt man immer von der vollen Stunde vorwärts: „ora shtatë e gjysmë“ heißt wörtlich „sieben Uhr und ein halbes“ = 7:30 Uhr! Wer das im Kopf behält, verpasst garantiert keinen Familienbesuch."
+      },
+      "exercises": [
+        {
+          "id": "k5p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie viel Uhr ist „ora shtatë e gjysmë“?",
+          "options": ["6:30 Uhr", "7:30 Uhr", "8:30 Uhr", "7:15 Uhr"],
+          "correctIndex": 1,
+          "explanation": "Im Albanischen heißt „shtatë e gjysmë“ wörtlich „sieben und halb“, also 7:30 Uhr."
+        },
+        {
+          "id": "k5p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welche Jahreszeit ist „Vera“?",
+          "options": ["Frühling", "Sommer", "Herbst", "Winter"],
+          "correctIndex": 1,
+          "explanation": "Pranvera (Frühling), Vera (Sommer), Vjeshta (Herbst), Dimri (Winter)."
+        },
+        {
+          "id": "k5p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wann hast du Zeit?“",
+          "targetSq": "Kur ke kohë?",
+          "tokens": ["kohë?", "Kur", "ke"],
+          "explanation": "„Kur“ = wann, „ke kohë“ = hast du Zeit."
+        },
+        {
+          "id": "k5p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Im Sommer fahren wir in den Urlaub.“",
+          "targetSq": "Në verë shkojmë në pushime",
+          "tokens": ["në", "verë", "pushime", "shkojmë", "Në"],
+          "explanation": "„pushime“ bedeutet Urlaub / Ferien."
+        },
+        {
+          "id": "k5p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Woche“:",
+          "sentenceBefore": "Shihemi",
+          "sentenceAfter": "e ardhshme!",
+          "acceptedAnswers": ["javën"],
+          "explanation": "„javën e ardhshme“ (Alltag auch „javën tjetër“) = nächste Woche."
+        },
+        {
+          "id": "k5p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Winter“:",
+          "sentenceBefore": "Në",
+          "sentenceAfter": "bën ftohtë.",
+          "acceptedAnswers": ["dimër"],
+          "explanation": "„dimër / dimri“ = Winter."
+        }
+      ]
+    }
+  ]
+}

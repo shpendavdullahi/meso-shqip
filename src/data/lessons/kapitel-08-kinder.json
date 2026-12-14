@@ -1,0 +1,623 @@
+{
+  "id": "kapitel-08-kinder",
+  "number": 8,
+  "title": "Kinder & Familie großziehen",
+  "level": "A2",
+  "description": "Liebevoll mit Kindern sprechen: Alltag vom Zähneputzen bis zur Gute-Nacht-Geschichte, Kindergarten, Tiere, Natur und Körperteile.",
+  "parts": [
+    {
+      "id": "lektion-8-teil-1",
+      "partNumber": 1,
+      "title": "Mit kleinen Kindern sprechen",
+      "subtitle": "Alltagssätze mit Herz",
+      "description": "Die wichtigsten Sätze für jeden Tag mit Baby oder Kleinkind – trösten, loben, anziehen, essen und spielen.",
+      "vocab": [
+        {
+          "id": "k8p1-foshnja",
+          "sq": "Foshnja / Bebi",
+          "de": "Das Baby",
+          "pronunciation": "FOSCH-nja / BE-bi",
+          "audioId": "kapitel-8-1/foshnja"
+        },
+        {
+          "id": "k8p1-eja-ketu",
+          "sq": "Eja këtu, zemër!",
+          "de": "Komm her, Schatz!",
+          "pronunciation": "E-ja kö-TU SE-mör",
+          "kosovo": "Hajde këtu, zemër!",
+          "audioId": "kapitel-8-1/eja-ketu"
+        },
+        {
+          "id": "k8p1-kujdes",
+          "sq": "Kujdes!",
+          "de": "Pass auf! / Vorsicht!",
+          "pronunciation": "kuj-DES",
+          "audioId": "kapitel-8-1/kujdes"
+        },
+        {
+          "id": "k8p1-bravo-te-lumte",
+          "sq": "Bravo, të lumtë!",
+          "de": "Bravo, gut gemacht!",
+          "pronunciation": "BRA-wo tö LUMT",
+          "note": "Das klassische, stolze Lob für Kinder (und Erwachsene!).",
+          "audioId": "kapitel-8-1/bravo-te-lumte"
+        },
+        {
+          "id": "k8p1-laj-duart",
+          "sq": "Laj duart!",
+          "de": "Wasch dir die Hände!",
+          "pronunciation": "laj DU-art",
+          "kosovo": "Laji duart!",
+          "audioId": "kapitel-8-1/laj-duart"
+        },
+        {
+          "id": "k8p1-laj-dhembet",
+          "sq": "Laj dhëmbët!",
+          "de": "Putz dir die Zähne!",
+          "pronunciation": "laj DHÖM-böt",
+          "kosovo": "Laji dhëmbët!",
+          "audioId": "kapitel-8-1/laj-dhembet"
+        },
+        {
+          "id": "k8p1-vishu",
+          "sq": "Vishu! / Zhvishu!",
+          "de": "Zieh dich an! / Zieh dich aus!",
+          "pronunciation": "WI-schu / SCHWI-schu",
+          "audioId": "kapitel-8-1/vishu"
+        },
+        {
+          "id": "k8p1-ha-buke",
+          "sq": "Ha bukë! / Pi ujë!",
+          "de": "Iss (etwas)! / Trink Wasser!",
+          "pronunciation": "ha buk / pi uj",
+          "audioId": "kapitel-8-1/ha-buke"
+        },
+        {
+          "id": "k8p1-dhemb",
+          "sq": "A të dhemb diçka?",
+          "de": "Tut dir etwas weh?",
+          "pronunciation": "a tö dhemb ditsch-KA",
+          "kosovo": "A po t’dhemb najgja?",
+          "audioId": "kapitel-8-1/dhemb"
+        },
+        {
+          "id": "k8p1-mos-qaj",
+          "sq": "Mos qaj, këtu është mami/babi!",
+          "de": "Weine nicht, Mama/Papa ist hier!",
+          "pronunciation": "mos tschaj kö-TU öscht MA-mi",
+          "audioId": "kapitel-8-1/mos-qaj"
+        },
+        {
+          "id": "k8p1-koha-per-gjume",
+          "sq": "Është koha për gjumë",
+          "de": "Es ist Schlafenszeit",
+          "pronunciation": "öscht KO-ha pör djum",
+          "kosovo": "Asht koha me fjetë",
+          "audioId": "kapitel-8-1/koha-per-gjume"
+        },
+        {
+          "id": "k8p1-perralla",
+          "sq": "Të lexojmë një përrallë!",
+          "de": "Lesen wir ein Märchen / eine Geschichte!",
+          "pronunciation": "tö le-DSOJM njö pö-RRALL",
+          "audioId": "kapitel-8-1/perralla"
+        },
+        {
+          "id": "k8p1-lodra",
+          "sq": "Lodrat",
+          "de": "Die Spielsachen / Das Spielzeug",
+          "pronunciation": "LO-drat",
+          "audioId": "kapitel-8-1/lodra"
+        },
+        {
+          "id": "k8p1-a-luajme",
+          "sq": "A do të luajmë bashkë?",
+          "de": "Wollen wir zusammen spielen?",
+          "pronunciation": "a do tö LU-ajm baschk",
+          "kosovo": "A po luajmë bashkë?",
+          "audioId": "kapitel-8-1/a-luajme"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Mama",
+          "sq": "Eja këtu, zemër! Laj duart para se të hash bukë.",
+          "de": "Komm her, Schatz! Wasch dir die Hände vor dem Essen.",
+          "kosovo": "Hajde këtu, zemër! Laji duart para se me hëngër bukë.",
+          "audioId": "kapitel-8-1/dialog-1"
+        },
+        {
+          "speaker": "Kind",
+          "sq": "Ja, i lava! Tani a mund të luajmë?",
+          "de": "Hier, ich habe sie gewaschen! Können wir jetzt spielen?",
+          "kosovo": "Qe, i lava! Tash a mujmë me lujtë?",
+          "audioId": "kapitel-8-1/dialog-2"
+        },
+        {
+          "speaker": "Mama",
+          "sq": "Bravo, të lumtë! Luajmë pak me lodrat, pastaj lajmë dhëmbët.",
+          "de": "Bravo, gut gemacht! Wir spielen kurz mit den Spielsachen, danach putzen wir Zähne.",
+          "audioId": "kapitel-8-1/dialog-3"
+        },
+        {
+          "speaker": "Kind",
+          "sq": "A ma lexon një përrallë në shtrat?",
+          "de": "Liest du mir im Bett eine Geschichte vor?",
+          "audioId": "kapitel-8-1/dialog-4"
+        },
+        {
+          "speaker": "Mama",
+          "sq": "Patjetër! Është koha për gjumë, shpirt.",
+          "de": "Auf jeden Fall! Es ist Schlafenszeit, mein Herz.",
+          "audioId": "kapitel-8-1/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Zweisprachig aufwachsen von Tag 1",
+        "body": "Kinder lernen spielerisch, wenn feste Alltagsrituale auf Albanisch begleitet werden: Hände waschen („Laji duart!“), Vorsicht („Kujdes!“), Loben („Bravo, të lumtë!“) und Vorlesen („përrallë“). Schon kurze Sätze reichen, damit sich die Sprache für das Kind ganz natürlich und warm anfühlt."
+      },
+      "exercises": [
+        {
+          "id": "k8p1-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie lobst du ein Kind begeistert auf Albanisch?",
+          "options": ["Mos qaj!", "Bravo, të lumtë!", "Kujdes!", "Vishu!"],
+          "correctIndex": 1,
+          "explanation": "„Bravo, të lumtë!“ heißt „Bravo, toll gemacht!“."
+        },
+        {
+          "id": "k8p1-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Laj dhëmbët!“?",
+          "options": [
+            "Wasch dir die Hände!",
+            "Zieh dich an!",
+            "Putz dir die Zähne!",
+            "Weine nicht!"
+          ],
+          "correctIndex": 2,
+          "explanation": "„dhëmbët“ sind die Zähne; „duart“ sind die Hände."
+        },
+        {
+          "id": "k8p1-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wollen wir zusammen spielen?“",
+          "targetSq": "A do të luajmë bashkë?",
+          "tokens": ["bashkë?", "A", "luajmë", "të", "do"],
+          "explanation": "„luajmë“ kommt von „luaj“ (spielen)."
+        },
+        {
+          "id": "k8p1-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Es ist Schlafenszeit.“",
+          "targetSq": "Është koha për gjumë",
+          "tokens": ["gjumë", "koha", "Është", "për"],
+          "explanation": "„koha për ...“ = Zeit für ..."
+        },
+        {
+          "id": "k8p1-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Warnwort für „Vorsicht / Pass auf!“:",
+          "sentenceBefore": "",
+          "sentenceAfter": ", është e nxehtë!",
+          "acceptedAnswers": ["Kujdes"],
+          "explanation": "„Kujdes!“ ruft man, wenn man jemanden warnen möchte."
+        },
+        {
+          "id": "k8p1-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Märchen / Geschichte“:",
+          "sentenceBefore": "Lexojmë një",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["përrallë"],
+          "explanation": "„përrallë“ = Märchen / Geschichte."
+        }
+      ]
+    },
+    {
+      "id": "lektion-8-teil-2",
+      "partNumber": 2,
+      "title": "Kita, Schule, Natur & Tiere",
+      "subtitle": "Draußen & im Kindergarten",
+      "description": "Wichtige Wörter für Kindergarten, Schule, Spielplatz, Tiere und das Wetter draußen.",
+      "vocab": [
+        {
+          "id": "k8p2-kopshti-shkolla",
+          "sq": "Kopshti / Çerdhja / Shkolla",
+          "de": "Der Kindergarten / Die Kita / Die Schule",
+          "pronunciation": "KOPSCH-ti / TSCHERDH-ja / SCHKO-la",
+          "audioId": "kapitel-8-2/kopshti-shkolla"
+        },
+        {
+          "id": "k8p2-mesuesi",
+          "sq": "Mësuesi / Mësuesja / Edukatorja",
+          "de": "Der Lehrer / Die Lehrerin / Die Erzieherin",
+          "pronunciation": "mö-SU-e-si / mö-SU-e-sja",
+          "audioId": "kapitel-8-2/mesuesi"
+        },
+        {
+          "id": "k8p2-libri-lapsi",
+          "sq": "Libri, fletorja dhe lapsi",
+          "de": "Das Buch, das Heft und der Bleistift",
+          "pronunciation": "LI-bri, fle-TO-rja dhe LAP-si",
+          "audioId": "kapitel-8-2/libri-lapsi"
+        },
+        {
+          "id": "k8p2-detyrat",
+          "sq": "Detyrat e shtëpisë",
+          "de": "Die Hausaufgaben",
+          "pronunciation": "de-TÜ-rat e schtö-PIS",
+          "audioId": "kapitel-8-2/detyrat"
+        },
+        {
+          "id": "k8p2-parku",
+          "sq": "Parku / Këndi i lojërave",
+          "de": "Der Park / Der Spielplatz",
+          "pronunciation": "PAR-ku / KÖN-di i LO-jö-ra-we",
+          "audioId": "kapitel-8-2/parku"
+        },
+        {
+          "id": "k8p2-qeni-macja",
+          "sq": "Qeni dhe macja",
+          "de": "Der Hund und die Katze",
+          "pronunciation": "TSCHE-ni dhe MA-tsja",
+          "audioId": "kapitel-8-2/qeni-macja"
+        },
+        {
+          "id": "k8p2-zogu-kali",
+          "sq": "Zogu, kali, lopa, flutura",
+          "de": "Der Vogel, das Pferd, die Kuh, der Schmetterling",
+          "pronunciation": "SO-gu, KA-li, LO-pa, FLU-tu-ra",
+          "audioId": "kapitel-8-2/zogu-kali"
+        },
+        {
+          "id": "k8p2-dielli-hena",
+          "sq": "Dielli, hëna dhe yjet",
+          "de": "Die Sonne, der Mond und die Sterne",
+          "pronunciation": "DJE-li, HÖ-na dhe Ü-jet",
+          "audioId": "kapitel-8-2/dielli-hena"
+        },
+        {
+          "id": "k8p2-pema-lulja",
+          "sq": "Pema, lulja dhe mali",
+          "de": "Der Baum, die Blume und der Berg",
+          "pronunciation": "PE-ma, LU-lja dhe MA-li",
+          "kosovo": "Druri / Pema, lulja dhe bjeshka (mali)",
+          "kosovoNote": "Hohe Berge und Almen im Kosovo nennt man liebevoll „bjeshkë / bjeshkët“.",
+          "audioId": "kapitel-8-2/pema-lulja"
+        },
+        {
+          "id": "k8p2-deti-lumi",
+          "sq": "Deti, lumi dhe liqeni",
+          "de": "Das Meer, der Fluss und der See",
+          "pronunciation": "DE-ti, LU-mi dhe li-TSCHE-ni",
+          "audioId": "kapitel-8-2/deti-lumi"
+        },
+        {
+          "id": "k8p2-shiu-bora",
+          "sq": "Shiu, bora dhe era",
+          "de": "Der Regen, der Schnee und der Wind",
+          "pronunciation": "SCHI-u, BO-ra dhe E-ra",
+          "note": "„Po bie shi“ = Es regnet; „Po bie borë“ = Es schneit.",
+          "audioId": "kapitel-8-2/shiu-bora"
+        },
+        {
+          "id": "k8p2-muzika-kenga",
+          "sq": "Muzika dhe kënga",
+          "de": "Die Musik und das Lied",
+          "pronunciation": "mu-SI-ka dhe KÖN-ga",
+          "audioId": "kapitel-8-2/muzika-kenga"
+        },
+        {
+          "id": "k8p2-topi",
+          "sq": "Topi / Biçikleta",
+          "de": "Der Ball / Das Fahrrad",
+          "pronunciation": "TO-pi / bi-tschi-KLE-ta",
+          "audioId": "kapitel-8-2/topi"
+        },
+        {
+          "id": "k8p2-vizatojme",
+          "sq": "Po vizatojmë!",
+          "de": "Wir malen / zeichnen!",
+          "pronunciation": "po wi-sa-TOJM",
+          "audioId": "kapitel-8-2/vizatojme"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Papa",
+          "sq": "Si kalove në kopsht sot?",
+          "de": "Wie war es heute im Kindergarten?",
+          "kosovo": "Qysh kalove n’kopsht sot?",
+          "audioId": "kapitel-8-2/dialog-1"
+        },
+        {
+          "speaker": "Kind",
+          "sq": "Shumë mirë! Kënduam një këngë dhe vizatuam një qen.",
+          "de": "Sehr gut! Wir haben ein Lied gesungen und einen Hund gemalt.",
+          "audioId": "kapitel-8-2/dialog-2"
+        },
+        {
+          "speaker": "Papa",
+          "sq": "Sa bukur! Tani ka diell jashtë. A dalim në park?",
+          "de": "Wie schön! Jetzt scheint draußen die Sonne. Gehen wir in den Park?",
+          "audioId": "kapitel-8-2/dialog-3"
+        },
+        {
+          "speaker": "Kind",
+          "sq": "Po! Dua të marr topin dhe biçikletën.",
+          "de": "Ja! Ich möchte den Ball und das Fahrrad mitnehmen.",
+          "kosovo": "Po! Du me marr topin edhe biçikletën.",
+          "audioId": "kapitel-8-2/dialog-4"
+        },
+        {
+          "speaker": "Papa",
+          "sq": "Hajde, shkojmë!",
+          "de": "Komm, gehen wir!",
+          "audioId": "kapitel-8-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Po bie shi“ – Wenn es fällt",
+        "body": "Für Regen und Schnee nutzt das Albanische das Verb „bie“ (fallen): „Po bie shi“ (wörtlich: Es fällt Regen) und „Po bie borë“ (Es fällt Schnee). Im Winter im Kosovo fragen Kinder begeistert: „A po bie borë?“"
+      },
+      "exercises": [
+        {
+          "id": "k8p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Po bie shi“?",
+          "options": ["Die Sonne scheint", "Es regnet", "Es schneit", "Der Wind weht"],
+          "correctIndex": 1,
+          "explanation": "„shiu“ = der Regen, „bora“ = der Schnee."
+        },
+        {
+          "id": "k8p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welches Tier ist „Macja“?",
+          "options": ["Der Hund", "Der Vogel", "Die Katze", "Das Pferd"],
+          "correctIndex": 2,
+          "explanation": "„Qeni“ = der Hund, „macja“ = die Katze."
+        },
+        {
+          "id": "k8p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Gehen wir in den Park?“",
+          "targetSq": "A dalim në park?",
+          "tokens": ["park?", "në", "A", "dalim"],
+          "explanation": "„A dalim ...?“ = Gehen wir hinaus ...?"
+        },
+        {
+          "id": "k8p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Die Sonne, der Mond und die Sterne“",
+          "targetSq": "Dielli, hëna dhe yjet",
+          "tokens": ["dhe", "Dielli,", "yjet", "hëna"],
+          "explanation": "„Yjet“ (Einzahl: „ylli“) = die Sterne."
+        },
+        {
+          "id": "k8p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Meer“:",
+          "sentenceBefore": "Në verë shkojmë te",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["deti"],
+          "explanation": "„deti“ = das Meer, „liqeni“ = der See."
+        },
+        {
+          "id": "k8p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Kindergarten“:",
+          "sentenceBefore": "Djali shkon në",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["kopsht"],
+          "explanation": "„kopsht“ (bestimmt: „kopshti“) bedeutet sowohl Garten als auch Kindergarten."
+        }
+      ]
+    },
+    {
+      "id": "lektion-8-teil-3",
+      "partNumber": 3,
+      "title": "Körper, Kleidung & Erziehung",
+      "subtitle": "Sorgsam begleiten",
+      "description": "Körperteile, Kinderkleidung, Ermutigung beim Lernen und liebevolle Werte für das Aufwachsen.",
+      "vocab": [
+        {
+          "id": "k8p3-koka-syte",
+          "sq": "Koka, sytë dhe veshët",
+          "de": "Der Kopf, die Augen und die Ohren",
+          "pronunciation": "KO-ka, süt dhe WE-schöt",
+          "audioId": "kapitel-8-3/koka-syte"
+        },
+        {
+          "id": "k8p3-hunda-goja",
+          "sq": "Hunda dhe goja",
+          "de": "Die Nase und der Mund",
+          "pronunciation": "HUN-da dhe GO-ja",
+          "audioId": "kapitel-8-3/hunda-goja"
+        },
+        {
+          "id": "k8p3-dora-kemba",
+          "sq": "Dora, këmba dhe barku",
+          "de": "Die Hand, das Bein/Fuß und der Bauch",
+          "pronunciation": "DO-ra, KÖM-ba dhe BAR-ku",
+          "kosovo": "Dora, kama dhe barku",
+          "audioId": "kapitel-8-3/dora-kemba"
+        },
+        {
+          "id": "k8p3-shpina",
+          "sq": "Shpina / Qafa",
+          "de": "Der Rücken / Der Hals",
+          "pronunciation": "SCHPI-na / TSCHA-fa",
+          "audioId": "kapitel-8-3/shpina"
+        },
+        {
+          "id": "k8p3-bluze-pantallona",
+          "sq": "Bluza dhe pantallonat",
+          "de": "Das Oberteil/T-Shirt und die Hose",
+          "pronunciation": "BLU-sa dhe pan-ta-LO-nat",
+          "kosovo": "Maica edhe pantollat",
+          "kosovoNote": "Für T-Shirt hört man im Kosovo meistens „maica“.",
+          "audioId": "kapitel-8-3/bluze-pantallona"
+        },
+        {
+          "id": "k8p3-corape-kapela",
+          "sq": "Çorapet dhe kapela",
+          "de": "Die Socken und die Mütze",
+          "pronunciation": "tscho-RA-pet dhe ka-PE-la",
+          "audioId": "kapitel-8-3/corape-kapela"
+        },
+        {
+          "id": "k8p3-perqafim",
+          "sq": "Një përqafim të madh!",
+          "de": "Eine große Umarmung!",
+          "pronunciation": "njö pör-tscha-FIM tö madh",
+          "audioId": "kapitel-8-3/perqafim"
+        },
+        {
+          "id": "k8p3-mesoj-dicka",
+          "sq": "Po mësojmë diçka të re",
+          "de": "Wir lernen etwas Neues",
+          "pronunciation": "po mö-SOJM ditsch-KA tö re",
+          "audioId": "kapitel-8-3/mesoj-dicka"
+        },
+        {
+          "id": "k8p3-te-ndihmoj-une",
+          "sq": "Të ndihmoj unë!",
+          "de": "Ich helfe dir!",
+          "pronunciation": "tö ndi-HMOJ un",
+          "audioId": "kapitel-8-3/te-ndihmoj-une"
+        },
+        {
+          "id": "k8p3-provoje-perseri",
+          "sq": "Provoje edhe një herë!",
+          "de": "Probier es noch einmal!",
+          "pronunciation": "pro-WO-je E-dhe njö her",
+          "audioId": "kapitel-8-3/provoje-perseri"
+        },
+        {
+          "id": "k8p3-i-sjellshem",
+          "sq": "Ji i sjellshëm / e sjellshme!",
+          "de": "Sei höflich / lieb!",
+          "pronunciation": "ji i SJEL-schöm / e SJEL-schme",
+          "audioId": "kapitel-8-3/i-sjellshem"
+        },
+        {
+          "id": "k8p3-kujdesu-per-veten",
+          "sq": "Kujdesu për veten!",
+          "de": "Pass auf dich auf!",
+          "pronunciation": "kuj-DE-su pör WE-ten",
+          "audioId": "kapitel-8-3/kujdesu-per-veten"
+        },
+        {
+          "id": "k8p3-ndaje",
+          "sq": "Ndaje me motrën / vëllain!",
+          "de": "Teile es mit deiner Schwester / deinem Bruder!",
+          "pronunciation": "NDA-je me MO-trön",
+          "audioId": "kapitel-8-3/ndaje"
+        },
+        {
+          "id": "k8p3-te-duam-shume",
+          "sq": "Të duam shumë!",
+          "de": "Wir lieben dich sehr!",
+          "pronunciation": "tö DU-am schum",
+          "kosovo": "T’dojmë shumë!",
+          "audioId": "kapitel-8-3/te-duam-shume"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Papa",
+          "sq": "Vishu shpejt, se bën ftohtë! Mos harro kapelën dhe çorapet.",
+          "de": "Zieh dich schnell an, es ist kalt! Vergiss die Mütze und Socken nicht.",
+          "audioId": "kapitel-8-3/dialog-1"
+        },
+        {
+          "speaker": "Kind",
+          "sq": "Nuk mund t’i vesh këpucët vetë.",
+          "de": "Ich kann die Schuhe nicht allein anziehen.",
+          "kosovo": "S’po muj me i veshë këpucët vetë.",
+          "audioId": "kapitel-8-3/dialog-2"
+        },
+        {
+          "speaker": "Papa",
+          "sq": "Provoje edhe një herë – nëse nuk mundesh, të ndihmoj unë!",
+          "de": "Probier es noch einmal – wenn es nicht klappt, helfe ich dir!",
+          "audioId": "kapitel-8-3/dialog-3"
+        },
+        {
+          "speaker": "Kind",
+          "sq": "Ja, ia dola!",
+          "de": "Hier, ich habe es geschafft!",
+          "audioId": "kapitel-8-3/dialog-4"
+        },
+        {
+          "speaker": "Papa",
+          "sq": "Të lumtë! Eja për një përqafim të madh!",
+          "de": "Toll gemacht! Komm her für eine große Umarmung!",
+          "audioId": "kapitel-8-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Të këqija“? Nein – Kosenamen mit „Sytë e mi“",
+        "body": "Eltern und Großeltern zeigen ihre Zuneigung im Albanischen oft über Körper-Metaphern: „Sytë e mi!“ (meine Augen!) oder „Zemra ime!“ (mein Herz!) oder „Drita e syve!“ (das Licht meiner Augen!) sind wunderschöne Kosenamen für Kinder."
+      },
+      "exercises": [
+        {
+          "id": "k8p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Provoje edhe një herë!“?",
+          "options": [
+            "Pass auf dich auf!",
+            "Probier es noch einmal!",
+            "Ich helfe dir!",
+            "Zieh die Socken an!"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Provoje“ = probiere es, „edhe një herë“ = noch einmal."
+        },
+        {
+          "id": "k8p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welcher Körperteil ist „Hunda“?",
+          "options": ["Der Mund", "Die Nase", "Das Ohr", "Der Rücken"],
+          "correctIndex": 1,
+          "explanation": "Hunda = Nase, Goja = Mund, Veshët = Ohren, Sytë = Augen."
+        },
+        {
+          "id": "k8p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Wir lieben dich sehr!“",
+          "targetSq": "Të duam shumë!",
+          "tokens": ["shumë!", "Të", "duam"],
+          "explanation": "„duam“ = wir lieben / wollen."
+        },
+        {
+          "id": "k8p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Pass auf dich auf!“",
+          "targetSq": "Kujdesu për veten!",
+          "tokens": ["veten!", "për", "Kujdesu"],
+          "explanation": "„Kujdesu për veten!“ sagt man herzlich beim Abschied."
+        },
+        {
+          "id": "k8p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Kopf“:",
+          "sentenceBefore": "Më dhemb",
+          "sentenceAfter": ".",
+          "acceptedAnswers": ["koka"],
+          "explanation": "„koka“ = der Kopf."
+        },
+        {
+          "id": "k8p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „Socken“:",
+          "sentenceBefore": "Vish",
+          "sentenceAfter": ", është ftohtë.",
+          "acceptedAnswers": ["çorapet"],
+          "explanation": "„çorapet“ = die Socken."
+        }
+      ]
+    }
+  ]
+}

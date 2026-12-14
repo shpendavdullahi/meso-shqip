@@ -1,0 +1,630 @@
+{
+  "id": "kapitel-10-verben-zeiten",
+  "number": 10,
+  "title": "Verben, Vergangenheit & Zukunft",
+  "level": "A2",
+  "description": "Die wichtigsten Alltagsverben im Überblick, lebendig von gestern erzählen und Zukunftspläne mit „do të“ und Kosovo-„kam me“ schmieden.",
+  "parts": [
+    {
+      "id": "lektion-10-teil-1",
+      "partNumber": 1,
+      "title": "Die 15 wichtigsten Alltagsverben",
+      "subtitle": "Der Motor für eigene Sätze",
+      "description": "Im Albanischen gibt es keinen Infinitiv – Wörterbücher nennen die „Ich-Form“ im Präsens. Mit diesen 15 Verben baust du fast jeden Satz!",
+      "vocab": [
+        {
+          "id": "k10p1-bej",
+          "sq": "Bëj (ti bën, ai/ajo bën)",
+          "de": "Machen / Tun (ich mache)",
+          "pronunciation": "böj",
+          "kosovo": "Boj / Bëj (me bo)",
+          "audioId": "kapitel-10-1/bej"
+        },
+        {
+          "id": "k10p1-shkoj-vij",
+          "sq": "Shkoj / Vij",
+          "de": "Ich gehe / Ich komme",
+          "pronunciation": "schkoj / wij",
+          "audioId": "kapitel-10-1/shkoj-vij"
+        },
+        {
+          "id": "k10p1-ha-pi",
+          "sq": "Ha / Pi",
+          "de": "Ich esse / Ich trinke",
+          "pronunciation": "ha / pi",
+          "audioId": "kapitel-10-1/ha-pi"
+        },
+        {
+          "id": "k10p1-fle",
+          "sq": "Fle (ti fle, ai/ajo fle)",
+          "de": "Ich schlafe",
+          "pronunciation": "fle",
+          "audioId": "kapitel-10-1/fle"
+        },
+        {
+          "id": "k10p1-flas-degjoj",
+          "sq": "Flas / Dëgjoj",
+          "de": "Ich spreche / Ich höre (höre zu)",
+          "pronunciation": "flas / dö-DJOJ",
+          "audioId": "kapitel-10-1/flas-degjoj"
+        },
+        {
+          "id": "k10p1-shoh-shikoj",
+          "sq": "Shoh / Shikoj",
+          "de": "Ich sehe / Ich schaue",
+          "pronunciation": "schoh / schi-KOJ",
+          "kosovo": "Shoh / Kqyri",
+          "audioId": "kapitel-10-1/shoh-shikoj"
+        },
+        {
+          "id": "k10p1-lexoj-shkruaj",
+          "sq": "Lexoj / Shkruaj",
+          "de": "Ich lese / Ich schreibe",
+          "pronunciation": "le-DSOJ / schkru-AJ",
+          "audioId": "kapitel-10-1/lexoj-shkruaj"
+        },
+        {
+          "id": "k10p1-punoj-mesoj",
+          "sq": "Punoj / Mësoj",
+          "de": "Ich arbeite / Ich lerne",
+          "pronunciation": "pu-NOJ / mö-SOJ",
+          "audioId": "kapitel-10-1/punoj-mesoj"
+        },
+        {
+          "id": "k10p1-blej-paguaj",
+          "sq": "Blej / Paguaj",
+          "de": "Ich kaufe / Ich bezahle",
+          "pronunciation": "blej / pa-GU-aj",
+          "audioId": "kapitel-10-1/blej-paguaj"
+        },
+        {
+          "id": "k10p1-jap-marr",
+          "sq": "Jap / Marr",
+          "de": "Ich gebe / Ich nehme",
+          "pronunciation": "jap / marr",
+          "audioId": "kapitel-10-1/jap-marr"
+        },
+        {
+          "id": "k10p1-gjej-humbas",
+          "sq": "Gjej / Humbas",
+          "de": "Ich finde / Ich verliere",
+          "pronunciation": "djei / hum-BAS",
+          "audioId": "kapitel-10-1/gjej-humbas"
+        },
+        {
+          "id": "k10p1-di-kuptoj",
+          "sq": "Di / Kuptoj",
+          "de": "Ich weiß (kann) / Ich verstehe",
+          "pronunciation": "di / kup-TOJ",
+          "audioId": "kapitel-10-1/di-kuptoj"
+        },
+        {
+          "id": "k10p1-mendoj-besoj",
+          "sq": "Mendoj / Besoj",
+          "de": "Ich denke / Ich glaube",
+          "pronunciation": "men-DOJ / be-SOJ",
+          "audioId": "kapitel-10-1/mendoj-besoj"
+        },
+        {
+          "id": "k10p1-pres-filloj",
+          "sq": "Pres / Filloj",
+          "de": "Ich warte / Ich fange an",
+          "pronunciation": "pres / fi-LOJ",
+          "audioId": "kapitel-10-1/pres-filloj"
+        },
+        {
+          "id": "k10p1-dua-mundem",
+          "sq": "Dua / Mund (mundem)",
+          "de": "Ich will (liebe) / Ich kann",
+          "pronunciation": "DU-a / mund",
+          "kosovo": "Du / Muj",
+          "audioId": "kapitel-10-1/dua-mundem"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Freund",
+          "sq": "Çfarë po lexon dhe shkruan kaq shpejt?",
+          "de": "Was liest und schreibst du da so schnell?",
+          "kosovo": "Çka je tu lexu edhe tu shkru kaq shpejt?",
+          "audioId": "kapitel-10-1/dialog-1"
+        },
+        {
+          "speaker": "Lernerin",
+          "sq": "Po mësoj foljet e reja në shqip! Tani di më shumë fjalë.",
+          "de": "Ich lerne die neuen Verben auf Albanisch! Jetzt kenne ich mehr Wörter.",
+          "audioId": "kapitel-10-1/dialog-2"
+        },
+        {
+          "speaker": "Freund",
+          "sq": "Shumë mirë! Po kupton gati gjithçka që flasim.",
+          "de": "Sehr gut! Du verstehst fast alles, was wir sprechen.",
+          "audioId": "kapitel-10-1/dialog-3"
+        },
+        {
+          "speaker": "Lernerin",
+          "sq": "Po, dëgjoj me kujdes dhe mendoj në shqip!",
+          "de": "Ja, ich höre aufmerksam zu und denke auf Albanisch!",
+          "audioId": "kapitel-10-1/dialog-4"
+        },
+        {
+          "speaker": "Freund",
+          "sq": "Mezi pres të flasim edhe më gjatë!",
+          "de": "Ich kann es kaum erwarten, dass wir noch länger reden!",
+          "audioId": "kapitel-10-1/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "Wörterbuch-Tipp: Verben enden oft auf „-j“",
+        "body": "Im Deutschen enden Verben im Wörterbuch auf „-en“ (machen, lernen). Im Albanischen gibt es keinen Infinitiv – im Wörterbuch steht immer die „Ich-Form“, die meistens auf „-j“ endet: mësoj (ich lerne), punoj (ich arbeite), lexoj (ich lese), blej (ich kaufe). Daran erkennst du albanische Verben sofort!"
+      },
+      "exercises": [
+        {
+          "id": "k10p1-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet das Verbpaar „Jap / Marr“?",
+          "options": [
+            "Ich esse / Ich trinke",
+            "Ich gebe / Ich nehme",
+            "Ich lese / Ich schreibe",
+            "Ich finde / Ich verliere"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Jap“ = ich gebe, „Marr“ = ich nehme."
+        },
+        {
+          "id": "k10p1-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Welches Verb bedeutet „Ich warte“?",
+          "options": ["Pres", "Filloj", "Fle", "Shoh"],
+          "correctIndex": 0,
+          "explanation": "„Pres“ = ich warte (z. B. „Të pres“ = Ich warte auf dich)."
+        },
+        {
+          "id": "k10p1-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich lese ein Buch und trinke Kaffee.“",
+          "targetSq": "Lexoj një libër dhe pi kafe",
+          "tokens": ["kafe", "një", "Lexoj", "libër", "pi", "dhe"],
+          "explanation": "„Lexoj“ = ich lese, „pi“ = ich trinke."
+        },
+        {
+          "id": "k10p1-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich arbeite und lerne jeden Tag.“",
+          "targetSq": "Punoj dhe mësoj çdo ditë",
+          "tokens": ["mësoj", "Punoj", "ditë", "çdo", "dhe"],
+          "explanation": "Beide Verben enden in der 1. Person auf „-oj“."
+        },
+        {
+          "id": "k10p1-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Verb für „Ich verstehe“:",
+          "sentenceBefore": "Tani",
+          "sentenceAfter": "shumë mirë!",
+          "acceptedAnswers": ["kuptoj"],
+          "explanation": "„kuptoj“ = ich verstehe."
+        },
+        {
+          "id": "k10p1-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Verb für „Ich kaufe“:",
+          "sentenceBefore": "Unë",
+          "sentenceAfter": "fruta në treg.",
+          "acceptedAnswers": ["blej"],
+          "explanation": "„blej“ = ich kaufe."
+        }
+      ]
+    },
+    {
+      "id": "lektion-10-teil-2",
+      "partNumber": 2,
+      "title": "Über gestern erzählen (Vergangenheit)",
+      "subtitle": "Was wir erlebt haben",
+      "description": "Von schönen Besuchen, Ausflügen, dem Essen gestern und der Familie berichten – mit den häufigsten Vergangenheitsformen.",
+      "vocab": [
+        {
+          "id": "k10p2-isha",
+          "sq": "Isha / Ishim",
+          "de": "Ich war / Wir waren",
+          "pronunciation": "I-scha / I-schim",
+          "audioId": "kapitel-10-2/isha"
+        },
+        {
+          "id": "k10p2-kisha",
+          "sq": "Kisha / Kishim",
+          "de": "Ich hatte / Wir hatten",
+          "pronunciation": "KI-scha / KI-schim",
+          "audioId": "kapitel-10-2/kisha"
+        },
+        {
+          "id": "k10p2-shkova",
+          "sq": "Shkova / Shkuam",
+          "de": "Ich ging (fuhr) / Wir gingen (fuhren)",
+          "pronunciation": "SCHKO-wa / SCHKU-am",
+          "audioId": "kapitel-10-2/shkova"
+        },
+        {
+          "id": "k10p2-erdha",
+          "sq": "Erdha / Erdhëm",
+          "de": "Ich kam / Wir kamen",
+          "pronunciation": "ER-dha / ER-dhöm",
+          "audioId": "kapitel-10-2/erdha"
+        },
+        {
+          "id": "k10p2-pashe",
+          "sq": "Pashë / Pamë",
+          "de": "Ich sah / Wir sahen",
+          "pronunciation": "pasch / pam",
+          "audioId": "kapitel-10-2/pashe"
+        },
+        {
+          "id": "k10p2-fola",
+          "sq": "Fola me nënën",
+          "de": "Ich habe mit Mama gesprochen",
+          "pronunciation": "FO-la me NÖ-nön",
+          "kosovo": "Fola me nanën",
+          "audioId": "kapitel-10-2/fola"
+        },
+        {
+          "id": "k10p2-hengra-piva",
+          "sq": "Hëngra / Piva",
+          "de": "Ich habe gegessen / Ich habe getrunken",
+          "pronunciation": "HÖN-gra / PI-wa",
+          "kosovo": "Hëngra / Piva",
+          "audioId": "kapitel-10-2/hengra-piva"
+        },
+        {
+          "id": "k10p2-bleva",
+          "sq": "Bleva",
+          "de": "Ich habe gekauft",
+          "pronunciation": "BLE-wa",
+          "audioId": "kapitel-10-2/bleva"
+        },
+        {
+          "id": "k10p2-bera",
+          "sq": "Bëra",
+          "de": "Ich habe gemacht / getan",
+          "pronunciation": "BÖ-ra",
+          "kosovo": "Bana / Bona",
+          "kosovoNote": "Im Kosovo hörst du statt „bëra“ fast immer „bona“ (z. B. „Çka bone?“ = Was hast du gemacht?).",
+          "audioId": "kapitel-10-2/bera"
+        },
+        {
+          "id": "k10p2-me-pelqeu",
+          "sq": "Më pëlqeu shumë!",
+          "de": "Es hat mir sehr gefallen!",
+          "pronunciation": "mö pöl-TSCHEU schum",
+          "audioId": "kapitel-10-2/me-pelqeu"
+        },
+        {
+          "id": "k10p2-kalova-bukur",
+          "sq": "Kalova shumë bukur!",
+          "de": "Ich hatte eine richtig schöne Zeit!",
+          "pronunciation": "ka-LO-wa schum BU-kur",
+          "kosovo": "Kalova shumë mirë!",
+          "audioId": "kapitel-10-2/kalova-bukur"
+        },
+        {
+          "id": "k10p2-dje-ishim",
+          "sq": "Dje ishim te prindërit",
+          "de": "Gestern waren wir bei den Eltern",
+          "pronunciation": "dje I-schim te PRIN-dö-rit",
+          "audioId": "kapitel-10-2/dje-ishim"
+        },
+        {
+          "id": "k10p2-nuk-munda",
+          "sq": "Nuk munda",
+          "de": "Ich konnte nicht / habe es nicht geschafft",
+          "pronunciation": "nuk MUN-da",
+          "kosovo": "S’mujta",
+          "audioId": "kapitel-10-2/nuk-munda"
+        },
+        {
+          "id": "k10p2-harrova",
+          "sq": "Harrova!",
+          "de": "Ich habe es vergessen!",
+          "pronunciation": "ha-RRO-wa",
+          "audioId": "kapitel-10-2/harrova"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Freundin",
+          "sq": "Si kalove dje te familja?",
+          "de": "Wie war es gestern bei der Familie?",
+          "kosovo": "Qysh kalove dje te familja?",
+          "audioId": "kapitel-10-2/dialog-1"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Shumë bukur! Ishim te prindërit dhe fola gjatë me babin.",
+          "de": "Sehr schön! Wir waren bei den Eltern und ich habe lange mit Papa geredet.",
+          "audioId": "kapitel-10-2/dialog-2"
+        },
+        {
+          "speaker": "Freundin",
+          "sq": "Çfarë hëngrët për darkë?",
+          "de": "Was habt ihr zum Abendessen gegessen?",
+          "kosovo": "Çka hëngrët për darkë?",
+          "audioId": "kapitel-10-2/dialog-3"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Mami bëri pite dhe sallatë. Më pëlqeu jashtëzakonisht shumë!",
+          "de": "Mama hat Pite und Salat gemacht. Es hat mir außerordentlich gut geschmeckt!",
+          "kosovo": "Nana boni pite edhe sallatë. Më pëlqeu shumë!",
+          "audioId": "kapitel-10-2/dialog-4"
+        },
+        {
+          "speaker": "Freundin",
+          "sq": "Sa mirë! Kalova edhe unë një ditë të qetë në shtëpi.",
+          "de": "Wie schön! Ich hatte auch einen ruhigen Tag zu Hause.",
+          "audioId": "kapitel-10-2/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Çka bone?“ – Die klassische Frage am Abend",
+        "body": "Im Kosovo begrüßen sich Freunde und Paare abends oft mit „Çka bone sot?“ (Was hast du heute gemacht?). Mit ein paar kurzen Vergangenheitsformen wie „Isha në punë“ (Ich war auf der Arbeit), „Bleva ...“ (Ich habe ... gekauft) oder „Kalova mirë“ (Es war schön) kannst du sofort echte Tagesberichte teilen!"
+      },
+      "exercises": [
+        {
+          "id": "k10p2-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Dje ishim te prindërit“?",
+          "options": [
+            "Morgen gehen wir zu den Eltern",
+            "Gestern waren wir bei den Eltern",
+            "Ich habe mit Mama gesprochen",
+            "Ich habe es vergessen"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Dje“ = gestern, „ishim“ = wir waren, „te prindërit“ = bei den Eltern."
+        },
+        {
+          "id": "k10p2-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Wie heißt „Ich habe gegessen“?",
+          "options": ["Piva", "Hëngra", "Bleva", "Pashë"],
+          "correctIndex": 1,
+          "explanation": "„Hëngra“ = ich aß / habe gegessen; „Piva“ = ich habe getrunken."
+        },
+        {
+          "id": "k10p2-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Es hat mir sehr gefallen!“",
+          "targetSq": "Më pëlqeu shumë!",
+          "tokens": ["shumë!", "pëlqeu", "Më"],
+          "explanation": "Vergangenheitsform von „më pëlqen“."
+        },
+        {
+          "id": "k10p2-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich hatte eine sehr schöne Zeit!“",
+          "targetSq": "Kalova shumë bukur!",
+          "tokens": ["bukur!", "Kalova", "shumë"],
+          "explanation": "„Kalova shumë bukur!“ passt perfekt nach jedem Besuch."
+        },
+        {
+          "id": "k10p2-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Ich habe es vergessen!“",
+          "sentenceBefore": "Oh,",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["harrova"],
+          "explanation": "„Harrova!“ = Ich habe es vergessen!"
+        },
+        {
+          "id": "k10p2-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Ich bin nach Hause gegangen“:",
+          "sentenceBefore": "Dje",
+          "sentenceAfter": "në shtëpi herët.",
+          "acceptedAnswers": ["shkova"],
+          "explanation": "„shkova“ = ich ging / bin gegangen."
+        }
+      ]
+    },
+    {
+      "id": "lektion-10-teil-3",
+      "partNumber": 3,
+      "title": "Pläne & Zukunft schmieden",
+      "subtitle": "„do të“ vs. Kosovo „kam me“",
+      "description": "Über Urlaub, Familie, Kinder und das gemeinsame Leben sprechen – mit den beiden Zukunftsformen in Standard und Kosovo.",
+      "vocab": [
+        {
+          "id": "k10p3-do-te-shkoj",
+          "sq": "Do të shkoj / Do të shkojmë",
+          "de": "Ich werde gehen / Wir werden gehen",
+          "pronunciation": "do tö schkoj / do tö schkojm",
+          "kosovo": "Kam me shku / Kemi me shku",
+          "kosovoNote": "Im Standard bildet man die Zukunft mit „do të + Verb“; im Kosovo mit „kam me + Partizip“ (wörtlich: ich habe zu ...).",
+          "audioId": "kapitel-10-3/do-te-shkoj"
+        },
+        {
+          "id": "k10p3-do-te-vij",
+          "sq": "Do të vij nesër",
+          "de": "Ich werde morgen kommen",
+          "pronunciation": "do tö wij NE-sör",
+          "kosovo": "Kam me ardhë nesër",
+          "audioId": "kapitel-10-3/do-te-vij"
+        },
+        {
+          "id": "k10p3-do-te-flasim",
+          "sq": "Do të flasim nesër!",
+          "de": "Wir sprechen morgen!",
+          "pronunciation": "do tö FLA-sim NE-sör",
+          "kosovo": "Flasim nesër! / Kemi me fol nesër!",
+          "audioId": "kapitel-10-3/do-te-flasim"
+        },
+        {
+          "id": "k10p3-kam-ndermend",
+          "sq": "Kam ndërmend të ...",
+          "de": "Ich habe vor zu ...",
+          "pronunciation": "kam ndör-MEND tö",
+          "audioId": "kapitel-10-3/kam-ndermend"
+        },
+        {
+          "id": "k10p3-vitin-tjeter",
+          "sq": "Vitin tjetër / Së shpejti",
+          "de": "Nächstes Jahr / Bald",
+          "pronunciation": "WI-tin TJE-tör / sö SCHPEJ-ti",
+          "audioId": "kapitel-10-3/vitin-tjeter"
+        },
+        {
+          "id": "k10p3-udhetojme",
+          "sq": "Duam të udhëtojmë shumë",
+          "de": "Wir wollen viel reisen",
+          "pronunciation": "DU-am tö u-dhö-TOJM schum",
+          "kosovo": "Dojmë me udhtu shumë",
+          "audioId": "kapitel-10-3/udhetojme"
+        },
+        {
+          "id": "k10p3-shpresoj-mire",
+          "sq": "Shpresoj të shkojë mirë!",
+          "de": "Ich hoffe, es wird gut laufen!",
+          "pronunciation": "schpre-SOJ tö SCHKOJ mir",
+          "audioId": "kapitel-10-3/shpresoj-mire"
+        },
+        {
+          "id": "k10p3-mezi-po-pres",
+          "sq": "Mezi po pres!",
+          "de": "Ich freue mich riesig darauf! (Ich kann es kaum erwarten!)",
+          "pronunciation": "me-SI po pres",
+          "audioId": "kapitel-10-3/mezi-po-pres"
+        },
+        {
+          "id": "k10p3-ide-e-mire",
+          "sq": "Ide shumë e mirë!",
+          "de": "Sehr gute Idee!",
+          "pronunciation": "i-DE schum e mir",
+          "audioId": "kapitel-10-3/ide-e-mire"
+        },
+        {
+          "id": "k10p3-le-ta-provojme",
+          "sq": "Le ta provojmë!",
+          "de": "Lass es uns ausprobieren!",
+          "pronunciation": "le ta pro-WOJM",
+          "audioId": "kapitel-10-3/le-ta-provojme"
+        },
+        {
+          "id": "k10p3-e-mundur",
+          "sq": "Gjithçka është e mundur",
+          "de": "Alles ist möglich",
+          "pronunciation": "djith-TSCHKA öscht e MUN-dur",
+          "audioId": "kapitel-10-3/e-mundur"
+        },
+        {
+          "id": "k10p3-te-gjitha-te-mirat",
+          "sq": "Të gjitha të mirat!",
+          "de": "Alles Gute! (die besten Wünsche)",
+          "pronunciation": "tö DJI-tha tö MI-rat",
+          "audioId": "kapitel-10-3/te-gjitha-te-mirat"
+        },
+        {
+          "id": "k10p3-me-zemer",
+          "sq": "Me zemër të hapur",
+          "de": "Mit offenem Herzen",
+          "pronunciation": "me SE-mör tö HA-pur",
+          "audioId": "kapitel-10-3/me-zemer"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Partnerin",
+          "sq": "Çfarë planesh kemi për vitin tjetër?",
+          "de": "Welche Pläne haben wir für nächstes Jahr?",
+          "kosovo": "Çka kemi n’plan për vitin tjetër?",
+          "audioId": "kapitel-10-3/dialog-1"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Në verë do të shkojmë në Kosovë dhe në Shqipëri te deti.",
+          "de": "Im Sommer werden wir in den Kosovo und nach Albanien ans Meer fahren.",
+          "kosovo": "Në verë kemi me shku n’Kosovë edhe n’Shqipëri te deti.",
+          "audioId": "kapitel-10-3/dialog-2"
+        },
+        {
+          "speaker": "Partnerin",
+          "sq": "Mezi po pres! Atëherë do të flas shqip me gjithë familjen!",
+          "de": "Ich kann es kaum erwarten! Dann werde ich mit der ganzen Familie Albanisch sprechen!",
+          "kosovo": "Mezi po pres! Atëherë kam me fol shqip me krejt familjen!",
+          "audioId": "kapitel-10-3/dialog-3"
+        },
+        {
+          "speaker": "Partner",
+          "sq": "Ide shumë e mirë! Dhe një ditë do t’u mësojmë shqip edhe fëmijëve tanë.",
+          "de": "Sehr gute Idee! Und eines Tages bringen wir auch unseren Kindern Albanisch bei.",
+          "audioId": "kapitel-10-3/dialog-4"
+        },
+        {
+          "speaker": "Partnerin",
+          "sq": "Shpresoj të shkojë gjithçka mirë. Bashkë gjithçka është e mundur!",
+          "de": "Ich hoffe, es wird alles gut laufen. Zusammen ist alles möglich!",
+          "audioId": "kapitel-10-3/dialog-5"
+        }
+      ],
+      "culturalTip": {
+        "title": "„Do të ...“ vs. Kosovo „Kam me ...“ – zwei Zukunftsformen",
+        "body": "Das ist einer der schönsten Unterschiede zwischen Standard-Albanisch und Gegisch: Im Standard sagt man „Do të shkoj“ (Ich werde gehen). Im Kosovo hört man fast immer „Kam me shku“ (wörtlich: Ich habe zu gehen). Wenn du beide Formen kennst, verstehst du ab sofort sowohl Nachrichten als auch jedes Gespräch am Küchentisch!"
+      },
+      "exercises": [
+        {
+          "id": "k10p3-ex-1",
+          "type": "multiple-choice",
+          "prompt": "Wie lautet „Wir werden gehen“ im Kosovo-Alltag (Standard: „Do të shkojmë“)?",
+          "options": ["Kemi me shku", "Shkuam dje", "Nuk shkojmë", "Jemi në shtëpi"],
+          "correctIndex": 0,
+          "explanation": "Im Kosovo bildet man die Zukunft mit „kam/kemi me + Partizip“ („Kemi me shku“)."
+        },
+        {
+          "id": "k10p3-ex-2",
+          "type": "multiple-choice",
+          "prompt": "Was bedeutet „Mezi po pres!“?",
+          "options": [
+            "Ich habe es vergessen",
+            "Ich kann es kaum erwarten / Ich freue mich riesig darauf!",
+            "Wir haben keine Zeit",
+            "Lass es uns probieren"
+          ],
+          "correctIndex": 1,
+          "explanation": "„Mezi po pres!“ drückt große Vorfreude aus."
+        },
+        {
+          "id": "k10p3-ex-3",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Ich werde morgen kommen.“ (Standard)",
+          "targetSq": "Do të vij nesër",
+          "tokens": ["nesër", "Do", "vij", "të"],
+          "explanation": "„Do të“ leitet die Zukunft ein."
+        },
+        {
+          "id": "k10p3-ex-4",
+          "type": "sentence-builder",
+          "promptDe": "Bilde den Satz: „Alles ist möglich.“",
+          "targetSq": "Gjithçka është e mundur",
+          "tokens": ["mundur", "Gjithçka", "e", "është"],
+          "explanation": "„e mundur“ = möglich."
+        },
+        {
+          "id": "k10p3-ex-5",
+          "type": "fill-blank",
+          "promptDe": "Ergänze das Wort für „reisen“ (wir wollen reisen):",
+          "sentenceBefore": "Duam të",
+          "sentenceAfter": "shumë.",
+          "acceptedAnswers": ["udhëtojmë"],
+          "explanation": "„udhëtoj“ = ich reise, „udhëtojmë“ = wir reisen."
+        },
+        {
+          "id": "k10p3-ex-6",
+          "type": "fill-blank",
+          "promptDe": "Ergänze: „Alles Gute!“",
+          "sentenceBefore": "Të gjitha të",
+          "sentenceAfter": "!",
+          "acceptedAnswers": ["mirat"],
+          "explanation": "„Të gjitha të mirat!“ = Alles Gute!"
+        }
+      ]
+    }
+  ]
+}

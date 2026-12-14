@@ -1,0 +1,209 @@
+[
+  {
+    "id": "artikel-wortende",
+    "title": "Der Artikel am Wortende",
+    "subtitle": "Unbestimmt vs. Bestimmt (libër → libri)",
+    "summary": "Im Albanischen steht der bestimmte Artikel („der / die / das“) nicht als eigenes Wort vor dem Nomen, sondern wird direkt hinten angehängt.",
+    "rules": [
+      {
+        "title": "Männliche Wörter (meist -i oder -u)",
+        "explanation": "Die meisten männlichen Substantive hängen für „der“ ein „-i“ an. Endet das Wort auf k, g, h oder einen Vokal, nutzt man oft „-u“.",
+        "kosovoComparison": "Bei „vëlla“ (Bruder) sagt man im Standard „vëllai“, im Kosovo-Alltag fast immer „vëllau“.",
+        "examples": [
+          { "sq": "libër → libri", "de": "ein Buch → das Buch" },
+          { "sq": "mik → miku", "de": "ein Freund → der Freund" },
+          { "sq": "baba → babai", "de": "ein Vater → der Vater", "kosovo": "baba (im Alltag)" }
+        ]
+      },
+      {
+        "title": "Weibliche Wörter (meist -a oder -ja)",
+        "explanation": "Endet ein weibliches Wort auf einen Konsonanten oder „-ë“, ersetzt man das Ende durch „-a“. Endet es auf einen anderen Vokal (z. B. i, e), hängt man „-ja“ an.",
+        "examples": [
+          { "sq": "motër → motra", "de": "eine Schwester → die Schwester" },
+          { "sq": "shtëpi → shtëpia", "de": "ein Haus → das Haus", "kosovo": "shpi → shpia" },
+          { "sq": "kafe → kafeja", "de": "ein Kaffee → der Kaffee" }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "caption": "Überblick unbestimmte & bestimmte Form",
+        "headers": ["Unbestimmt (ein/e)", "Bestimmt (der/die)", "Deutsch"],
+        "rows": [
+          ["një ditë", "dita", "Tag / der Tag"],
+          ["një shtëpi", "shtëpia", "Haus / das Haus"],
+          ["një vëlla", "vëllai (Kosovo: vëllau)", "Bruder / der Bruder"],
+          ["një gjysh", "gjyshi", "Großvater / der Großvater"],
+          ["një gjyshe", "gjyshja", "Großmutter / die Großmutter"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verben-kosovo-me",
+    "title": "Die wichtigsten Verben & Kosovo-„me“",
+    "subtitle": "jam, kam, dua, shkoj & der Unterschied zu Gegisch",
+    "summary": "Mit sechs Basisverben kannst du fast jeden Alltagssatz bauen. Besonders praktisch: Im Kosovo verbindet man Verben super einfach mit „me“.",
+    "rules": [
+      {
+        "title": "Standard „të + Verb“ vs. Kosovo „me + Partizip“",
+        "explanation": "Im Standard-Albanisch braucht jedes zweite Verb nach „dua“ (wollen) oder „mund“ (können) die gebeugte Konjunktiv-Form mit „të“. Im Kosovo nutzt man stattdessen das einfache „me“ plus eine unveränderliche Verbform – für Lernende oft sogar leichter!",
+        "kosovoComparison": "Standard: „Dua të shkoj“ (Ich will gehen) vs. Kosovo: „Du me shku“.",
+        "examples": [
+          { "sq": "Dua të flas shqip.", "de": "Ich möchte Albanisch sprechen.", "kosovo": "Du me fol shqip." },
+          { "sq": "Dua të pi kafe.", "de": "Ich möchte Kaffee trinken.", "kosovo": "Du me pi kafe." },
+          { "sq": "A mund të vij?", "de": "Kann ich kommen?", "kosovo": "A muj me ardhë?" }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "caption": "Sein (jam) & Haben (kam) im Präsens",
+        "headers": ["Person", "jam (sein)", "kam (haben)", "Deutsch"],
+        "rows": [
+          ["unë", "jam", "kam", "ich bin / habe"],
+          ["ti", "je", "ke", "du bist / hast"],
+          ["ai / ajo", "është (Kosovo: asht)", "ka", "er/sie ist / hat"],
+          ["ne", "jemi", "kemi", "wir sind / haben"],
+          ["ju", "jeni", "keni", "ihr seid / Sie sind / habt"],
+          ["ata / ato", "janë", "kanë", "sie sind / haben"]
+        ]
+      },
+      {
+        "caption": "Vier häufige Alltagsverben im Präsens",
+        "headers": ["Person", "dua (wollen/lieben)", "shkoj (gehen)", "flas (sprechen)", "bëj (machen)"],
+        "rows": [
+          ["unë", "dua (KS: du)", "shkoj", "flas", "bëj (KS: boj)"],
+          ["ti", "do", "shkon", "flet", "bën"],
+          ["ai / ajo", "do", "shkon", "flet", "bën"],
+          ["ne", "duam (KS: dojmë)", "shkojmë", "flasim", "bëjmë"],
+          ["ju", "doni", "shkoni", "flisni", "bëni"],
+          ["ata / ato", "duan (KS: dojnë)", "shkojnë", "flasin", "bëjnë"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mein-dein-hoeflichkeit",
+    "title": "Mein, dein & höfliches Siezen",
+    "subtitle": "Besitzanzeiger (im / ime) & respektvolle Anrede",
+    "summary": "Possessivpronomen stehen im Albanischen meistens hinter dem Substantiv und richten sich danach, ob das Wort männlich oder weiblich ist.",
+    "rules": [
+      {
+        "title": "„Ti“ vs. „Ju“ in der Familie",
+        "explanation": "Mit „Ti“ (du) sprichst du Partner, Geschwister, Kinder und enge Freunde an. Mit „Ju“ (Sie/Ihr) sprichst du Eltern des Partners, ältere Verwandte und Fremde respektvoll an.",
+        "examples": [
+          { "sq": "Si je, zemër?", "de": "Wie geht es dir, Schatz?", "kosovo": "Qysh je, zemër?" },
+          { "sq": "Si jeni, mami / babi?", "de": "Wie geht es Ihnen/euch, Mama/Papa?", "kosovo": "Qysh jeni?" }
+        ]
+      },
+      {
+        "title": "Mein & dein hinter dem Wort",
+        "explanation": "Auf das Wort mit bestimmtem Artikel folgt der Besitzanzeiger: „babai im“ (mein Vater) und „nëna ime“ (meine Mutter).",
+        "examples": [
+          { "sq": "babai im / vëllai im", "de": "mein Vater / mein Bruder", "kosovo": "baba jem / vëllau jem" },
+          { "sq": "nëna ime / motra ime", "de": "meine Mutter / meine Schwester", "kosovo": "nana jeme / motra jeme" },
+          { "sq": "shtëpia jonë", "de": "unser Haus / Zuhause", "kosovo": "shpia jonë" }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "caption": "Kurzübersicht: mein, dein, unser",
+        "headers": ["Deutsch", "Bei männlichen Wörtern", "Bei weiblichen Wörtern", "Beispiel"],
+        "rows": [
+          ["mein/e", "im", "ime", "babai im / motra ime"],
+          ["dein/e", "yt", "jote", "vëllai yt / motra jote"],
+          ["unser/e", "ynë", "jonë", "fshati ynë / familja jonë"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fragen-verneinung",
+    "title": "Fragen & Verneinung",
+    "subtitle": "nuk / s’ & die wichtigsten Fragewörter (Standard vs. Kosovo)",
+    "summary": "Sätze zu verneinen oder eine Frage zu stellen ist im Albanischen erfreulich logisch – die Wortstellung bleibt fast immer gleich.",
+    "rules": [
+      {
+        "title": "Verneinung mit „nuk“ oder „s’“",
+        "explanation": "Setze einfach „nuk“ (oder in gesprochener Sprache noch häufiger das kurze „s’“) direkt vor das Verb. Bei Aufforderungen („Mach das nicht!“) nutzt man „mos“.",
+        "examples": [
+          { "sq": "Nuk e di.", "de": "Ich weiß es nicht.", "kosovo": "S’e di." },
+          { "sq": "Nuk kam kohë.", "de": "Ich habe keine Zeit.", "kosovo": "S’kam kohë." },
+          { "sq": "Mos u shqetëso!", "de": "Mach dir keine Sorgen!", "kosovo": "Mos u bëj merak!" }
+        ]
+      },
+      {
+        "title": "Ja/Nein-Fragen mit „A ...?“",
+        "explanation": "Für eine Ja/Nein-Frage stellst du einfach ein kleines „A“ an den Satzanfang (oder hebst einfach die Stimme am Satzende).",
+        "examples": [
+          { "sq": "A je gati?", "de": "Bist du fertig?" },
+          { "sq": "A flisni gjermanisht?", "de": "Sprechen Sie Deutsch?" }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "caption": "Fragewörter: Standard vs. Kosovo-Alltag",
+        "headers": ["Deutsch", "Standard-Albanisch", "Kosovo-Alltag", "Beispiel"],
+        "rows": [
+          ["Was?", "Çfarë?", "Çka?", "Çka po bën?"],
+          ["Wie?", "Si?", "Qysh?", "Qysh jeni?"],
+          ["Wo?", "Ku?", "Ku?", "Ku je?"],
+          ["Woher?", "Nga?", "Prej kahit?", "Prej kahit jeni?"],
+          ["Wann?", "Kur?", "Kur?", "Kur takohemi?"],
+          ["Warum?", "Pse?", "Pse?", "Pse jo? (Warum nicht?)"],
+          ["Wer?", "Kush?", "Kush?", "Kush është?"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zahlen-spickzettel",
+    "title": "Zahlen-Spickzettel (0–1000)",
+    "subtitle": "Einkaufen, Preise, Alter & Uhrzeiten",
+    "summary": "Die Zahlen ab 11 folgen einem klaren Muster mit „-mbëdhjetë“ (auf zehn). Achtung bei 20 und 40: Sie basieren historisch auf der Zwanziger-Rechnung (njëzet & dyzet)!",
+    "rules": [
+      {
+        "title": "Zahlen zusammensetzen",
+        "explanation": "Für 21, 35 usw. verbindest du den Zehner und den Einer einfach mit „e“ (und): njëzet e një (21), tridhjetë e pesë (35).",
+        "kosovoComparison": "Im schnellen Gespräch wird „njëmbëdhjetë“ (11) bis „nëntëmbëdhjetë“ (19) oft leicht verkürzt (z. B. „njëmdhet“ / „dymdhet“).",
+        "examples": [
+          { "sq": "njëzet e dy", "de": "22 (zwanzig und zwei)" },
+          { "sq": "pesëdhjetë euro", "de": "50 Euro" }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "caption": "0 bis 20",
+        "headers": ["Zahl", "Albanisch", "Zahl", "Albanisch"],
+        "rows": [
+          ["0", "zero", "11", "njëmbëdhjetë"],
+          ["1", "një (KS: ni)", "12", "dymbëdhjetë"],
+          ["2", "dy", "13", "trembëdhjetë"],
+          ["3", "tre / tri", "14", "katërmbëdhjetë"],
+          ["4", "katër", "15", "pesëmbëdhjetë"],
+          ["5", "pesë", "16", "gjashtëmbëdhjetë"],
+          ["6", "gjashtë", "17", "shtatëmbëdhjetë"],
+          ["7", "shtatë", "18", "tetëmbëdhjetë"],
+          ["8", "tetë", "19", "nëntëmbëdhjetë"],
+          ["9", "nëntë", "20", "njëzet"],
+          ["10", "dhjetë", "—", "—"]
+        ]
+      },
+      {
+        "caption": "Zehner, Hunderter & Tausender",
+        "headers": ["Zahl", "Albanisch", "Zahl", "Albanisch"],
+        "rows": [
+          ["30", "tridhjetë", "80", "tetëdhjetë"],
+          ["40", "dyzet", "90", "nëntëdhjetë"],
+          ["50", "pesëdhjetë", "100", "njëqind"],
+          ["60", "gjashtëdhjetë", "200", "dyqind"],
+          ["70", "shtatëdhjetë", "1000", "një mijë"]
+        ]
+      }
+    ]
+  }
+]
